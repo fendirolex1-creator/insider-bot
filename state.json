@@ -78,7 +78,10 @@
   "GASPOROX AB (PUBL)|Märta Lewander Xu|01/12/2026|acquisition|11119": 1796408900.1064885,
   "GASPOROX AB (PUBL)|Märta Lewander Xu|03/12/2026|acquisition|24992": 1796408900.1065004,
   "Netel Holding AB (publ)|Alireza Etemad|03/12/2026|acquisition|100000": 1796416454.7998118,
-  "Netel Holding AB (publ)|Alireza Etemad|04/12/2026|acquisition|50000": 1796416457.7423358
+  "Netel Holding AB (publ)|Alireza Etemad|04/12/2026|acquisition|50000": 1796416457.7423358,
+  "Nodebis Applications AB (publ)|Lars Save|03/12/2026|disposal|10552": 1796420149.326883,
+  "Nodebis Applications AB (publ)|Lars Save|04/12/2026|acquisition|25234": 1796420149.326893,
+  "Nodebis Applications AB (publ)|Lars Save|04/12/2026|disposal|12142": 1796420152.1111321
  },
  "buys": [
   {
@@ -600,6 +603,14 @@
    "instrument": "Netel Holding AB",
    "value_sek": 149237.395,
    "t": 1796416457.7423472
+  },
+  {
+   "issuer": "Nodebis Applications AB (publ)",
+   "person": "Lars Save",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nodebis Applications",
+   "value_sek": 607887.0599999999,
+   "t": 1796420149.326897
   }
  ],
  "clusters": {
