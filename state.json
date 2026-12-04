@@ -69,7 +69,12 @@
   "M.O.B.A. Network AB (publ)|Björn Mannerqvist|03/12/2026|subscription|263158": 1796396806.7699983,
   "Gentoo Media Inc.|Jonas Warrer|02/12/2026|acquisition|31629": 1796396809.9301662,
   "Gentoo Media Inc.|Jonas Warrer|03/12/2026|acquisition|91247": 1796396809.9301803,
-  "Gentoo Media Inc.|Jonas Warrer|04/12/2026|acquisition|37997": 1796396812.9117746
+  "Gentoo Media Inc.|Jonas Warrer|04/12/2026|acquisition|37997": 1796396812.9117746,
+  "SHAMARAN PETROLEUM Ltd.|Elvis Pellumbi|04/12/2026|exchange decrease|1270000": 1796405316.989584,
+  "Arbona AB|Håkan Blomdahl|01/12/2026|acquisition|17507": 1796405316.9895916,
+  "Arbona AB|Håkan Blomdahl|02/12/2026|acquisition|114576": 1796405316.9896016,
+  "Arbona AB|Håkan Blomdahl|03/12/2026|acquisition|50000": 1796405320.07934,
+  "Arbona AB|Håkan Blomdahl|04/12/2026|acquisition|127739": 1796405320.0793543
  },
  "buys": [
   {
@@ -527,6 +532,38 @@
    "instrument": "Gentoo Media Inc.",
    "value_sek": 152557.955,
    "t": 1796396812.9117835
+  },
+  {
+   "issuer": "Arbona AB",
+   "person": "Håkan Blomdahl",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Arbona A",
+   "value_sek": 63200.27,
+   "t": 1796405316.989598
+  },
+  {
+   "issuer": "Arbona AB",
+   "person": "Håkan Blomdahl",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Arbona A",
+   "value_sek": 417056.64,
+   "t": 1796405316.9896038
+  },
+  {
+   "issuer": "Arbona AB",
+   "person": "Håkan Blomdahl",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Arbona A",
+   "value_sek": 182500.0,
+   "t": 1796405320.07935
+  },
+  {
+   "issuer": "Arbona AB",
+   "person": "Håkan Blomdahl",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Arbona A",
+   "value_sek": 473911.69,
+   "t": 1796405320.0793562
   }
  ],
  "clusters": {
