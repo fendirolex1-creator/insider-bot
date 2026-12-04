@@ -74,7 +74,9 @@
   "Arbona AB|Håkan Blomdahl|01/12/2026|acquisition|17507": 1796405316.9895916,
   "Arbona AB|Håkan Blomdahl|02/12/2026|acquisition|114576": 1796405316.9896016,
   "Arbona AB|Håkan Blomdahl|03/12/2026|acquisition|50000": 1796405320.07934,
-  "Arbona AB|Håkan Blomdahl|04/12/2026|acquisition|127739": 1796405320.0793543
+  "Arbona AB|Håkan Blomdahl|04/12/2026|acquisition|127739": 1796405320.0793543,
+  "GASPOROX AB (PUBL)|Märta Lewander Xu|01/12/2026|acquisition|11119": 1796408900.1064885,
+  "GASPOROX AB (PUBL)|Märta Lewander Xu|03/12/2026|acquisition|24992": 1796408900.1065004
  },
  "buys": [
   {
@@ -564,6 +566,22 @@
    "instrument": "Arbona A",
    "value_sek": 473911.69,
    "t": 1796405320.0793562
+  },
+  {
+   "issuer": "GASPOROX AB (PUBL)",
+   "person": "Märta Lewander Xu",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Gasporox AB",
+   "value_sek": 50016.697771,
+   "t": 1796408900.1064968
+  },
+  {
+   "issuer": "GASPOROX AB (PUBL)",
+   "person": "Märta Lewander Xu",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Gasporox AB",
+   "value_sek": 99968.0,
+   "t": 1796408900.1065028
   }
  ],
  "clusters": {
