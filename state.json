@@ -76,7 +76,9 @@
   "Arbona AB|Håkan Blomdahl|03/12/2026|acquisition|50000": 1796405320.07934,
   "Arbona AB|Håkan Blomdahl|04/12/2026|acquisition|127739": 1796405320.0793543,
   "GASPOROX AB (PUBL)|Märta Lewander Xu|01/12/2026|acquisition|11119": 1796408900.1064885,
-  "GASPOROX AB (PUBL)|Märta Lewander Xu|03/12/2026|acquisition|24992": 1796408900.1065004
+  "GASPOROX AB (PUBL)|Märta Lewander Xu|03/12/2026|acquisition|24992": 1796408900.1065004,
+  "Netel Holding AB (publ)|Alireza Etemad|03/12/2026|acquisition|100000": 1796416454.7998118,
+  "Netel Holding AB (publ)|Alireza Etemad|04/12/2026|acquisition|50000": 1796416457.7423358
  },
  "buys": [
   {
@@ -582,6 +584,22 @@
    "instrument": "Gasporox AB",
    "value_sek": 99968.0,
    "t": 1796408900.1065028
+  },
+  {
+   "issuer": "Netel Holding AB (publ)",
+   "person": "Alireza Etemad",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Netel Holding AB",
+   "value_sek": 294185.39,
+   "t": 1796416454.799821
+  },
+  {
+   "issuer": "Netel Holding AB (publ)",
+   "person": "Alireza Etemad",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Netel Holding AB",
+   "value_sek": 149237.395,
+   "t": 1796416457.7423472
   }
  ],
  "clusters": {
