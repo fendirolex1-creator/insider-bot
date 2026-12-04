@@ -1,5 +1,460 @@
 {
- "sent": {},
- "buys": [],
+ "sent": {
+  "Qlife Holding AB|Jorgen Drejer|02/12/2026|subscription|557812": 1796383257.4977355,
+  "Investor Aktiebolag|Christian Cederholm|04/12/2026|acquisition|3000": 1796383257.4977462,
+  "AcadeMedia AB|Håkan Sörman|02/12/2026|acquisition|545": 1796383257.4977505,
+  "Avensia AB (publ)|Robin Engström Gustafsson|04/12/2026|acquisition|5000": 1796383257.4977531,
+  "SWECO AB (publ)|Rasmus Nord|02/12/2026|acquisition|1452": 1796383257.4977553,
+  "Sivers Semiconductors AB|Vickram Vathulya|03/12/2026|acquisition|463930": 1796383257.4977577,
+  "Studentbostäder i Norden AB (publ)|Leiv Synnes|01/12/2026|acquisition|250500": 1796383257.4977603,
+  "Silex Microsystems AB|Karin Mari Bohlin Rosenthal|03/12/2026|acquisition|2000": 1796383257.4977624,
+  "Acast AB (publ)|Daniel Adrian|03/12/2026|allotment|11840": 1796383257.4977646,
+  "Gentoo Media Inc.|Mateusz Juroszek|03/12/2026|acquisition|29000": 1796383257.4977665,
+  "Nodebis Applications AB (publ)|AM Members Only AB|30/11/2026|acquisition|9684": 1796383257.4977684,
+  "Nodebis Applications AB (publ)|AM Members Only AB|01/12/2026|acquisition|1000": 1796383257.4977705,
+  "Nodebis Applications AB (publ)|Lars Save|30/11/2026|acquisition|1868": 1796383257.4977725,
+  "Sustainable Energy Soltions Sweden Holding AB|Hans Andréasson|03/12/2026|acquisition|100000000": 1796383257.4977744,
+  "Telefonaktiebolaget LM Ericsson|Andres Vicente|02/12/2026|disposal|17161": 1796383257.4977763,
+  "Corem Property Group AB|Rutger Arnhult|30/11/2026|acquisition|525000": 1796383257.497778,
+  "Corem Property Group AB|Rutger Arnhult|02/12/2026|acquisition|75000": 1796383257.49778,
+  "Corem Property Group AB|Rutger Arnhult|03/12/2026|acquisition|32170": 1796383257.4977818,
+  "Hasko Invest AB (publ)|Per Eriksson|02/12/2026|internal transaction – acquisition|2667884": 1796383257.4977841,
+  "Hasko Invest AB (publ)|Per Magnus Eriksson|02/12/2026|internal transaction – disposal|2667884": 1796383257.497787,
+  "SKF Vertevo AB|Maria Therese Friberg|02/12/2026|acquisition|13000": 1796383257.4977891,
+  "Hasko Invest AB (publ)|José Carlos Lorente Zarebski|02/12/2026|internal transaction – acquisition|1309926": 1796383257.4977913,
+  "NFGAB|Ola Carlsson|03/12/2026|acquisition|2066": 1796383257.4977937,
+  "ProfilGruppen AB|Per-Ola Holmström|01/12/2026|acquisition|250": 1796383257.497796,
+  "ProfilGruppen AB|Per-Ola Holmström|03/12/2026|acquisition|500": 1796383257.4977984,
+  "Sweden BuyersClub AB|Emil Henriksson|30/11/2026|acquisition|2200": 1796383257.4978004,
+  "Sweden BuyersClub AB|Emil Henriksson|01/12/2026|acquisition|2300": 1796383257.497802,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|02/12/2026|acquisition|33000": 1796383257.497804,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|03/12/2026|acquisition|38000": 1796383257.497806,
+  "Svedbergs i Dalstorp AB|Anders Wassberg|30/11/2026|acquisition|269149": 1796383257.497808,
+  "Svedbergs i Dalstorp AB|Anders Wassberg|01/12/2026|acquisition|130451": 1796383257.4978096,
+  "Svedbergs i Dalstorp AB|Anders Wassberg|02/12/2026|acquisition|29084": 1796383257.4978116,
+  "Amhult 2 AB|Tipp Fastighets AB|03/12/2026|disposal|4727": 1796383257.4978132,
+  "MIPS AB|Anna Hällöv|03/12/2026|acquisition|600": 1796383257.497815,
+  "Sleep Cycle AB (publ)|Andreas Källström Säfweräng|02/12/2026|subscription|92042212": 1796383257.4978168,
+  "Hasko Invest AB (publ)|José Carlos Lorente Zarebski|02/12/2026|internal transaction – disposal|1309926": 1796383257.4978192,
+  "H & M Hennes & Mauritz AB|Karl-Johan Persson|30/11/2026|acquisition|4250000": 1796383257.4978213,
+  "H & M Hennes & Mauritz AB|Karl-Johan Persson|01/12/2026|acquisition|324198": 1796383257.4978235,
+  "H & M Hennes & Mauritz AB|Karl-Johan Persson|02/12/2026|acquisition|2000": 1796383257.4978256,
+  "Hasko Invest AB (publ)|Joakim Tengzelius|02/12/2026|internal transaction – acquisition|5184399": 1796383257.4978275,
+  "Hasko Invest AB (publ)|Joakim Tengzelius|02/12/2026|internal transaction – disposal|5184399": 1796383257.4978297,
+  "Seafire AB (publ)|Daniel Repfennig|02/12/2026|acquisition|12000": 1796383257.4978316,
+  "Freja eID Group AB|Pär-Ola Gustavsson|02/12/2026|acquisition|25000": 1796383257.4978335,
+  "Gentoo Media Inc.|Mateusz Juroszek|02/12/2026|acquisition|29000": 1796383257.4978359,
+  "Humble Group AB|Henrik Patek|27/11/2026|acquisition|23183": 1796383257.4978375,
+  "Storytel AB (publ)|Stefan Fredrik Gunnar Wård|02/12/2026|disposal|5000": 1796383257.4978395,
+  "Logistri Fastighets AB (Publ)|Henrik Viktorsson|30/11/2026|acquisition|69752": 1796383257.4978411,
+  "Nordisk Bergteknik AB (publ)|Göran Näsholm|02/12/2026|acquisition|27190": 1796383257.4978433,
+  "Kjell Group AB (publ)|Göran Westerberg|02/12/2026|acquisition|242373": 1796383257.4978454,
+  "WS WeSports Group AB|Niklas Erik Hammar|02/12/2026|acquisition|12122": 1796383257.4978473,
+  "Amido AB (publ)|Rikard Akhtarzand|01/12/2026|acquisition|3053": 1796383257.4978492,
+  "Kjell Group AB (publ)|David Zaudy|02/12/2026|acquisition|242372": 1796383257.4978511,
+  "Kopparbergs Bryggeri AB|Mikael Jönsson|02/12/2026|intra-group transaction increase|542000": 1796383257.497853,
+  "Kopparbergs Bryggeri AB|Mikael Jönsson|02/12/2026|intra-group transaction decrease|542000": 1796383257.497855,
+  "Flat Capital AB (publ)|Antonio Melani Kühnel|01/12/2026|disposal|50334": 1796383257.497857,
+  "Flat Capital AB (publ)|Antonio Melani Kühnel|02/12/2026|disposal|36166": 1796383257.497859,
+  "Söder Sportfiske AB|Josephine Bernadotte|30/11/2026|acquisition|508130": 1796383257.4978607,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|01/12/2026|acquisition|24000": 1796383257.4978628,
+  "MOMENT GROUP AB|Leif West|01/12/2026|acquisition|3384": 1796383257.497865,
+  "Attendo AB (publ)|Per Josefsson|30/11/2026|disposal|750000": 1796383257.4978669,
+  "Gentoo Media Inc.|Mateusz Juroszek|01/12/2026|acquisition|28500": 1796383257.4978683
+ },
+ "buys": [
+  {
+   "issuer": "Qlife Holding AB",
+   "person": "Jorgen Drejer",
+   "position": "Member of the Board of Directors",
+   "instrument": "Qlife Holding AB",
+   "value_sek": 518765.16000000003,
+   "t": 1796383257.4977438
+  },
+  {
+   "issuer": "Investor Aktiebolag",
+   "person": "Christian Cederholm",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Investor AB ser. A",
+   "value_sek": 1236600.0,
+   "t": 1796383257.497749
+  },
+  {
+   "issuer": "AcadeMedia AB",
+   "person": "Håkan Sörman",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "AcadeMedia AB",
+   "value_sek": 74883.0,
+   "t": 1796383257.4977524
+  },
+  {
+   "issuer": "Avensia AB (publ)",
+   "person": "Robin Engström Gustafsson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Avensia AB",
+   "value_sek": 30000.0,
+   "t": 1796383257.4977543
+  },
+  {
+   "issuer": "SWECO AB (publ)",
+   "person": "Rasmus Nord",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "SWECO AB ser. B",
+   "value_sek": 208608.83999999997,
+   "t": 1796383257.4977567
+  },
+  {
+   "issuer": "Sivers Semiconductors AB",
+   "person": "Vickram Vathulya",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Sivers Semiconductors AB Ordinary Shares",
+   "value_sek": 6259575.524999999,
+   "t": 1796383257.4977596
+  },
+  {
+   "issuer": "Studentbostäder i Norden AB (publ)",
+   "person": "Leiv Synnes",
+   "position": "Member of the Board of Directors",
+   "instrument": "Aktie",
+   "value_sek": 290755.35000000003,
+   "t": 1796383257.4977615
+  },
+  {
+   "issuer": "Silex Microsystems AB",
+   "person": "Karin Mari Bohlin Rosenthal",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Silex Microsystems AB stamaktie",
+   "value_sek": 322740.0,
+   "t": 1796383257.4977636
+  },
+  {
+   "issuer": "Gentoo Media Inc.",
+   "person": "Mateusz Juroszek",
+   "position": "Member of the Board of Directors",
+   "instrument": "Gentoo Media Inc.",
+   "value_sek": 112430.59300000001,
+   "t": 1796383257.4977674
+  },
+  {
+   "issuer": "Nodebis Applications AB (publ)",
+   "person": "AM Members Only AB",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nodebis Applications",
+   "value_sek": 232618.63999999998,
+   "t": 1796383257.4977698
+  },
+  {
+   "issuer": "Nodebis Applications AB (publ)",
+   "person": "AM Members Only AB",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nodebis Applications",
+   "value_sek": 24220.0,
+   "t": 1796383257.4977717
+  },
+  {
+   "issuer": "Nodebis Applications AB (publ)",
+   "person": "Lars Save",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nodebis Applications",
+   "value_sek": 43038.72,
+   "t": 1796383257.4977736
+  },
+  {
+   "issuer": "Sustainable Energy Soltions Sweden Holding AB",
+   "person": "Hans Andréasson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "SENS",
+   "value_sek": 100000.0,
+   "t": 1796383257.4977753
+  },
+  {
+   "issuer": "Corem Property Group AB",
+   "person": "Rutger Arnhult",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Corem Property Group AB ser. B",
+   "value_sek": 1251285.0,
+   "t": 1796383257.4977791
+  },
+  {
+   "issuer": "Corem Property Group AB",
+   "person": "Rutger Arnhult",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Corem Property Group AB ser. B",
+   "value_sek": 180952.5,
+   "t": 1796383257.497781
+  },
+  {
+   "issuer": "Corem Property Group AB",
+   "person": "Rutger Arnhult",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Corem Property Group AB ser. B",
+   "value_sek": 76937.772,
+   "t": 1796383257.4977827
+  },
+  {
+   "issuer": "Hasko Invest AB (publ)",
+   "person": "Per Eriksson",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Hasko Invest AB (publ) A-shares",
+   "value_sek": 6136.1332,
+   "t": 1796383257.4977858
+  },
+  {
+   "issuer": "SKF Vertevo AB",
+   "person": "Maria Therese Friberg",
+   "position": "Member of the Board of Directors",
+   "instrument": "SKF Vertevo ser. B",
+   "value_sek": 796770.0,
+   "t": 1796383257.4977906
+  },
+  {
+   "issuer": "Hasko Invest AB (publ)",
+   "person": "José Carlos Lorente Zarebski",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Hasko Invest AB (publ) A-aktie",
+   "value_sek": 3012.8298,
+   "t": 1796383257.4977932
+  },
+  {
+   "issuer": "NFGAB",
+   "person": "Ola Carlsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Nordic Flanges Group AB",
+   "value_sek": 55782.0,
+   "t": 1796383257.497795
+  },
+  {
+   "issuer": "ProfilGruppen AB",
+   "person": "Per-Ola Holmström",
+   "position": "Member of the Board of Directors",
+   "instrument": "ProfilGruppen AB ser. B",
+   "value_sek": 27375.0,
+   "t": 1796383257.4977975
+  },
+  {
+   "issuer": "ProfilGruppen AB",
+   "person": "Per-Ola Holmström",
+   "position": "Member of the Board of Directors",
+   "instrument": "ProfilGruppen AB ser. B",
+   "value_sek": 54750.0,
+   "t": 1796383257.4977996
+  },
+  {
+   "issuer": "Sweden BuyersClub AB",
+   "person": "Emil Henriksson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Sweden BuyersClub AB",
+   "value_sek": 15620.0,
+   "t": 1796383257.4978015
+  },
+  {
+   "issuer": "Sweden BuyersClub AB",
+   "person": "Emil Henriksson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Sweden BuyersClub AB",
+   "value_sek": 16767.0,
+   "t": 1796383257.4978032
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 49540.0,
+   "t": 1796383257.4978054
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 55760.0,
+   "t": 1796383257.4978073
+  },
+  {
+   "issuer": "Svedbergs i Dalstorp AB",
+   "person": "Anders Wassberg",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Svedbergs i Dalstorp AB ser. B",
+   "value_sek": 15546046.24,
+   "t": 1796383257.497809
+  },
+  {
+   "issuer": "Svedbergs i Dalstorp AB",
+   "person": "Anders Wassberg",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Svedbergs i Dalstorp AB ser. B",
+   "value_sek": 7797056.2700000005,
+   "t": 1796383257.4978106
+  },
+  {
+   "issuer": "Svedbergs i Dalstorp AB",
+   "person": "Anders Wassberg",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Svedbergs i Dalstorp AB ser. B",
+   "value_sek": 1747075.8800000001,
+   "t": 1796383257.4978125
+  },
+  {
+   "issuer": "MIPS AB",
+   "person": "Anna Hällöv",
+   "position": "Member of the Board of Directors",
+   "instrument": "Mips AB",
+   "value_sek": 273600.0,
+   "t": 1796383257.4978158
+  },
+  {
+   "issuer": "Sleep Cycle AB (publ)",
+   "person": "Andreas Källström Säfweräng",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Sleep Cycle AB",
+   "value_sek": 2255034194.0,
+   "t": 1796383257.497818
+  },
+  {
+   "issuer": "H & M Hennes & Mauritz AB",
+   "person": "Karl-Johan Persson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Hennes & Mauritz AB, H & M ser. B",
+   "value_sek": 759516225.0,
+   "t": 1796383257.4978225
+  },
+  {
+   "issuer": "H & M Hennes & Mauritz AB",
+   "person": "Karl-Johan Persson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Hennes & Mauritz AB, H & M ser. B",
+   "value_sek": 58174640.2566,
+   "t": 1796383257.4978244
+  },
+  {
+   "issuer": "H & M Hennes & Mauritz AB",
+   "person": "Karl-Johan Persson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Hennes & Mauritz AB, H & M ser. B",
+   "value_sek": 367800.0,
+   "t": 1796383257.4978268
+  },
+  {
+   "issuer": "Hasko Invest AB (publ)",
+   "person": "Joakim Tengzelius",
+   "position": "Chief Executive Officer (CEO)/Managing Directory, Member of the Board of Directors",
+   "instrument": "Hasko Invest AB (publ) A-shares",
+   "value_sek": 9171979.49085,
+   "t": 1796383257.497829
+  },
+  {
+   "issuer": "Seafire AB (publ)",
+   "person": "Daniel Repfennig",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Seafire AB",
+   "value_sek": 79873.02,
+   "t": 1796383257.4978328
+  },
+  {
+   "issuer": "Freja eID Group AB",
+   "person": "Pär-Ola Gustavsson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Freja eID Group AB",
+   "value_sek": 519500.0,
+   "t": 1796383257.4978352
+  },
+  {
+   "issuer": "Gentoo Media Inc.",
+   "person": "Mateusz Juroszek",
+   "position": "Member of the Board of Directors",
+   "instrument": "Gentoo Media Inc.",
+   "value_sek": 109116.56000000001,
+   "t": 1796383257.497837
+  },
+  {
+   "issuer": "Humble Group AB",
+   "person": "Henrik Patek",
+   "position": "Member of the Board of Directors",
+   "instrument": "Aktie",
+   "value_sek": 149994.00999999998,
+   "t": 1796383257.4978385
+  },
+  {
+   "issuer": "Logistri Fastighets AB (Publ)",
+   "person": "Henrik Viktorsson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Logistri A",
+   "value_sek": 1053255.2,
+   "t": 1796383257.497842
+  },
+  {
+   "issuer": "Nordisk Bergteknik AB (publ)",
+   "person": "Göran Näsholm",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nordisk Bergteknik AB ser. B",
+   "value_sek": 206644.0,
+   "t": 1796383257.4978442
+  },
+  {
+   "issuer": "Kjell Group AB (publ)",
+   "person": "Göran Westerberg",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Kjell Group AB",
+   "value_sek": 4271533.2774,
+   "t": 1796383257.4978466
+  },
+  {
+   "issuer": "WS WeSports Group AB",
+   "person": "Niklas Erik Hammar",
+   "position": "Deputy CEO/Deputy Managing Director",
+   "instrument": "WS WeSports Group AB",
+   "value_sek": 1000065.0,
+   "t": 1796383257.4978483
+  },
+  {
+   "issuer": "Amido AB (publ)",
+   "person": "Rikard Akhtarzand",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Amido",
+   "value_sek": 12212.0,
+   "t": 1796383257.4978504
+  },
+  {
+   "issuer": "Kjell Group AB (publ)",
+   "person": "David Zaudy",
+   "position": "Member of the Board of Directors",
+   "instrument": "Kjell Group AB",
+   "value_sek": 4270594.640000001,
+   "t": 1796383257.497852
+  },
+  {
+   "issuer": "Söder Sportfiske AB",
+   "person": "Josephine Bernadotte",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Söder Sportfiske AB",
+   "value_sek": 9999998.4,
+   "t": 1796383257.4978619
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 34520.0,
+   "t": 1796383257.4978642
+  },
+  {
+   "issuer": "MOMENT GROUP AB",
+   "person": "Leif West",
+   "position": "Member of the Board of Directors",
+   "instrument": "Moment Group AB",
+   "value_sek": 17224.2216,
+   "t": 1796383257.497866
+  },
+  {
+   "issuer": "Gentoo Media Inc.",
+   "person": "Mateusz Juroszek",
+   "position": "Member of the Board of Directors",
+   "instrument": "Gentoo Media Inc.",
+   "value_sek": 110194.1955,
+   "t": 1796383257.4978695
+  }
+ ],
  "clusters": {}
 }
