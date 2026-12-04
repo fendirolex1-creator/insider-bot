@@ -60,7 +60,16 @@
   "Micropos Medical AB (publ)|Richard Birger Forsberg|01/12/2026|acquisition|24000": 1796383257.4978628,
   "MOMENT GROUP AB|Leif West|01/12/2026|acquisition|3384": 1796383257.497865,
   "Attendo AB (publ)|Per Josefsson|30/11/2026|disposal|750000": 1796383257.4978669,
-  "Gentoo Media Inc.|Mateusz Juroszek|01/12/2026|acquisition|28500": 1796383257.4978683
+  "Gentoo Media Inc.|Mateusz Juroszek|01/12/2026|acquisition|28500": 1796383257.4978683,
+  "Moberg Pharma AB (publ)|Richard Ding|04/12/2026|acquisition|2000": 1796396800.7652972,
+  "VIMAB Group AB (publ)|Lars Peter Fredell|04/12/2026|acquisition|250000": 1796396800.7653086,
+  "RugVista Group AB (publ)|Ludvig Friberger|03/12/2026|disposal|68178": 1796396803.7835474,
+  "Dormy Corporation AB (publ)|Jesper Alm|04/12/2026|acquisition|1400": 1796396806.7699819,
+  "Balco Group AB|Michael Wickell|04/12/2026|acquisition|10000": 1796396806.769994,
+  "M.O.B.A. Network AB (publ)|Björn Mannerqvist|03/12/2026|subscription|263158": 1796396806.7699983,
+  "Gentoo Media Inc.|Jonas Warrer|02/12/2026|acquisition|31629": 1796396809.9301662,
+  "Gentoo Media Inc.|Jonas Warrer|03/12/2026|acquisition|91247": 1796396809.9301803,
+  "Gentoo Media Inc.|Jonas Warrer|04/12/2026|acquisition|37997": 1796396812.9117746
  },
  "buys": [
   {
@@ -454,11 +463,76 @@
    "instrument": "Gentoo Media Inc.",
    "value_sek": 110194.1955,
    "t": 1796383257.4978695
+  },
+  {
+   "issuer": "Moberg Pharma AB (publ)",
+   "person": "Richard Ding",
+   "position": "Member of the Board of Directors",
+   "instrument": "Moberg Pharma AB",
+   "value_sek": 18400.0,
+   "t": 1796396800.7653053
+  },
+  {
+   "issuer": "VIMAB Group AB (publ)",
+   "person": "Lars Peter Fredell",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "vimab aktie",
+   "value_sek": 262500.0,
+   "t": 1796396800.7653112
+  },
+  {
+   "issuer": "Dormy Corporation AB (publ)",
+   "person": "Jesper Alm",
+   "position": "Member of the Board of Directors",
+   "instrument": "Dormy Corporation AB stamaktie",
+   "value_sek": 98960.0,
+   "t": 1796396806.7699904
+  },
+  {
+   "issuer": "Balco Group AB",
+   "person": "Michael Wickell",
+   "position": "Member of the Board of Directors",
+   "instrument": "Balco Group AB",
+   "value_sek": 134200.0,
+   "t": 1796396806.7699957
+  },
+  {
+   "issuer": "M.O.B.A. Network AB (publ)",
+   "person": "Björn Mannerqvist",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "M.O.B.A. Network AB",
+   "value_sek": 250000.09999999998,
+   "t": 1796396806.7700002
+  },
+  {
+   "issuer": "Gentoo Media Inc.",
+   "person": "Jonas Warrer",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Gentoo Media Inc.",
+   "value_sek": 118583.921235,
+   "t": 1796396809.930176
+  },
+  {
+   "issuer": "Gentoo Media Inc.",
+   "person": "Jonas Warrer",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Gentoo Media Inc.",
+   "value_sek": 361411.993163,
+   "t": 1796396809.9301822
+  },
+  {
+   "issuer": "Gentoo Media Inc.",
+   "person": "Jonas Warrer",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Gentoo Media Inc.",
+   "value_sek": 152557.955,
+   "t": 1796396812.9117835
   }
  ],
  "clusters": {
   "Nodebis Applications AB (publ)": 1796383615.3731174,
   "Hasko Invest AB (publ)": 1796383618.4516706,
-  "Kjell Group AB (publ)": 1796383621.5845869
+  "Kjell Group AB (publ)": 1796383621.5845869,
+  "Gentoo Media Inc.": 1796396813.3201046
  }
 }
