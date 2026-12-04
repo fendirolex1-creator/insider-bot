@@ -1,0 +1,45 @@
+name: Insider bot
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"   # every 15 minutes
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Send a test message to Telegram"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: insider-bot
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check insider trades
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TEST_MODE: ${{ inputs.test || 'false' }}
+        run: python insider_bot.py
+
+      - name: Save memory
+        if: always()
+        run: |
+          git config user.name "insider-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add state.json 2>/dev/null || true
+          git diff --staged --quiet || git commit -m "update memory"
+          git pull --rebase || true
+          git push || true
