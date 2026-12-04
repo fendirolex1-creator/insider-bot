@@ -81,7 +81,10 @@
   "Netel Holding AB (publ)|Alireza Etemad|04/12/2026|acquisition|50000": 1796416457.7423358,
   "Nodebis Applications AB (publ)|Lars Save|03/12/2026|disposal|10552": 1796420149.326883,
   "Nodebis Applications AB (publ)|Lars Save|04/12/2026|acquisition|25234": 1796420149.326893,
-  "Nodebis Applications AB (publ)|Lars Save|04/12/2026|disposal|12142": 1796420152.1111321
+  "Nodebis Applications AB (publ)|Lars Save|04/12/2026|disposal|12142": 1796420152.1111321,
+  "Nodebis Applications AB (publ)|Lars Save|03/12/2026|disposal|21802": 1796423974.718237,
+  "Nodebis Applications AB (publ)|Lars Save|04/12/2026|disposal|15557": 1796423974.718248,
+  "Nodebis Applications AB (publ)|Lars Save|04/12/2026|acquisition|44391": 1796423974.718251
  },
  "buys": [
   {
@@ -611,6 +614,14 @@
    "instrument": "Nodebis Applications",
    "value_sek": 607887.0599999999,
    "t": 1796420149.326897
+  },
+  {
+   "issuer": "Nodebis Applications AB (publ)",
+   "person": "Lars Save",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nodebis Applications",
+   "value_sek": 1071869.5999999999,
+   "t": 1796423974.7182534
   }
  ],
  "clusters": {
