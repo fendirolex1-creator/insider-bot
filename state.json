@@ -85,7 +85,8 @@
   "Nodebis Applications AB (publ)|Lars Save|03/12/2026|disposal|21802": 1796423974.718237,
   "Nodebis Applications AB (publ)|Lars Save|04/12/2026|disposal|15557": 1796423974.718248,
   "Nodebis Applications AB (publ)|Lars Save|04/12/2026|acquisition|44391": 1796423974.718251,
-  "Micropos Medical AB (publ)|Richard Birger Forsberg|02/12/2026|acquisition|20000": 1796431518.0190036
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|02/12/2026|acquisition|20000": 1796431518.0190036,
+  "Qlife Holding AB|Thomas Warthoe|02/12/2026|subscription|415430": 1796476960.817154
  },
  "buys": [
   {
@@ -631,12 +632,21 @@
    "instrument": "Micropos Medical / SE0002834507",
    "value_sek": 29800.0,
    "t": 1796431518.0190132
+  },
+  {
+   "issuer": "Qlife Holding AB",
+   "person": "Thomas Warthoe",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Qlife Holding AB",
+   "value_sek": 386349.9,
+   "t": 1796476960.8171625
   }
  ],
  "clusters": {
   "Nodebis Applications AB (publ)": 1796383615.3731174,
   "Hasko Invest AB (publ)": 1796383618.4516706,
   "Kjell Group AB (publ)": 1796383621.5845869,
-  "Gentoo Media Inc.": 1796396813.3201046
+  "Gentoo Media Inc.": 1796396813.3201046,
+  "Qlife Holding AB": 1796476964.4022884
  }
 }
