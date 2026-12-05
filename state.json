@@ -86,7 +86,8 @@
   "Nodebis Applications AB (publ)|Lars Save|04/12/2026|disposal|15557": 1796423974.718248,
   "Nodebis Applications AB (publ)|Lars Save|04/12/2026|acquisition|44391": 1796423974.718251,
   "Micropos Medical AB (publ)|Richard Birger Forsberg|02/12/2026|acquisition|20000": 1796431518.0190036,
-  "Qlife Holding AB|Thomas Warthoe|02/12/2026|subscription|415430": 1796476960.817154
+  "Qlife Holding AB|Thomas Warthoe|02/12/2026|subscription|415430": 1796476960.817154,
+  "Qlife Holding AB|Peter Warthoe|02/12/2026|subscription|415430": 1796483722.6102443
  },
  "buys": [
   {
@@ -640,6 +641,14 @@
    "instrument": "Qlife Holding AB",
    "value_sek": 386349.9,
    "t": 1796476960.8171625
+  },
+  {
+   "issuer": "Qlife Holding AB",
+   "person": "Peter Warthoe",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Aktie",
+   "value_sek": 386349.9,
+   "t": 1796483722.6102536
   }
  ],
  "clusters": {
