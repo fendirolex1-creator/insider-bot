@@ -84,7 +84,8 @@
   "Nodebis Applications AB (publ)|Lars Save|04/12/2026|disposal|12142": 1796420152.1111321,
   "Nodebis Applications AB (publ)|Lars Save|03/12/2026|disposal|21802": 1796423974.718237,
   "Nodebis Applications AB (publ)|Lars Save|04/12/2026|disposal|15557": 1796423974.718248,
-  "Nodebis Applications AB (publ)|Lars Save|04/12/2026|acquisition|44391": 1796423974.718251
+  "Nodebis Applications AB (publ)|Lars Save|04/12/2026|acquisition|44391": 1796423974.718251,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|02/12/2026|acquisition|20000": 1796431518.0190036
  },
  "buys": [
   {
@@ -622,6 +623,14 @@
    "instrument": "Nodebis Applications",
    "value_sek": 1071869.5999999999,
    "t": 1796423974.7182534
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 29800.0,
+   "t": 1796431518.0190132
   }
  ],
  "clusters": {
