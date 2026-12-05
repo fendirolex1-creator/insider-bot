@@ -87,7 +87,8 @@
   "Nodebis Applications AB (publ)|Lars Save|04/12/2026|acquisition|44391": 1796423974.718251,
   "Micropos Medical AB (publ)|Richard Birger Forsberg|02/12/2026|acquisition|20000": 1796431518.0190036,
   "Qlife Holding AB|Thomas Warthoe|02/12/2026|subscription|415430": 1796476960.817154,
-  "Qlife Holding AB|Peter Warthoe|02/12/2026|subscription|415430": 1796483722.6102443
+  "Qlife Holding AB|Peter Warthoe|02/12/2026|subscription|415430": 1796483722.6102443,
+  "Sweden BuyersClub AB|Johan Rosenson|04/12/2026|acquisition|2714": 1796512466.8858325
  },
  "buys": [
   {
@@ -649,6 +650,14 @@
    "instrument": "Aktie",
    "value_sek": 386349.9,
    "t": 1796483722.6102536
+  },
+  {
+   "issuer": "Sweden BuyersClub AB",
+   "person": "Johan Rosenson",
+   "position": "Other senior executive",
+   "instrument": "Sweden BuyersClub AB",
+   "value_sek": 18319.5,
+   "t": 1796512466.885841
   }
  ],
  "clusters": {
