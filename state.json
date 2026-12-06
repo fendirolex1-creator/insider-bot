@@ -88,7 +88,9 @@
   "Micropos Medical AB (publ)|Richard Birger Forsberg|02/12/2026|acquisition|20000": 1796431518.0190036,
   "Qlife Holding AB|Thomas Warthoe|02/12/2026|subscription|415430": 1796476960.817154,
   "Qlife Holding AB|Peter Warthoe|02/12/2026|subscription|415430": 1796483722.6102443,
-  "Sweden BuyersClub AB|Johan Rosenson|04/12/2026|acquisition|2714": 1796512466.8858325
+  "Sweden BuyersClub AB|Johan Rosenson|04/12/2026|acquisition|2714": 1796512466.8858325,
+  "SpectraCure AB (publ)|Masoud Khayyami|30/11/2026|acquisition|1310000": 1796574040.9220629,
+  "SpectraCure AB (publ)|Masoud Khayyami|30/11/2026|acquisition|25862": 1796574040.92208
  },
  "buys": [
   {
@@ -658,6 +660,22 @@
    "instrument": "Sweden BuyersClub AB",
    "value_sek": 18319.5,
    "t": 1796512466.885841
+  },
+  {
+   "issuer": "SpectraCure AB (publ)",
+   "person": "Masoud Khayyami",
+   "position": "Member of the Board of Directors",
+   "instrument": "SpectraCure AB",
+   "value_sek": 20960.0,
+   "t": 1796574040.9220746
+  },
+  {
+   "issuer": "SpectraCure AB (publ)",
+   "person": "Masoud Khayyami",
+   "position": "Member of the Board of Directors",
+   "instrument": "Cardeon",
+   "value_sek": 1499.996,
+   "t": 1796574040.9220853
   }
  ],
  "clusters": {
