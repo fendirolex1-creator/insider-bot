@@ -91,7 +91,10 @@
   "Sweden BuyersClub AB|Johan Rosenson|04/12/2026|acquisition|2714": 1796512466.8858325,
   "SpectraCure AB (publ)|Masoud Khayyami|30/11/2026|acquisition|1310000": 1796574040.9220629,
   "SpectraCure AB (publ)|Masoud Khayyami|30/11/2026|acquisition|25862": 1796574040.92208,
-  "ShaMaran Petroleum Ltd.|Garrett Soden|02/12/2026|allotment|8160000": 1796616465.4139814
+  "ShaMaran Petroleum Ltd.|Garrett Soden|02/12/2026|allotment|8160000": 1796616465.4139814,
+  "Volati AB|Björn Garat|02/12/2026|acquisition|19835": 1796633232.1035614,
+  "Volati AB|Björn Garat|04/12/2026|acquisition|295876": 1796633234.2847776,
+  "AGES Industri AB|Vibeke Gyllenram|03/12/2026|acquisition|567": 1796633234.701284
  },
  "buys": [
   {
@@ -677,6 +680,30 @@
    "instrument": "Cardeon",
    "value_sek": 1499.996,
    "t": 1796574040.9220853
+  },
+  {
+   "issuer": "Volati AB",
+   "person": "Björn Garat",
+   "position": "Member of the Board of Directors",
+   "instrument": "Volati AB",
+   "value_sek": 464172.7195,
+   "t": 1796633232.1035702
+  },
+  {
+   "issuer": "Volati AB",
+   "person": "Björn Garat",
+   "position": "Member of the Board of Directors",
+   "instrument": "Volati AB",
+   "value_sek": 7038411.3,
+   "t": 1796633234.284788
+  },
+  {
+   "issuer": "AGES Industri AB",
+   "person": "Vibeke Gyllenram",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "AGES Industri AB ser. B",
+   "value_sek": 24607.8,
+   "t": 1796633234.7012942
   }
  ],
  "clusters": {
