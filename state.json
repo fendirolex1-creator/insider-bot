@@ -103,7 +103,13 @@
   "Sweden BuyersClub AB|Emil Henriksson|03/12/2026|acquisition|2300": 1796642833.5092547,
   "Sweden BuyersClub AB|Emil Henriksson|04/12/2026|acquisition|1400": 1796642833.509266,
   "Qlife Holding AB|Lars Bangsgaard|02/12/2026|allotment|466444": 1796642833.5092707,
-  "Gentoo Media Inc.|Mateusz Juroszek|04/12/2026|acquisition|28500": 1796642833.5092733
+  "Gentoo Media Inc.|Mateusz Juroszek|04/12/2026|acquisition|28500": 1796642833.5092733,
+  "BAHNHOF AB (PUBL)|ANDERS JENSEN|04/12/2026|disposal|4000": 1796646833.4278812,
+  "EQL Pharma AB|Christer fåhraeus|04/12/2026|acquisition|19975": 1796646833.4278934,
+  "EQL Pharma AB|Christer fåhraeus|03/12/2026|acquisition|5717": 1796646836.850417,
+  "EQL Pharma AB|Christer fåhraeus|07/12/2026|acquisition|2610": 1796646836.850431,
+  "Sustainable Energy Solutions Sweden Holding AB|Hans Andréasson|04/12/2026|acquisition|100000000": 1796646836.8504353,
+  "Qlife Holding AB|Peter Warthoe|02/12/2026|subscription|417618": 1796646836.8504388
  },
  "buys": [
   {
@@ -769,6 +775,46 @@
    "instrument": "Gentoo Media Inc.",
    "value_sek": 135023.31,
    "t": 1796642833.509275
+  },
+  {
+   "issuer": "EQL Pharma AB",
+   "person": "Christer fåhraeus",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "EQL Pharma",
+   "value_sek": 458026.75,
+   "t": 1796646833.4278975
+  },
+  {
+   "issuer": "EQL Pharma AB",
+   "person": "Christer fåhraeus",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "EQL Pharma",
+   "value_sek": 125716.82999999999,
+   "t": 1796646836.8504272
+  },
+  {
+   "issuer": "EQL Pharma AB",
+   "person": "Christer fåhraeus",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "EQL Pharma",
+   "value_sek": 62065.8,
+   "t": 1796646836.8504333
+  },
+  {
+   "issuer": "Sustainable Energy Solutions Sweden Holding AB",
+   "person": "Hans Andréasson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Sustainable Energy Solutions Sweden Holding",
+   "value_sek": 100000.0,
+   "t": 1796646836.8504372
+  },
+  {
+   "issuer": "Qlife Holding AB",
+   "person": "Peter Warthoe",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Aktie",
+   "value_sek": 388384.74000000005,
+   "t": 1796646836.850441
   }
  ],
  "clusters": {
