@@ -94,7 +94,12 @@
   "ShaMaran Petroleum Ltd.|Garrett Soden|02/12/2026|allotment|8160000": 1796616465.4139814,
   "Volati AB|Björn Garat|02/12/2026|acquisition|19835": 1796633232.1035614,
   "Volati AB|Björn Garat|04/12/2026|acquisition|295876": 1796633234.2847776,
-  "AGES Industri AB|Vibeke Gyllenram|03/12/2026|acquisition|567": 1796633234.701284
+  "AGES Industri AB|Vibeke Gyllenram|03/12/2026|acquisition|567": 1796633234.701284,
+  "MOMENT GROUP AB|Leif West|04/12/2026|acquisition|3783": 1796638452.8095865,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|04/12/2026|acquisition|12604": 1796638452.8095996,
+  "Amido AB (publ)|David Wästberg|03/12/2026|acquisition|20000": 1796638452.8096046,
+  "Amido AB (publ)|David Wästberg|04/12/2026|acquisition|30000": 1796638452.8096077,
+  "Camurus AB|Richard Jameson|04/12/2026|disposal|3000": 1796638452.80961
  },
  "buys": [
   {
@@ -704,6 +709,38 @@
    "instrument": "AGES Industri AB ser. B",
    "value_sek": 24607.8,
    "t": 1796633234.7012942
+  },
+  {
+   "issuer": "MOMENT GROUP AB",
+   "person": "Leif West",
+   "position": "Member of the Board of Directors",
+   "instrument": "Moment Group AB",
+   "value_sek": 19315.6197,
+   "t": 1796638452.8095953
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 20256.4,
+   "t": 1796638452.8096027
+  },
+  {
+   "issuer": "Amido AB (publ)",
+   "person": "David Wästberg",
+   "position": "Member of the Board of Directors",
+   "instrument": "Amido",
+   "value_sek": 82800.0,
+   "t": 1796638452.8096063
+  },
+  {
+   "issuer": "Amido AB (publ)",
+   "person": "David Wästberg",
+   "position": "Member of the Board of Directors",
+   "instrument": "Amido",
+   "value_sek": 121500.0,
+   "t": 1796638452.809609
   }
  ],
  "clusters": {
