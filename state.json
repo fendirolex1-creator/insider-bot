@@ -131,7 +131,8 @@
   "Gentoo Media Inc|Jonas Warrer|07/12/2026|acquisition|100000": 1796675381.9167752,
   "Careium AB (publ)|Tove Christiansson|07/12/2026|acquisition|7000": 1796675382.379294,
   "Brinova Fastigheter AB (publ)|Jacob Karlsson|04/12/2026|acquisition|150000": 1796675382.3793054,
-  "Brinova Fastigheter AB (publ)|Jacob Karlsson|04/12/2026|disposal|150000": 1796675385.3547344
+  "Brinova Fastigheter AB (publ)|Jacob Karlsson|04/12/2026|disposal|150000": 1796675385.3547344,
+  "Latvian Forest Company AB|Fredrik Brandhorst-Satzkorn|07/12/2026|acquisition|16000": 1796679283.503512
  },
  "buys": [
   {
@@ -941,6 +942,14 @@
    "instrument": "Brinova Fastigheter AB ser. B",
    "value_sek": 1665000.0,
    "t": 1796675382.379308
+  },
+  {
+   "issuer": "Latvian Forest Company AB",
+   "person": "Fredrik Brandhorst-Satzkorn",
+   "position": "Member of the Board of Directors",
+   "instrument": "Latvian Forest B",
+   "value_sek": 127680.0,
+   "t": 1796679283.5035198
   }
  ],
  "clusters": {
