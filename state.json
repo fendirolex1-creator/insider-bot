@@ -122,7 +122,11 @@
   "Profoto Holding AB (publ)|Vegard Søraunet|04/12/2026|acquisition|1255000": 1796657053.9006844,
   "Svevik Industri AB|Fredrik Grevelius|07/12/2026|acquisition|2267": 1796661266.457952,
   "Avanza Bank AB|Mikael Kubista|07/12/2026|acquisition|997132": 1796665459.8298943,
-  "Moberg Pharma AB (publ)|Richard Ding|07/12/2026|acquisition|500": 1796665459.8299046
+  "Moberg Pharma AB (publ)|Richard Ding|07/12/2026|acquisition|500": 1796665459.8299046,
+  "Ferronordic AB|Fredrik Isberg|07/12/2026|disposal|7500": 1796669204.3557,
+  "Ferronordic AB|Fredrik Isberg|04/12/2026|disposal|8168": 1796669204.3557098,
+  "Ferronordic AB|Fredrik Isberg|03/12/2026|disposal|4332": 1796669204.3557136,
+  "NCAB Group AB (publ)|Ann Juviken|07/12/2026|acquisition|700": 1796669204.355716
  },
  "buys": [
   {
@@ -892,6 +896,14 @@
    "instrument": "Moberg Pharma AB",
    "value_sek": 4625.0,
    "t": 1796665459.8299077
+  },
+  {
+   "issuer": "NCAB Group AB (publ)",
+   "person": "Ann Juviken",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "NCAB Group AB",
+   "value_sek": 49637.9,
+   "t": 1796669204.3557186
   }
  ],
  "clusters": {
