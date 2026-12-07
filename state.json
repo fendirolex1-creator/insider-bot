@@ -126,7 +126,12 @@
   "Ferronordic AB|Fredrik Isberg|07/12/2026|disposal|7500": 1796669204.3557,
   "Ferronordic AB|Fredrik Isberg|04/12/2026|disposal|8168": 1796669204.3557098,
   "Ferronordic AB|Fredrik Isberg|03/12/2026|disposal|4332": 1796669204.3557136,
-  "NCAB Group AB (publ)|Ann Juviken|07/12/2026|acquisition|700": 1796669204.355716
+  "NCAB Group AB (publ)|Ann Juviken|07/12/2026|acquisition|700": 1796669204.355716,
+  "Gentoo Media Inc|Jonas Warrer|04/12/2026|acquisition|176239": 1796675378.8778942,
+  "Gentoo Media Inc|Jonas Warrer|07/12/2026|acquisition|100000": 1796675381.9167752,
+  "Careium AB (publ)|Tove Christiansson|07/12/2026|acquisition|7000": 1796675382.379294,
+  "Brinova Fastigheter AB (publ)|Jacob Karlsson|04/12/2026|acquisition|150000": 1796675382.3793054,
+  "Brinova Fastigheter AB (publ)|Jacob Karlsson|04/12/2026|disposal|150000": 1796675385.3547344
  },
  "buys": [
   {
@@ -904,6 +909,38 @@
    "instrument": "NCAB Group AB",
    "value_sek": 49637.9,
    "t": 1796669204.3557186
+  },
+  {
+   "issuer": "Gentoo Media Inc",
+   "person": "Jonas Warrer",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Gentoo Media Inc",
+   "value_sek": 735092.8690000001,
+   "t": 1796675378.877902
+  },
+  {
+   "issuer": "Gentoo Media Inc",
+   "person": "Jonas Warrer",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Gentoo Media Inc",
+   "value_sek": 450600.0,
+   "t": 1796675381.9167867
+  },
+  {
+   "issuer": "Careium AB (publ)",
+   "person": "Tove Christiansson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Careium AB",
+   "value_sek": 206500.0,
+   "t": 1796675382.3793025
+  },
+  {
+   "issuer": "Brinova Fastigheter AB (publ)",
+   "person": "Jacob Karlsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Brinova Fastigheter AB ser. B",
+   "value_sek": 1665000.0,
+   "t": 1796675382.379308
   }
  ],
  "clusters": {
