@@ -120,7 +120,9 @@
   "Clas Ohlson Aktiebolag|Kenneth Bengtsson|04/12/2026|acquisition|4000": 1796657050.9337802,
   "Clas Ohlson Aktiebolag|Kenneth Bengtsson|04/12/2026|disposal|4000": 1796657053.9006722,
   "Profoto Holding AB (publ)|Vegard Søraunet|04/12/2026|acquisition|1255000": 1796657053.9006844,
-  "Svevik Industri AB|Fredrik Grevelius|07/12/2026|acquisition|2267": 1796661266.457952
+  "Svevik Industri AB|Fredrik Grevelius|07/12/2026|acquisition|2267": 1796661266.457952,
+  "Avanza Bank AB|Mikael Kubista|07/12/2026|acquisition|997132": 1796665459.8298943,
+  "Moberg Pharma AB (publ)|Richard Ding|07/12/2026|acquisition|500": 1796665459.8299046
  },
  "buys": [
   {
@@ -874,6 +876,22 @@
    "instrument": "Svevik Industri",
    "value_sek": 111083.0,
    "t": 1796661266.4579601
+  },
+  {
+   "issuer": "Avanza Bank AB",
+   "person": "Mikael Kubista",
+   "position": "Member of the Board of Directors",
+   "instrument": "LEVBIO",
+   "value_sek": 219369.04,
+   "t": 1796665459.8299012
+  },
+  {
+   "issuer": "Moberg Pharma AB (publ)",
+   "person": "Richard Ding",
+   "position": "Member of the Board of Directors",
+   "instrument": "Moberg Pharma AB",
+   "value_sek": 4625.0,
+   "t": 1796665459.8299077
   }
  ],
  "clusters": {
