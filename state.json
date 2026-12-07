@@ -119,7 +119,8 @@
   "SECTRA AB|Per Andersnäs|07/12/2026|disposal|1000": 1796657050.9337778,
   "Clas Ohlson Aktiebolag|Kenneth Bengtsson|04/12/2026|acquisition|4000": 1796657050.9337802,
   "Clas Ohlson Aktiebolag|Kenneth Bengtsson|04/12/2026|disposal|4000": 1796657053.9006722,
-  "Profoto Holding AB (publ)|Vegard Søraunet|04/12/2026|acquisition|1255000": 1796657053.9006844
+  "Profoto Holding AB (publ)|Vegard Søraunet|04/12/2026|acquisition|1255000": 1796657053.9006844,
+  "Svevik Industri AB|Fredrik Grevelius|07/12/2026|acquisition|2267": 1796661266.457952
  },
  "buys": [
   {
@@ -865,6 +866,14 @@
    "instrument": "Aktie",
    "value_sek": 6275000.0,
    "t": 1796657053.9006884
+  },
+  {
+   "issuer": "Svevik Industri AB",
+   "person": "Fredrik Grevelius",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Svevik Industri",
+   "value_sek": 111083.0,
+   "t": 1796661266.4579601
   }
  ],
  "clusters": {
