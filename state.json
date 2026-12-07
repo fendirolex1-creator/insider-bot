@@ -109,7 +109,17 @@
   "EQL Pharma AB|Christer fåhraeus|03/12/2026|acquisition|5717": 1796646836.850417,
   "EQL Pharma AB|Christer fåhraeus|07/12/2026|acquisition|2610": 1796646836.850431,
   "Sustainable Energy Solutions Sweden Holding AB|Hans Andréasson|04/12/2026|acquisition|100000000": 1796646836.8504353,
-  "Qlife Holding AB|Peter Warthoe|02/12/2026|subscription|417618": 1796646836.8504388
+  "Qlife Holding AB|Peter Warthoe|02/12/2026|subscription|417618": 1796646836.8504388,
+  "InCoax Networks AB|Lars Anders Nilsson|04/12/2026|subscription|22773480": 1796657050.9337482,
+  "Nordisk Bergteknik AB (publ)|Oscar Rolfsson|04/12/2026|acquisition|10000": 1796657050.9337597,
+  "Amhult 2 AB|Eigil Jakobsen|07/12/2026|disposal|378": 1796657050.9337654,
+  "Brock Milton Capital AB|Lukas Lindkvist|03/12/2026|disposal|1666": 1796657050.9337692,
+  "Brock Milton Capital AB|Lukas Lindkvist|04/12/2026|disposal|700": 1796657050.9337718,
+  "Nordisk Bergteknik AB (publ)|Göran Näsholm|07/12/2026|acquisition|15000": 1796657050.9337747,
+  "SECTRA AB|Per Andersnäs|07/12/2026|disposal|1000": 1796657050.9337778,
+  "Clas Ohlson Aktiebolag|Kenneth Bengtsson|04/12/2026|acquisition|4000": 1796657050.9337802,
+  "Clas Ohlson Aktiebolag|Kenneth Bengtsson|04/12/2026|disposal|4000": 1796657053.9006722,
+  "Profoto Holding AB (publ)|Vegard Søraunet|04/12/2026|acquisition|1255000": 1796657053.9006844
  },
  "buys": [
   {
@@ -815,6 +825,46 @@
    "instrument": "Aktie",
    "value_sek": 388384.74000000005,
    "t": 1796646836.850441
+  },
+  {
+   "issuer": "InCoax Networks AB",
+   "person": "Lars Anders Nilsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "InCoax Networks AB BTA",
+   "value_sek": 227734.80000000002,
+   "t": 1796657050.9337566
+  },
+  {
+   "issuer": "Nordisk Bergteknik AB (publ)",
+   "person": "Oscar Rolfsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Nordisk Bergteknik AB ser. B",
+   "value_sek": 75800.0,
+   "t": 1796657050.9337633
+  },
+  {
+   "issuer": "Nordisk Bergteknik AB (publ)",
+   "person": "Göran Näsholm",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nordisk Bergteknik AB ser. B",
+   "value_sek": 114000.0,
+   "t": 1796657050.9337764
+  },
+  {
+   "issuer": "Clas Ohlson Aktiebolag",
+   "person": "Kenneth Bengtsson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Clas Ohlson AB ser. B",
+   "value_sek": 2168000.0,
+   "t": 1796657050.933782
+  },
+  {
+   "issuer": "Profoto Holding AB (publ)",
+   "person": "Vegard Søraunet",
+   "position": "Member of the Board of Directors",
+   "instrument": "Aktie",
+   "value_sek": 6275000.0,
+   "t": 1796657053.9006884
   }
  ],
  "clusters": {
@@ -822,6 +872,7 @@
   "Hasko Invest AB (publ)": 1796383618.4516706,
   "Kjell Group AB (publ)": 1796383621.5845869,
   "Gentoo Media Inc.": 1796396813.3201046,
-  "Qlife Holding AB": 1796476964.4022884
+  "Qlife Holding AB": 1796476964.4022884,
+  "Nordisk Bergteknik AB (publ)": 1796657059.895064
  }
 }
