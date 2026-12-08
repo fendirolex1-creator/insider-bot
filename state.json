@@ -137,7 +137,9 @@
   "Sensys Gatso Group AB|Mark Talbot|07/12/2026|acquisition|1000": 1796718590.056702,
   "Studentbostäder i Norden AB (publ)|Leiv Synnes|04/12/2026|acquisition|61492": 1796718590.0567136,
   "Studentbostäder i Norden AB (publ)|Leiv Synnes|07/12/2026|acquisition|28923": 1796718590.0567183,
-  "RugVista Group AB (publ)|Martin Benckert|08/12/2026|acquisition|60000": 1796723210.4746606
+  "RugVista Group AB (publ)|Martin Benckert|08/12/2026|acquisition|60000": 1796723210.4746606,
+  "Moberg Pharma AB (publ)|Richard Ding|08/12/2026|acquisition|1000": 1796736981.8973796,
+  "Gentoo Media Inc.|Mateusz Juroszek|07/12/2026|acquisition|34838": 1796736981.8973908
  },
  "buys": [
   {
@@ -987,6 +989,22 @@
    "instrument": "RugVista Group AB",
    "value_sek": 5100000.0,
    "t": 1796723210.474668
+  },
+  {
+   "issuer": "Moberg Pharma AB (publ)",
+   "person": "Richard Ding",
+   "position": "Member of the Board of Directors",
+   "instrument": "Moberg Pharma AB (publ)",
+   "value_sek": 9200.0,
+   "t": 1796736981.8973875
+  },
+  {
+   "issuer": "Gentoo Media Inc.",
+   "person": "Mateusz Juroszek",
+   "position": "Member of the Board of Directors",
+   "instrument": "Gentoo Media Inc.",
+   "value_sek": 156085.38816,
+   "t": 1796736981.8973935
   }
  ],
  "clusters": {
