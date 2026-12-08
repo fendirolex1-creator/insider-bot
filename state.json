@@ -136,7 +136,8 @@
   "Front Ventures AB (publ) (556935-4946)|Jonas Malmgren|07/12/2026|disposal|4590": 1796708559.2832382,
   "Sensys Gatso Group AB|Mark Talbot|07/12/2026|acquisition|1000": 1796718590.056702,
   "Studentbostäder i Norden AB (publ)|Leiv Synnes|04/12/2026|acquisition|61492": 1796718590.0567136,
-  "Studentbostäder i Norden AB (publ)|Leiv Synnes|07/12/2026|acquisition|28923": 1796718590.0567183
+  "Studentbostäder i Norden AB (publ)|Leiv Synnes|07/12/2026|acquisition|28923": 1796718590.0567183,
+  "RugVista Group AB (publ)|Martin Benckert|08/12/2026|acquisition|60000": 1796723210.4746606
  },
  "buys": [
   {
@@ -978,6 +979,14 @@
    "instrument": "Aktie",
    "value_sek": 33874.6176,
    "t": 1796718590.05672
+  },
+  {
+   "issuer": "RugVista Group AB (publ)",
+   "person": "Martin Benckert",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "RugVista Group AB",
+   "value_sek": 5100000.0,
+   "t": 1796723210.474668
   }
  ],
  "clusters": {
