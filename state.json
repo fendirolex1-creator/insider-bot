@@ -139,7 +139,10 @@
   "Studentbostäder i Norden AB (publ)|Leiv Synnes|07/12/2026|acquisition|28923": 1796718590.0567183,
   "RugVista Group AB (publ)|Martin Benckert|08/12/2026|acquisition|60000": 1796723210.4746606,
   "Moberg Pharma AB (publ)|Richard Ding|08/12/2026|acquisition|1000": 1796736981.8973796,
-  "Gentoo Media Inc.|Mateusz Juroszek|07/12/2026|acquisition|34838": 1796736981.8973908
+  "Gentoo Media Inc.|Mateusz Juroszek|07/12/2026|acquisition|34838": 1796736981.8973908,
+  "Synexo Group|Haavard Traa|26/11/2026|acquisition|525000": 1796749901.2739325,
+  "Synexo Group|Haavard Traa|27/11/2026|acquisition|350000": 1796749901.2739432,
+  "Synexo Group|Haavard Traa|01/12/2026|acquisition|149522": 1796749901.273948
  },
  "buys": [
   {
@@ -1005,6 +1008,30 @@
    "instrument": "Gentoo Media Inc.",
    "value_sek": 156085.38816,
    "t": 1796736981.8973935
+  },
+  {
+   "issuer": "Synexo Group",
+   "person": "Haavard Traa",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Synexo Group AB",
+   "value_sek": 68250.0,
+   "t": 1796749901.2739396
+  },
+  {
+   "issuer": "Synexo Group",
+   "person": "Haavard Traa",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Synexo Group AB",
+   "value_sek": 45500.0,
+   "t": 1796749901.2739463
+  },
+  {
+   "issuer": "Synexo Group",
+   "person": "Haavard Traa",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Synexo Group AB",
+   "value_sek": 18690.25,
+   "t": 1796749901.2739499
   }
  ],
  "clusters": {
