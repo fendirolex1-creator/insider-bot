@@ -143,7 +143,8 @@
   "Synexo Group|Haavard Traa|26/11/2026|acquisition|525000": 1796749901.2739325,
   "Synexo Group|Haavard Traa|27/11/2026|acquisition|350000": 1796749901.2739432,
   "Synexo Group|Haavard Traa|01/12/2026|acquisition|149522": 1796749901.273948,
-  "IDL Diagnostics AB|Gustav Sten|08/12/2026|acquisition|300000": 1796753258.4740188
+  "IDL Diagnostics AB|Gustav Sten|08/12/2026|acquisition|300000": 1796753258.4740188,
+  "Nodebis Applications AB (publ)|Lars Save|08/12/2026|acquisition|7000": 1796761536.2501247
  },
  "buys": [
   {
@@ -1041,6 +1042,14 @@
    "instrument": "IDL Diagnostics AB",
    "value_sek": 80700.0,
    "t": 1796753258.4740264
+  },
+  {
+   "issuer": "Nodebis Applications AB (publ)",
+   "person": "Lars Save",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nodebis Applications",
+   "value_sek": 174510.0,
+   "t": 1796761536.2501333
   }
  ],
  "clusters": {
