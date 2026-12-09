@@ -150,7 +150,9 @@
   "Vaccinium Holding ApS|Karl Kristian Bergman Jensen|04/12/2026|disposal|10000": 1796772754.9972525,
   "Micropos Medical AB (publ)|Richard Birger Forsberg|07/12/2026|acquisition|4502": 1796807000.7013848,
   "Micropos Medical AB (publ)|Richard Birger Forsberg|08/12/2026|acquisition|27768": 1796807000.701397,
-  "Gentoo Media Inc.|Mateusz Juroszek|08/12/2026|acquisition|24500": 1796807000.7014008
+  "Gentoo Media Inc.|Mateusz Juroszek|08/12/2026|acquisition|24500": 1796807000.7014008,
+  "NOTE AB (publ)|Johan Hagberg|08/12/2026|acquisition|666": 1796814023.8236203,
+  "Svedbergs Group AB|Ann-Sofie Davidsson|07/12/2026|disposal|1578": 1796814023.823633
  },
  "buys": [
   {
@@ -1080,6 +1082,14 @@
    "instrument": "Gentoo Media Inc.",
    "value_sek": 119141.04999999999,
    "t": 1796807000.7014024
+  },
+  {
+   "issuer": "NOTE AB (publ)",
+   "person": "Johan Hagberg",
+   "position": "Member of the Board of Directors",
+   "instrument": "NOTE AB",
+   "value_sek": 96769.8,
+   "t": 1796814023.8236291
   }
  ],
  "clusters": {
