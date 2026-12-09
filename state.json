@@ -170,7 +170,9 @@
   "IMHO Intermedia House AB|Lars Joachim Rambe|07/12/2026|disposal|400000": 1796839082.9889367,
   "IMHO Intermedia House AB|Lars Joachim Rambe|08/12/2026|acquisition|150000": 1796839082.9889393,
   "IMHO Intermedia House AB|Lars Joachim Rambe|09/12/2026|acquisition|200000": 1796839082.9889426,
-  "Yubico AB|Patrik Tigerschiöld|09/12/2026|disposal|4000": 1796847752.1547165
+  "Yubico AB|Patrik Tigerschiöld|09/12/2026|disposal|4000": 1796847752.1547165,
+  "Arbona AB|Fredrik Isberg|07/12/2026|acquisition|5000": 1796852389.7953517,
+  "Eniro Group AB|Fredrik Crafoord|04/12/2026|disposal|16982": 1796852389.7953622
  },
  "buys": [
   {
@@ -1220,6 +1222,14 @@
    "instrument": "Hoi Publishing B",
    "value_sek": 5600.0,
    "t": 1796839082.9889443
+  },
+  {
+   "issuer": "Arbona AB",
+   "person": "Fredrik Isberg",
+   "position": "Member of the Board of Directors",
+   "instrument": "Arbona A",
+   "value_sek": 18650.0,
+   "t": 1796852389.795359
   }
  ],
  "clusters": {
@@ -1228,6 +1238,7 @@
   "Kjell Group AB (publ)": 1796383621.5845869,
   "Gentoo Media Inc.": 1796396813.3201046,
   "Qlife Holding AB": 1796476964.4022884,
-  "Nordisk Bergteknik AB (publ)": 1796657059.895064
+  "Nordisk Bergteknik AB (publ)": 1796657059.895064,
+  "Arbona AB": 1796852392.8529973
  }
 }
