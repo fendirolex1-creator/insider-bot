@@ -152,7 +152,11 @@
   "Micropos Medical AB (publ)|Richard Birger Forsberg|08/12/2026|acquisition|27768": 1796807000.701397,
   "Gentoo Media Inc.|Mateusz Juroszek|08/12/2026|acquisition|24500": 1796807000.7014008,
   "NOTE AB (publ)|Johan Hagberg|08/12/2026|acquisition|666": 1796814023.8236203,
-  "Svedbergs Group AB|Ann-Sofie Davidsson|07/12/2026|disposal|1578": 1796814023.823633
+  "Svedbergs Group AB|Ann-Sofie Davidsson|07/12/2026|disposal|1578": 1796814023.823633,
+  "Orexo AB|Friedrich von Bohlen|26/11/2026|acquisition|371900": 1796820009.5926108,
+  "Image Systems AB|Erik Swerup|04/12/2026|acquisition|12256": 1796820012.9278247,
+  "Image Systems AB|Erik Swerup|08/12/2026|acquisition|15000": 1796820012.927839,
+  "Image Systems AB|Erik Swerup|09/12/2026|acquisition|10000": 1796820012.9278433
  },
  "buys": [
   {
@@ -1090,6 +1094,38 @@
    "instrument": "NOTE AB",
    "value_sek": 96769.8,
    "t": 1796814023.8236291
+  },
+  {
+   "issuer": "Orexo AB",
+   "person": "Friedrich von Bohlen",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Orexo AB",
+   "value_sek": 297520.0,
+   "t": 1796820009.592619
+  },
+  {
+   "issuer": "Image Systems AB",
+   "person": "Erik Swerup",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Image Systems AB",
+   "value_sek": 7938.211200000001,
+   "t": 1796820012.9278345
+  },
+  {
+   "issuer": "Image Systems AB",
+   "person": "Erik Swerup",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Image Systems AB",
+   "value_sek": 8928.0,
+   "t": 1796820012.9278414
+  },
+  {
+   "issuer": "Image Systems AB",
+   "person": "Erik Swerup",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Image Systems AB",
+   "value_sek": 5750.0,
+   "t": 1796820012.9278448
   }
  ],
  "clusters": {
