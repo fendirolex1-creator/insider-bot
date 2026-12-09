@@ -156,7 +156,12 @@
   "Orexo AB|Friedrich von Bohlen|26/11/2026|acquisition|371900": 1796820009.5926108,
   "Image Systems AB|Erik Swerup|04/12/2026|acquisition|12256": 1796820012.9278247,
   "Image Systems AB|Erik Swerup|08/12/2026|acquisition|15000": 1796820012.927839,
-  "Image Systems AB|Erik Swerup|09/12/2026|acquisition|10000": 1796820012.9278433
+  "Image Systems AB|Erik Swerup|09/12/2026|acquisition|10000": 1796820012.9278433,
+  "Sensys Gatso Group AB|Claes Ödman|09/12/2026|acquisition|5434": 1796826895.45558,
+  "SARSYS-ASFT AB|Mikael Larsson|07/12/2026|acquisition|20000": 1796826895.4555926,
+  "SARSYS-ASFT AB|Mikael Larsson|08/12/2026|acquisition|15000": 1796826895.4555986,
+  "SARSYS-ASFT AB|Mikael Larsson|09/12/2026|acquisition|18484": 1796826895.4556022,
+  "engcon AB|Stig Engström|09/12/2026|acquisition|1400": 1796826895.4556055
  },
  "buys": [
   {
@@ -1126,6 +1131,46 @@
    "instrument": "Image Systems AB",
    "value_sek": 5750.0,
    "t": 1796820012.9278448
+  },
+  {
+   "issuer": "Sensys Gatso Group AB",
+   "person": "Claes Ödman",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Aktie",
+   "value_sek": 197597.6,
+   "t": 1796826895.4555886
+  },
+  {
+   "issuer": "SARSYS-ASFT AB",
+   "person": "Mikael Larsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "SARSYS-ASFT",
+   "value_sek": 10580.0,
+   "t": 1796826895.4555967
+  },
+  {
+   "issuer": "SARSYS-ASFT AB",
+   "person": "Mikael Larsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "SARSYS-ASFT",
+   "value_sek": 8070.000000000001,
+   "t": 1796826895.455601
+  },
+  {
+   "issuer": "SARSYS-ASFT AB",
+   "person": "Mikael Larsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "SARSYS-ASFT",
+   "value_sek": 9796.52,
+   "t": 1796826895.455604
+  },
+  {
+   "issuer": "engcon AB",
+   "person": "Stig Engström",
+   "position": "Member of the Board of Directors",
+   "instrument": "engcon AB ser. B",
+   "value_sek": 66500.0,
+   "t": 1796826895.4556074
   }
  ],
  "clusters": {
