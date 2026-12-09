@@ -161,7 +161,8 @@
   "SARSYS-ASFT AB|Mikael Larsson|07/12/2026|acquisition|20000": 1796826895.4555926,
   "SARSYS-ASFT AB|Mikael Larsson|08/12/2026|acquisition|15000": 1796826895.4555986,
   "SARSYS-ASFT AB|Mikael Larsson|09/12/2026|acquisition|18484": 1796826895.4556022,
-  "engcon AB|Stig Engström|09/12/2026|acquisition|1400": 1796826895.4556055
+  "engcon AB|Stig Engström|09/12/2026|acquisition|1400": 1796826895.4556055,
+  "NFABG|Ola Carlsson|08/12/2026|acquisition|556": 1796833387.9002864
  },
  "buys": [
   {
@@ -1171,6 +1172,14 @@
    "instrument": "engcon AB ser. B",
    "value_sek": 66500.0,
    "t": 1796826895.4556074
+  },
+  {
+   "issuer": "NFABG",
+   "person": "Ola Carlsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Nordic Flanges Group AB",
+   "value_sek": 15012.0,
+   "t": 1796833387.9002953
   }
  ],
  "clusters": {
