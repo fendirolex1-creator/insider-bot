@@ -172,7 +172,10 @@
   "IMHO Intermedia House AB|Lars Joachim Rambe|09/12/2026|acquisition|200000": 1796839082.9889426,
   "Yubico AB|Patrik Tigerschiöld|09/12/2026|disposal|4000": 1796847752.1547165,
   "Arbona AB|Fredrik Isberg|07/12/2026|acquisition|5000": 1796852389.7953517,
-  "Eniro Group AB|Fredrik Crafoord|04/12/2026|disposal|16982": 1796852389.7953622
+  "Eniro Group AB|Fredrik Crafoord|04/12/2026|disposal|16982": 1796852389.7953622,
+  "Logistea AB (publ)|Mia Arnhult|07/12/2026|disposal|11935": 1796856584.025694,
+  "Corem Property Group AB|Rutger Arnhult|04/12/2026|acquisition|75000": 1796856584.0257041,
+  "Corem Property Group AB|Rutger Arnhult|07/12/2026|acquisition|25000": 1796856584.0257092
  },
  "buys": [
   {
@@ -1230,6 +1233,22 @@
    "instrument": "Arbona A",
    "value_sek": 18650.0,
    "t": 1796852389.795359
+  },
+  {
+   "issuer": "Corem Property Group AB",
+   "person": "Rutger Arnhult",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Corem Property Group AB ser. B",
+   "value_sek": 178500.0,
+   "t": 1796856584.025707
+  },
+  {
+   "issuer": "Corem Property Group AB",
+   "person": "Rutger Arnhult",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Corem Property Group AB ser. B",
+   "value_sek": 59250.0,
+   "t": 1796856584.0257108
   }
  ],
  "clusters": {
