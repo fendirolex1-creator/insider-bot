@@ -147,7 +147,10 @@
   "Nodebis Applications AB (publ)|Lars Save|08/12/2026|acquisition|7000": 1796761536.2501247,
   "Vaccinium Holding ApS|Karl Kristian Bergman Jensen|26/11/2026|disposal|10000": 1796772754.9972365,
   "Vaccinium Holding ApS|Karl Kristian Bergman Jensen|01/12/2026|disposal|10000": 1796772754.9972477,
-  "Vaccinium Holding ApS|Karl Kristian Bergman Jensen|04/12/2026|disposal|10000": 1796772754.9972525
+  "Vaccinium Holding ApS|Karl Kristian Bergman Jensen|04/12/2026|disposal|10000": 1796772754.9972525,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|07/12/2026|acquisition|4502": 1796807000.7013848,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|08/12/2026|acquisition|27768": 1796807000.701397,
+  "Gentoo Media Inc.|Mateusz Juroszek|08/12/2026|acquisition|24500": 1796807000.7014008
  },
  "buys": [
   {
@@ -1053,6 +1056,30 @@
    "instrument": "Nodebis Applications",
    "value_sek": 174510.0,
    "t": 1796761536.2501333
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 7068.14,
+   "t": 1796807000.7013936
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 43497.72,
+   "t": 1796807000.7013996
+  },
+  {
+   "issuer": "Gentoo Media Inc.",
+   "person": "Mateusz Juroszek",
+   "position": "Member of the Board of Directors",
+   "instrument": "Gentoo Media Inc.",
+   "value_sek": 119141.04999999999,
+   "t": 1796807000.7014024
   }
  ],
  "clusters": {
