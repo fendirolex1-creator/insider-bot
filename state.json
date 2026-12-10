@@ -188,7 +188,8 @@
   "Skanska AB|Åsa Söderström Winberg|10/12/2026|disposal|2000": 1796901562.2757826,
   "Skanska AB|Åsa Söderström Winberg|10/12/2026|acquisition|2000": 1796901562.2757957,
   "Absolent Air Care Group AB|Rene Joppi|10/12/2026|acquisition|1500": 1796901565.431551,
-  "Investor Aktiebolag|Daniel Nodhäll|10/12/2026|acquisition|2000": 1796907991.5969312
+  "Investor Aktiebolag|Daniel Nodhäll|10/12/2026|acquisition|2000": 1796907991.5969312,
+  "Lundin Mining Corporation|Adam Ian Lundin|09/12/2026|acquisition|500000": 1796921511.7580986
  },
  "buys": [
   {
@@ -1350,6 +1351,14 @@
    "instrument": "Investor AB ser. A",
    "value_sek": 799840.0,
    "t": 1796907991.5969398
+  },
+  {
+   "issuer": "Lundin Mining Corporation",
+   "person": "Adam Ian Lundin",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Lundin Mining Corporation",
+   "value_sek": 13485000.0,
+   "t": 1796921511.7581065
   }
  ],
  "clusters": {
