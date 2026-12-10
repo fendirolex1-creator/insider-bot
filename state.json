@@ -189,7 +189,17 @@
   "Skanska AB|Åsa Söderström Winberg|10/12/2026|acquisition|2000": 1796901562.2757957,
   "Absolent Air Care Group AB|Rene Joppi|10/12/2026|acquisition|1500": 1796901565.431551,
   "Investor Aktiebolag|Daniel Nodhäll|10/12/2026|acquisition|2000": 1796907991.5969312,
-  "Lundin Mining Corporation|Adam Ian Lundin|09/12/2026|acquisition|500000": 1796921511.7580986
+  "Lundin Mining Corporation|Adam Ian Lundin|09/12/2026|acquisition|500000": 1796921511.7580986,
+  "Eniro Group AB|Fredrik Crafoord|07/12/2026|disposal|7193": 1796927072.0539563,
+  "Eniro Group AB|Fredrik Crafoord|08/12/2026|disposal|8649": 1796927072.0539665,
+  "Eniro Group AB|Fredrik Crafoord|09/12/2026|disposal|4278": 1796927072.0539696,
+  "Eniro Group AB|Fredrik Crafoord|10/12/2026|disposal|12898": 1796927072.0539715,
+  "Sweden BuyersClub AB|Emil Henriksson|08/12/2026|acquisition|1600": 1796927072.0539732,
+  "Sweden BuyersClub AB|Emil Henriksson|10/12/2026|acquisition|4500": 1796927072.053977,
+  "Clavister AB|John Vestberg|07/12/2026|disposal|194426": 1796927072.0539804,
+  "Clavister AB|John Vestberg|10/12/2026|acquisition|164312": 1796927072.053982,
+  "Amido AB (publ)|David Wästberg|09/12/2026|acquisition|63500": 1796927075.0424552,
+  "Investor Aktiebolag|Christian Cederholm|10/12/2026|acquisition|4750": 1796927075.0424685
  },
  "buys": [
   {
@@ -1359,6 +1369,46 @@
    "instrument": "Lundin Mining Corporation",
    "value_sek": 13485000.0,
    "t": 1796921511.7581065
+  },
+  {
+   "issuer": "Sweden BuyersClub AB",
+   "person": "Emil Henriksson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Sweden BuyersClub AB",
+   "value_sek": 11424.0,
+   "t": 1796927072.053975
+  },
+  {
+   "issuer": "Sweden BuyersClub AB",
+   "person": "Emil Henriksson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Sweden BuyersClub AB",
+   "value_sek": 31770.0,
+   "t": 1796927072.0539784
+  },
+  {
+   "issuer": "Clavister AB",
+   "person": "John Vestberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Clavister",
+   "value_sek": 1062711.3,
+   "t": 1796927072.0539832
+  },
+  {
+   "issuer": "Amido AB (publ)",
+   "person": "David Wästberg",
+   "position": "Member of the Board of Directors",
+   "instrument": "Amido",
+   "value_sek": 247650.0,
+   "t": 1796927075.0424645
+  },
+  {
+   "issuer": "Investor Aktiebolag",
+   "person": "Christian Cederholm",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Investor AB ser. A",
+   "value_sek": 1900875.0,
+   "t": 1796927075.0424707
   }
  ],
  "clusters": {
@@ -1370,6 +1420,7 @@
   "Nordisk Bergteknik AB (publ)": 1796657059.895064,
   "Arbona AB": 1796852392.8529973,
   "Systemair Aktiebolag": 1796901568.7601075,
-  "Investor Aktiebolag": 1796907993.8931568
+  "Investor Aktiebolag": 1796907993.8931568,
+  "Amido AB (publ)": 1796927080.8626852
  }
 }
