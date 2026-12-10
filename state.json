@@ -181,7 +181,13 @@
   "Logistea AB (publ)|Mia Arnhult|08/12/2026|acquisition|88065": 1796866624.2666771,
   "Systemair Aktiebolag|Robert Larsson|10/12/2026|acquisition|10000": 1796895593.8090615,
   "MOMENT GROUP AB|Leif West|09/12/2026|acquisition|2317": 1796895596.8060267,
-  "Svedbergs Group AB|Anders Wassberg|09/12/2026|acquisition|22066": 1796895596.8060422
+  "Svedbergs Group AB|Anders Wassberg|09/12/2026|acquisition|22066": 1796895596.8060422,
+  "Investor Aktiebolag|Christian Cederholm|10/12/2026|acquisition|4000": 1796901556.4952128,
+  "Nordisk Bergteknik AB (publ)|Göran Näsholm|09/12/2026|acquisition|10000": 1796901559.3530927,
+  "Systemair Aktiebolag|Patrik Nolåker|10/12/2026|acquisition|5000": 1796901559.3531084,
+  "Skanska AB|Åsa Söderström Winberg|10/12/2026|disposal|2000": 1796901562.2757826,
+  "Skanska AB|Åsa Söderström Winberg|10/12/2026|acquisition|2000": 1796901562.2757957,
+  "Absolent Air Care Group AB|Rene Joppi|10/12/2026|acquisition|1500": 1796901565.431551
  },
  "buys": [
   {
@@ -1295,6 +1301,46 @@
    "instrument": "Svedbergs i Dalstorp AB ser. B",
    "value_sek": 1314193.544268,
    "t": 1796895596.8060455
+  },
+  {
+   "issuer": "Investor Aktiebolag",
+   "person": "Christian Cederholm",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Investor AB ser. A",
+   "value_sek": 1597200.0,
+   "t": 1796901556.4952216
+  },
+  {
+   "issuer": "Nordisk Bergteknik AB (publ)",
+   "person": "Göran Näsholm",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nordisk Bergteknik AB ser. B",
+   "value_sek": 76000.0,
+   "t": 1796901559.353104
+  },
+  {
+   "issuer": "Systemair Aktiebolag",
+   "person": "Patrik Nolåker",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Systemair AB",
+   "value_sek": 417500.0,
+   "t": 1796901559.353112
+  },
+  {
+   "issuer": "Skanska AB",
+   "person": "Åsa Söderström Winberg",
+   "position": "Member of the Board of Directors",
+   "instrument": "Skanska AB ser. B",
+   "value_sek": 646100.0,
+   "t": 1796901562.2757998
+  },
+  {
+   "issuer": "Absolent Air Care Group AB",
+   "person": "Rene Joppi",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Absolent Air Care Group AB",
+   "value_sek": 271500.0,
+   "t": 1796901565.4315612
   }
  ],
  "clusters": {
@@ -1304,6 +1350,7 @@
   "Gentoo Media Inc.": 1796396813.3201046,
   "Qlife Holding AB": 1796476964.4022884,
   "Nordisk Bergteknik AB (publ)": 1796657059.895064,
-  "Arbona AB": 1796852392.8529973
+  "Arbona AB": 1796852392.8529973,
+  "Systemair Aktiebolag": 1796901568.7601075
  }
 }
