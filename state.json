@@ -187,7 +187,8 @@
   "Systemair Aktiebolag|Patrik Nolåker|10/12/2026|acquisition|5000": 1796901559.3531084,
   "Skanska AB|Åsa Söderström Winberg|10/12/2026|disposal|2000": 1796901562.2757826,
   "Skanska AB|Åsa Söderström Winberg|10/12/2026|acquisition|2000": 1796901562.2757957,
-  "Absolent Air Care Group AB|Rene Joppi|10/12/2026|acquisition|1500": 1796901565.431551
+  "Absolent Air Care Group AB|Rene Joppi|10/12/2026|acquisition|1500": 1796901565.431551,
+  "Investor Aktiebolag|Daniel Nodhäll|10/12/2026|acquisition|2000": 1796907991.5969312
  },
  "buys": [
   {
@@ -1341,6 +1342,14 @@
    "instrument": "Absolent Air Care Group AB",
    "value_sek": 271500.0,
    "t": 1796901565.4315612
+  },
+  {
+   "issuer": "Investor Aktiebolag",
+   "person": "Daniel Nodhäll",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Investor AB ser. A",
+   "value_sek": 799840.0,
+   "t": 1796907991.5969398
   }
  ],
  "clusters": {
@@ -1351,6 +1360,7 @@
   "Qlife Holding AB": 1796476964.4022884,
   "Nordisk Bergteknik AB (publ)": 1796657059.895064,
   "Arbona AB": 1796852392.8529973,
-  "Systemair Aktiebolag": 1796901568.7601075
+  "Systemair Aktiebolag": 1796901568.7601075,
+  "Investor Aktiebolag": 1796907993.8931568
  }
 }
