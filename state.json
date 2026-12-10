@@ -178,7 +178,10 @@
   "Corem Property Group AB|Rutger Arnhult|07/12/2026|acquisition|25000": 1796856584.0257092,
   "Logistea AB (publ)|Mia Arnhult|08/12/2026|disposal|88065": 1796860674.5769844,
   "Logistea AB (publ)|Mia Arnhult|07/12/2026|acquisition|11935": 1796866624.2666657,
-  "Logistea AB (publ)|Mia Arnhult|08/12/2026|acquisition|88065": 1796866624.2666771
+  "Logistea AB (publ)|Mia Arnhult|08/12/2026|acquisition|88065": 1796866624.2666771,
+  "Systemair Aktiebolag|Robert Larsson|10/12/2026|acquisition|10000": 1796895593.8090615,
+  "MOMENT GROUP AB|Leif West|09/12/2026|acquisition|2317": 1796895596.8060267,
+  "Svedbergs Group AB|Anders Wassberg|09/12/2026|acquisition|22066": 1796895596.8060422
  },
  "buys": [
   {
@@ -1268,6 +1271,30 @@
    "instrument": "Logistea AB ser. B",
    "value_sek": 1454833.8,
    "t": 1796866624.2666807
+  },
+  {
+   "issuer": "Systemair Aktiebolag",
+   "person": "Robert Larsson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Systemair AB",
+   "value_sek": 817000.0,
+   "t": 1796895593.8090699
+  },
+  {
+   "issuer": "MOMENT GROUP AB",
+   "person": "Leif West",
+   "position": "Member of the Board of Directors",
+   "instrument": "Moment Group AB",
+   "value_sek": 12250.9058,
+   "t": 1796895596.8060374
+  },
+  {
+   "issuer": "Svedbergs Group AB",
+   "person": "Anders Wassberg",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Svedbergs i Dalstorp AB ser. B",
+   "value_sek": 1314193.544268,
+   "t": 1796895596.8060455
   }
  ],
  "clusters": {
