@@ -176,7 +176,9 @@
   "Logistea AB (publ)|Mia Arnhult|07/12/2026|disposal|11935": 1796856584.025694,
   "Corem Property Group AB|Rutger Arnhult|04/12/2026|acquisition|75000": 1796856584.0257041,
   "Corem Property Group AB|Rutger Arnhult|07/12/2026|acquisition|25000": 1796856584.0257092,
-  "Logistea AB (publ)|Mia Arnhult|08/12/2026|disposal|88065": 1796860674.5769844
+  "Logistea AB (publ)|Mia Arnhult|08/12/2026|disposal|88065": 1796860674.5769844,
+  "Logistea AB (publ)|Mia Arnhult|07/12/2026|acquisition|11935": 1796866624.2666657,
+  "Logistea AB (publ)|Mia Arnhult|08/12/2026|acquisition|88065": 1796866624.2666771
  },
  "buys": [
   {
@@ -1250,6 +1252,22 @@
    "instrument": "Corem Property Group AB ser. B",
    "value_sek": 59250.0,
    "t": 1796856584.0257108
+  },
+  {
+   "issuer": "Logistea AB (publ)",
+   "person": "Mia Arnhult",
+   "position": "Member of the Board of Directors",
+   "instrument": "Logistea AB ser. B",
+   "value_sek": 197166.19999999998,
+   "t": 1796866624.2666738
+  },
+  {
+   "issuer": "Logistea AB (publ)",
+   "person": "Mia Arnhult",
+   "position": "Member of the Board of Directors",
+   "instrument": "Logistea AB ser. B",
+   "value_sek": 1454833.8,
+   "t": 1796866624.2666807
   }
  ],
  "clusters": {
