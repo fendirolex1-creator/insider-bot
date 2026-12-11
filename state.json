@@ -216,7 +216,14 @@
   "Flerie AB|Cecilia Stureborg von Schéele|08/12/2026|acquisition|16393": 1796991743.2298172,
   "Flerie AB|Holger Kissel|08/12/2026|acquisition|12295": 1796991743.2298212,
   "Acuvi AB|Nils Sjöholm|10/12/2026|acquisition|18818": 1796998592.7903035,
-  "Flerie AB|Eva Jenni Louise Nordborg|10/12/2026|acquisition|7968": 1796998592.7903159
+  "Flerie AB|Eva Jenni Louise Nordborg|10/12/2026|acquisition|7968": 1796998592.7903159,
+  "Powercell Sweden AB (publ)|Katarina Åkerlind Bonde|11/12/2026|acquisition|10000": 1797010326.5732062,
+  "Karnell Group AB|Lars-Ola Lundkvist|11/12/2026|acquisition|500": 1797010326.5732179,
+  "Nordic Flanges Group AB (publ)|Robert Svedberg|09/12/2026|disposal|577": 1797010326.5732238,
+  "Nordic Flanges Group AB (publ)|Robert Svedberg|09/12/2026|acquisition|2607": 1797010326.5732281,
+  "Nordic Flanges Group AB (publ)|Robert Svedberg|10/12/2026|acquisition|1200": 1797010326.5732317,
+  "Gentoo Media Inc|Jonas Warrer|09/12/2026|acquisition|100000": 1797010326.5732343,
+  "Gentoo Media Inc|Jonas Warrer|11/12/2026|acquisition|100000": 1797010328.4611568
  },
  "buys": [
   {
@@ -1554,6 +1561,54 @@
    "instrument": "Flerie AB",
    "value_sek": 99998.40000000001,
    "t": 1796998592.7903192
+  },
+  {
+   "issuer": "Powercell Sweden AB (publ)",
+   "person": "Katarina Åkerlind Bonde",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Powercell Sweden AB",
+   "value_sek": 188000.0,
+   "t": 1797010326.5732143
+  },
+  {
+   "issuer": "Karnell Group AB",
+   "person": "Lars-Ola Lundkvist",
+   "position": "Member of the Board of Directors",
+   "instrument": "Karnell Group B",
+   "value_sek": 41400.0,
+   "t": 1797010326.5732217
+  },
+  {
+   "issuer": "Nordic Flanges Group AB (publ)",
+   "person": "Robert Svedberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Nordic Flanges Group AB",
+   "value_sek": 70609.799865,
+   "t": 1797010326.57323
+  },
+  {
+   "issuer": "Nordic Flanges Group AB (publ)",
+   "person": "Robert Svedberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Nordic Flanges Group AB",
+   "value_sek": 32400.0,
+   "t": 1797010326.5732334
+  },
+  {
+   "issuer": "Gentoo Media Inc",
+   "person": "Jonas Warrer",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Gentoo Media Inc",
+   "value_sek": 488980.0,
+   "t": 1797010326.5732362
+  },
+  {
+   "issuer": "Gentoo Media Inc",
+   "person": "Jonas Warrer",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Gentoo Media Inc",
+   "value_sek": 455080.0,
+   "t": 1797010328.461167
   }
  ],
  "clusters": {
