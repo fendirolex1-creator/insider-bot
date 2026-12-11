@@ -223,7 +223,8 @@
   "Nordic Flanges Group AB (publ)|Robert Svedberg|09/12/2026|acquisition|2607": 1797010326.5732281,
   "Nordic Flanges Group AB (publ)|Robert Svedberg|10/12/2026|acquisition|1200": 1797010326.5732317,
   "Gentoo Media Inc|Jonas Warrer|09/12/2026|acquisition|100000": 1797010326.5732343,
-  "Gentoo Media Inc|Jonas Warrer|11/12/2026|acquisition|100000": 1797010328.4611568
+  "Gentoo Media Inc|Jonas Warrer|11/12/2026|acquisition|100000": 1797010328.4611568,
+  "BioInvent International AB|Kate Hermans|10/12/2026|acquisition|416900": 1797015256.546432
  },
  "buys": [
   {
@@ -1609,6 +1610,14 @@
    "instrument": "Gentoo Media Inc",
    "value_sek": 455080.0,
    "t": 1797010328.461167
+  },
+  {
+   "issuer": "BioInvent International AB",
+   "person": "Kate Hermans",
+   "position": "Member of the Board of Directors",
+   "instrument": "BioInvent International AB / SE0015244520",
+   "value_sek": 500029.86,
+   "t": 1797015256.5464396
   }
  ],
  "clusters": {
