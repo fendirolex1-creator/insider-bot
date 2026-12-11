@@ -201,7 +201,13 @@
   "Amido AB (publ)|David Wästberg|09/12/2026|acquisition|63500": 1796927075.0424552,
   "Investor Aktiebolag|Christian Cederholm|10/12/2026|acquisition|4750": 1796927075.0424685,
   "Alpcot Holding AB (publ)|Björn Bringes|10/12/2026|disposal|310": 1796942866.1518893,
-  "ADDvise Group AB (publ)|Rikard Akhtarzand|09/12/2026|acquisition|59500": 1796973016.3147035
+  "ADDvise Group AB (publ)|Rikard Akhtarzand|09/12/2026|acquisition|59500": 1796973016.3147035,
+  "Precio Fishbone AB|John Andersson Löfström|10/12/2026|acquisition|48": 1796980135.94524,
+  "Precio Fishbone|John Andersson Löfström|08/12/2026|acquisition|3156": 1796980135.9452507,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|09/12/2026|acquisition|20702": 1796980135.9452555,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|10/12/2026|acquisition|13000": 1796980135.9452589,
+  "Investor Aktiebolag|Jacob Lund|11/12/2026|acquisition|1000": 1796980135.945261,
+  "Systemair Aktiebolag|Patrik Nolåker|11/12/2026|acquisition|5000": 1796980139.108564
  },
  "buys": [
   {
@@ -1419,6 +1425,54 @@
    "instrument": "Amido",
    "value_sek": 232050.0,
    "t": 1796973016.3147109
+  },
+  {
+   "issuer": "Precio Fishbone AB",
+   "person": "John Andersson Löfström",
+   "position": "Member of the Board of Directors",
+   "instrument": "Precio Fishbone AB ser. B",
+   "value_sek": 763.2,
+   "t": 1796980135.9452477
+  },
+  {
+   "issuer": "Precio Fishbone",
+   "person": "John Andersson Löfström",
+   "position": "Member of the Board of Directors",
+   "instrument": "Precio Fishbone AB ser. B",
+   "value_sek": 49959.48,
+   "t": 1796980135.9452538
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 30893.0,
+   "t": 1796980135.9452572
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 20900.0,
+   "t": 1796980135.94526
+  },
+  {
+   "issuer": "Investor Aktiebolag",
+   "person": "Jacob Lund",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Investor AB ser. A",
+   "value_sek": 396860.0,
+   "t": 1796980135.9452624
+  },
+  {
+   "issuer": "Systemair Aktiebolag",
+   "person": "Patrik Nolåker",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Systemair AB",
+   "value_sek": 395000.0,
+   "t": 1796980139.1085734
   }
  ],
  "clusters": {
