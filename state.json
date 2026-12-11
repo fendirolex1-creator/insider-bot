@@ -209,7 +209,12 @@
   "Investor Aktiebolag|Jacob Lund|11/12/2026|acquisition|1000": 1796980135.945261,
   "Systemair Aktiebolag|Patrik Nolåker|11/12/2026|acquisition|5000": 1796980139.108564,
   "NFGAB|Ola Carlsson|11/12/2026|acquisition|675": 1796986500.9982665,
-  "Mendus AB|Sijmen de Vries|09/12/2026|acquisition|15685": 1796986500.9982774
+  "Mendus AB|Sijmen de Vries|09/12/2026|acquisition|15685": 1796986500.9982774,
+  "Flerie AB|Ted Fjällman|09/12/2026|acquisition|80160": 1796991736.7879171,
+  "Tången Industrikapital AB (publ)|Nina Bergman|11/12/2026|acquisition|5000": 1796991740.2932577,
+  "Flerie AB|Mark Quick|10/12/2026|acquisition|8196": 1796991743.2298038,
+  "Flerie AB|Cecilia Stureborg von Schéele|08/12/2026|acquisition|16393": 1796991743.2298172,
+  "Flerie AB|Holger Kissel|08/12/2026|acquisition|12295": 1796991743.2298212
  },
  "buys": [
   {
@@ -1491,6 +1496,46 @@
    "instrument": "Mendus AB shares",
    "value_sek": 104623.65550000001,
    "t": 1796986500.9982796
+  },
+  {
+   "issuer": "Flerie AB",
+   "person": "Ted Fjällman",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Flerie AB",
+   "value_sek": 993984.0,
+   "t": 1796991736.787925
+  },
+  {
+   "issuer": "Tången Industrikapital AB (publ)",
+   "person": "Nina Bergman",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "TANGEN B",
+   "value_sek": 465450.0,
+   "t": 1796991740.2932675
+  },
+  {
+   "issuer": "Flerie AB",
+   "person": "Mark Quick",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Flerie AB",
+   "value_sek": 99991.2,
+   "t": 1796991743.2298126
+  },
+  {
+   "issuer": "Flerie AB",
+   "person": "Cecilia Stureborg von Schéele",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Aktie",
+   "value_sek": 199994.59999999998,
+   "t": 1796991743.229819
+  },
+  {
+   "issuer": "Flerie AB",
+   "person": "Holger Kissel",
+   "position": "Member of the Board of Directors",
+   "instrument": "Share",
+   "value_sek": 149999.0,
+   "t": 1796991743.2298226
   }
  ],
  "clusters": {
@@ -1503,6 +1548,7 @@
   "Arbona AB": 1796852392.8529973,
   "Systemair Aktiebolag": 1796901568.7601075,
   "Investor Aktiebolag": 1796907993.8931568,
-  "Amido AB (publ)": 1796927080.8626852
+  "Amido AB (publ)": 1796927080.8626852,
+  "Flerie AB": 1796991743.620585
  }
 }
