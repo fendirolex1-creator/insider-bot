@@ -207,7 +207,9 @@
   "Micropos Medical AB (publ)|Richard Birger Forsberg|09/12/2026|acquisition|20702": 1796980135.9452555,
   "Micropos Medical AB (publ)|Richard Birger Forsberg|10/12/2026|acquisition|13000": 1796980135.9452589,
   "Investor Aktiebolag|Jacob Lund|11/12/2026|acquisition|1000": 1796980135.945261,
-  "Systemair Aktiebolag|Patrik Nolåker|11/12/2026|acquisition|5000": 1796980139.108564
+  "Systemair Aktiebolag|Patrik Nolåker|11/12/2026|acquisition|5000": 1796980139.108564,
+  "NFGAB|Ola Carlsson|11/12/2026|acquisition|675": 1796986500.9982665,
+  "Mendus AB|Sijmen de Vries|09/12/2026|acquisition|15685": 1796986500.9982774
  },
  "buys": [
   {
@@ -1473,6 +1475,22 @@
    "instrument": "Systemair AB",
    "value_sek": 395000.0,
    "t": 1796980139.1085734
+  },
+  {
+   "issuer": "NFGAB",
+   "person": "Ola Carlsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Nordic Flanges Group AB",
+   "value_sek": 18198.0,
+   "t": 1796986500.998274
+  },
+  {
+   "issuer": "Mendus AB",
+   "person": "Sijmen de Vries",
+   "position": "Member of the Board of Directors",
+   "instrument": "Mendus AB shares",
+   "value_sek": 104623.65550000001,
+   "t": 1796986500.9982796
   }
  ],
  "clusters": {
