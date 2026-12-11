@@ -214,7 +214,9 @@
   "Tången Industrikapital AB (publ)|Nina Bergman|11/12/2026|acquisition|5000": 1796991740.2932577,
   "Flerie AB|Mark Quick|10/12/2026|acquisition|8196": 1796991743.2298038,
   "Flerie AB|Cecilia Stureborg von Schéele|08/12/2026|acquisition|16393": 1796991743.2298172,
-  "Flerie AB|Holger Kissel|08/12/2026|acquisition|12295": 1796991743.2298212
+  "Flerie AB|Holger Kissel|08/12/2026|acquisition|12295": 1796991743.2298212,
+  "Acuvi AB|Nils Sjöholm|10/12/2026|acquisition|18818": 1796998592.7903035,
+  "Flerie AB|Eva Jenni Louise Nordborg|10/12/2026|acquisition|7968": 1796998592.7903159
  },
  "buys": [
   {
@@ -1536,6 +1538,22 @@
    "instrument": "Share",
    "value_sek": 149999.0,
    "t": 1796991743.2298226
+  },
+  {
+   "issuer": "Acuvi AB",
+   "person": "Nils Sjöholm",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Acuvi AB",
+   "value_sek": 97477.23999999999,
+   "t": 1796998592.790312
+  },
+  {
+   "issuer": "Flerie AB",
+   "person": "Eva Jenni Louise Nordborg",
+   "position": "Member of the Board of Directors",
+   "instrument": "Flerie AB",
+   "value_sek": 99998.40000000001,
+   "t": 1796998592.7903192
   }
  ],
  "clusters": {
