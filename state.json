@@ -200,7 +200,8 @@
   "Clavister AB|John Vestberg|10/12/2026|acquisition|164312": 1796927072.053982,
   "Amido AB (publ)|David Wästberg|09/12/2026|acquisition|63500": 1796927075.0424552,
   "Investor Aktiebolag|Christian Cederholm|10/12/2026|acquisition|4750": 1796927075.0424685,
-  "Alpcot Holding AB (publ)|Björn Bringes|10/12/2026|disposal|310": 1796942866.1518893
+  "Alpcot Holding AB (publ)|Björn Bringes|10/12/2026|disposal|310": 1796942866.1518893,
+  "ADDvise Group AB (publ)|Rikard Akhtarzand|09/12/2026|acquisition|59500": 1796973016.3147035
  },
  "buys": [
   {
@@ -1410,6 +1411,14 @@
    "instrument": "Investor AB ser. A",
    "value_sek": 1900875.0,
    "t": 1796927075.0424707
+  },
+  {
+   "issuer": "ADDvise Group AB (publ)",
+   "person": "Rikard Akhtarzand",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Amido",
+   "value_sek": 232050.0,
+   "t": 1796973016.3147109
   }
  ],
  "clusters": {
