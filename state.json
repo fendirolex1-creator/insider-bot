@@ -226,7 +226,8 @@
   "Gentoo Media Inc|Jonas Warrer|11/12/2026|acquisition|100000": 1797010328.4611568,
   "BioInvent International AB|Kate Hermans|10/12/2026|acquisition|416900": 1797015256.546432,
   "Clas Ohlson Aktiebolag|Kristofer Tonström|10/12/2026|disposal|8633": 1797020739.8671272,
-  "Clas Ohlson Aktiebolag|Kristofer Tonström|11/12/2026|disposal|3367": 1797020739.867138
+  "Clas Ohlson Aktiebolag|Kristofer Tonström|11/12/2026|disposal|3367": 1797020739.867138,
+  "Bure Equity AB|Sarah Mc Phee|11/12/2026|acquisition|2000": 1797063432.8111584
  },
  "buys": [
   {
@@ -1620,6 +1621,14 @@
    "instrument": "BioInvent International AB / SE0015244520",
    "value_sek": 500029.86,
    "t": 1797015256.5464396
+  },
+  {
+   "issuer": "Bure Equity AB",
+   "person": "Sarah Mc Phee",
+   "position": "Member of the Board of Directors",
+   "instrument": "Bure Equity AB",
+   "value_sek": 613543.6,
+   "t": 1797063432.8111737
   }
  ],
  "clusters": {
