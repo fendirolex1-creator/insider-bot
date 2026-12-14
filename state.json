@@ -267,7 +267,13 @@
   "Lagercrantz Group AB|Jörgen Wigh|14/12/2026|acquisition|40000": 1797270568.8089757,
   "Lagercrantz Group AB|Karin Mellegård Djärf|14/12/2026|acquisition|5000": 1797276048.7276838,
   "Webrock Ventures AB|Christian Manhusen|14/12/2026|acquisition|250000": 1797276051.2513764,
-  "Lagercrantz Group AB|Jonas Ahlberg|14/12/2026|acquisition|25000": 1797276054.2883031
+  "Lagercrantz Group AB|Jonas Ahlberg|14/12/2026|acquisition|25000": 1797276054.2883031,
+  "Lundin Mining Corporation|Adam Lundin|10/12/2026|acquisition|714100": 1797285475.9868617,
+  "Advenica AB (publ)|Ove Linde|07/12/2026|disposal|20967": 1797285478.90469,
+  "Advenica AB (publ)|Ove Linde|08/12/2026|disposal|22954": 1797285478.9047017,
+  "Advenica AB (publ)|Ove Linde|09/12/2026|disposal|14520": 1797285478.904706,
+  "Advenica AB (publ)|Ove Linde|10/12/2026|disposal|20000": 1797285478.904709,
+  "Advenica AB (publ)|Ove Linde|11/12/2026|disposal|2528": 1797285478.9047127
  },
  "buys": [
   {
@@ -1933,6 +1939,14 @@
    "instrument": "Lagercrantz Group AB ser A",
    "value_sek": 5695367.5,
    "t": 1797276054.2883127
+  },
+  {
+   "issuer": "Lundin Mining Corporation",
+   "person": "Adam Lundin",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Lundin Mining Corporation",
+   "value_sek": 18216361.828,
+   "t": 1797285475.9868743
   }
  ],
  "clusters": {
@@ -1951,6 +1965,7 @@
   "Clas Ohlson Aktiebolag": 1797257375.48943,
   "Tången Industrikapital AB (publ)": 1797257375.8057766,
   "Nordheim Capital AB (publ)": 1797257376.109714,
-  "Lagercrantz Group AB": 1797270569.4749732
+  "Lagercrantz Group AB": 1797270569.4749732,
+  "Lundin Mining Corporation": 1797285479.2206469
  }
 }
