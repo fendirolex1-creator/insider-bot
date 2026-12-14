@@ -253,7 +253,11 @@
   "Lammhults Design Group AB|Stina Nilimaa Wickström|14/12/2026|acquisition|870": 1797257366.5606115,
   "Tången Industrikapital AB (publ)|Per Skånberg|14/12/2026|acquisition|5373": 1797257366.5606253,
   "Avarda Bank AB (publ)|Mikael Meomuttel|11/12/2026|acquisition|4000": 1797257369.435005,
-  "Avarda Bank AB (publ)|Mikael Meomuttel|14/12/2026|acquisition|2000": 1797257372.336894
+  "Avarda Bank AB (publ)|Mikael Meomuttel|14/12/2026|acquisition|2000": 1797257372.336894,
+  "Aktiebolaget Electrolux|Karin Overbeck|14/12/2026|acquisition|14000": 1797264183.8774679,
+  "Fragbite Group AB (publ)|Daniel Pereaux|10/12/2026|disposal|100": 1797264186.6864924,
+  "Fragbite Group AB (publ)|Daniel Pereaux|10/12/2026|acquisition|29": 1797264186.686506,
+  "VAXXA AB|Per Örtenholm Hägerö|14/12/2026|acquisition|100000": 1797264186.686513
  },
  "buys": [
   {
@@ -1815,6 +1819,30 @@
    "instrument": "Avarda Bank AB",
    "value_sek": 452000.0,
    "t": 1797257372.336905
+  },
+  {
+   "issuer": "Aktiebolaget Electrolux",
+   "person": "Karin Overbeck",
+   "position": "Member of the Board of Directors",
+   "instrument": "Electrolux, AB ser. B",
+   "value_sek": 403307.30000000005,
+   "t": 1797264183.877478
+  },
+  {
+   "issuer": "Fragbite Group AB (publ)",
+   "person": "Daniel Pereaux",
+   "position": "Other senior executive",
+   "instrument": "Fragbite Group AB",
+   "value_sek": 127.30999999999999,
+   "t": 1797264186.6865094
+  },
+  {
+   "issuer": "VAXXA AB",
+   "person": "Per Örtenholm Hägerö",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Vaxxa",
+   "value_sek": 24200.0,
+   "t": 1797264186.6865146
   }
  ],
  "clusters": {
