@@ -242,7 +242,9 @@
   "Micropos Medical AB (publ)|Richard Birger Forsberg|11/12/2026|acquisition|38661": 1797242972.0648997,
   "MOMENT GROUP AB|Leif West|11/12/2026|acquisition|9183": 1797242972.0649118,
   "Safestate Group AB|Mattias Kaneteg|11/12/2026|acquisition|2296722": 1797242972.0649168,
-  "Brock Milton Capital AB|Lukas Lindkvist|10/12/2026|disposal|22222": 1797242975.151794
+  "Brock Milton Capital AB|Lukas Lindkvist|10/12/2026|disposal|22222": 1797242975.151794,
+  "Image Systems AB|Jörgen Hermansson|14/12/2026|acquisition|85000": 1797249887.921354,
+  "EQT AB|Marcus Wallenberg|11/12/2026|acquisition|400000": 1797249887.9213653
  },
  "buys": [
   {
@@ -1716,6 +1718,22 @@
    "instrument": "Safestate Group AB",
    "value_sek": 34450830.0,
    "t": 1797242972.064918
+  },
+  {
+   "issuer": "Image Systems AB",
+   "person": "Jörgen Hermansson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Image Systems AB",
+   "value_sek": 47055.0,
+   "t": 1797249887.921362
+  },
+  {
+   "issuer": "EQT AB",
+   "person": "Marcus Wallenberg",
+   "position": "Member of the Board of Directors",
+   "instrument": "EQT AB",
+   "value_sek": 115247404.24,
+   "t": 1797249887.9213676
   }
  ],
  "clusters": {
