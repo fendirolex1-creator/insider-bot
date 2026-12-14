@@ -234,7 +234,15 @@
   "Micropos Medical AB (publ)|Näset Rådmansö AB|11/12/2026|acquisition|49324537": 1797167438.5841887,
   "Micropos Medical AB (publ)|Ove Mattsson|11/12/2026|disposal|49324537": 1797172485.7299817,
   "Exsitec Holding AB|Jonas Boqvist|11/12/2026|disposal|1250": 1797181316.204351,
-  "Nordheim Capital AB (publ)|Lena Strauss|12/12/2026|subscription|16015": 1797234098.543524
+  "Nordheim Capital AB (publ)|Lena Strauss|12/12/2026|subscription|16015": 1797234098.543524,
+  "Investor Aktiebolag|Jenny Ashman Haquinius|11/12/2026|acquisition|2500": 1797242964.4643269,
+  "Bravida Holding AB|Andreas Alsén|14/12/2026|acquisition|6500": 1797242966.4613712,
+  "Alpcot Holding AB (publ)|Björn Bringes|14/12/2026|disposal|4766": 1797242969.2849321,
+  "Sveafastigheter AB|Christer Nerlich|14/12/2026|acquisition|10000": 1797242969.2849436,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|11/12/2026|acquisition|38661": 1797242972.0648997,
+  "MOMENT GROUP AB|Leif West|11/12/2026|acquisition|9183": 1797242972.0649118,
+  "Safestate Group AB|Mattias Kaneteg|11/12/2026|acquisition|2296722": 1797242972.0649168,
+  "Brock Milton Capital AB|Lukas Lindkvist|10/12/2026|disposal|22222": 1797242975.151794
  },
  "buys": [
   {
@@ -1660,6 +1668,54 @@
    "instrument": "Nordheim Capital AB (publ)",
    "value_sek": 430002.75,
    "t": 1797234098.5435348
+  },
+  {
+   "issuer": "Investor Aktiebolag",
+   "person": "Jenny Ashman Haquinius",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Investor AB ser. A",
+   "value_sek": 999500.0,
+   "t": 1797242964.4643345
+  },
+  {
+   "issuer": "Bravida Holding AB",
+   "person": "Andreas Alsén",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Bravida Holding AB",
+   "value_sek": 956799.9999999999,
+   "t": 1797242966.4613807
+  },
+  {
+   "issuer": "Sveafastigheter AB",
+   "person": "Christer Nerlich",
+   "position": "Member of the Board of Directors",
+   "instrument": "B-aktie (SVEAF B)",
+   "value_sek": 369799.99999999994,
+   "t": 1797242969.2849467
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 63304.34,
+   "t": 1797242972.0649083
+  },
+  {
+   "issuer": "MOMENT GROUP AB",
+   "person": "Leif West",
+   "position": "Member of the Board of Directors",
+   "instrument": "Moment Group AB",
+   "value_sek": 47037.1626,
+   "t": 1797242972.0649145
+  },
+  {
+   "issuer": "Safestate Group AB",
+   "person": "Mattias Kaneteg",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Safestate Group AB",
+   "value_sek": 34450830.0,
+   "t": 1797242972.064918
   }
  ],
  "clusters": {
