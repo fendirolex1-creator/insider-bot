@@ -244,7 +244,16 @@
   "Safestate Group AB|Mattias Kaneteg|11/12/2026|acquisition|2296722": 1797242972.0649168,
   "Brock Milton Capital AB|Lukas Lindkvist|10/12/2026|disposal|22222": 1797242975.151794,
   "Image Systems AB|Jörgen Hermansson|14/12/2026|acquisition|85000": 1797249887.921354,
-  "EQT AB|Marcus Wallenberg|11/12/2026|acquisition|400000": 1797249887.9213653
+  "EQT AB|Marcus Wallenberg|11/12/2026|acquisition|400000": 1797249887.9213653,
+  "Sonetel AB (publ)|Tomas André|11/12/2026|acquisition|10749": 1797257363.7132618,
+  "Sonetel AB (publ)|Tomas André|14/12/2026|acquisition|1400": 1797257363.7132733,
+  "Clas Ohlson Aktiebolag|Stefan Sjöstrand|14/12/2026|acquisition|377": 1797257363.713279,
+  "Tingsvalvet Fastighets AB (publ)|Håkan Karlsson|11/12/2026|acquisition|250": 1797257363.7132826,
+  "Nordheim Capital AB (publ)|Fredric Forsman|10/12/2026|subscription|16015": 1797257363.7132857,
+  "Lammhults Design Group AB|Stina Nilimaa Wickström|14/12/2026|acquisition|870": 1797257366.5606115,
+  "Tången Industrikapital AB (publ)|Per Skånberg|14/12/2026|acquisition|5373": 1797257366.5606253,
+  "Avarda Bank AB (publ)|Mikael Meomuttel|11/12/2026|acquisition|4000": 1797257369.435005,
+  "Avarda Bank AB (publ)|Mikael Meomuttel|14/12/2026|acquisition|2000": 1797257372.336894
  },
  "buys": [
   {
@@ -1734,6 +1743,78 @@
    "instrument": "EQT AB",
    "value_sek": 115247404.24,
    "t": 1797249887.9213676
+  },
+  {
+   "issuer": "Sonetel AB (publ)",
+   "person": "Tomas André",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Sonetel AB",
+   "value_sek": 45719.7966,
+   "t": 1797257363.7132697
+  },
+  {
+   "issuer": "Sonetel AB (publ)",
+   "person": "Tomas André",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Sonetel AB",
+   "value_sek": 6048.0,
+   "t": 1797257363.7132769
+  },
+  {
+   "issuer": "Clas Ohlson Aktiebolag",
+   "person": "Stefan Sjöstrand",
+   "position": "Member of the Board of Directors",
+   "instrument": "Clas Ohlson AB ser. B",
+   "value_sek": 199810.0,
+   "t": 1797257363.7132814
+  },
+  {
+   "issuer": "Tingsvalvet Fastighets AB (publ)",
+   "person": "Håkan Karlsson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Tingsvalvet B",
+   "value_sek": 9550.0,
+   "t": 1797257363.7132843
+  },
+  {
+   "issuer": "Nordheim Capital AB (publ)",
+   "person": "Fredric Forsman",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Aktie, Nordheim Capital AB (publ)",
+   "value_sek": 430002.75,
+   "t": 1797257363.7132876
+  },
+  {
+   "issuer": "Lammhults Design Group AB",
+   "person": "Stina Nilimaa Wickström",
+   "position": "Member of the Board of Directors",
+   "instrument": "Lammhults Design Group AB ser. B",
+   "value_sek": 24795.0,
+   "t": 1797257366.5606215
+  },
+  {
+   "issuer": "Tången Industrikapital AB (publ)",
+   "person": "Per Skånberg",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "TANGEN B",
+   "value_sek": 499957.64999999997,
+   "t": 1797257366.560628
+  },
+  {
+   "issuer": "Avarda Bank AB (publ)",
+   "person": "Mikael Meomuttel",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Avarda Bank AB",
+   "value_sek": 944856.0,
+   "t": 1797257369.4350154
+  },
+  {
+   "issuer": "Avarda Bank AB (publ)",
+   "person": "Mikael Meomuttel",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Avarda Bank AB",
+   "value_sek": 452000.0,
+   "t": 1797257372.336905
   }
  ],
  "clusters": {
@@ -1748,6 +1829,9 @@
   "Investor Aktiebolag": 1796907993.8931568,
   "Amido AB (publ)": 1796927080.8626852,
   "Flerie AB": 1796991743.620585,
-  "Micropos Medical AB (publ)": 1797167441.9539483
+  "Micropos Medical AB (publ)": 1797167441.9539483,
+  "Clas Ohlson Aktiebolag": 1797257375.48943,
+  "Tången Industrikapital AB (publ)": 1797257375.8057766,
+  "Nordheim Capital AB (publ)": 1797257376.109714
  }
 }
