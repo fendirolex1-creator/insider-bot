@@ -264,7 +264,10 @@
   "Lagercrantz Group AB|Lars Andreas Heder|14/12/2026|acquisition|10000": 1797270567.79848,
   "Lagercrantz Group AB|Daniel Andersson|14/12/2026|acquisition|5000": 1797270568.1090732,
   "Lagercrantz Group AB|Magnus Nilsson|14/12/2026|acquisition|10000": 1797270568.4242768,
-  "Lagercrantz Group AB|Jörgen Wigh|14/12/2026|acquisition|40000": 1797270568.8089757
+  "Lagercrantz Group AB|Jörgen Wigh|14/12/2026|acquisition|40000": 1797270568.8089757,
+  "Lagercrantz Group AB|Karin Mellegård Djärf|14/12/2026|acquisition|5000": 1797276048.7276838,
+  "Webrock Ventures AB|Christian Manhusen|14/12/2026|acquisition|250000": 1797276051.2513764,
+  "Lagercrantz Group AB|Jonas Ahlberg|14/12/2026|acquisition|25000": 1797276054.2883031
  },
  "buys": [
   {
@@ -1906,6 +1909,30 @@
    "instrument": "Lagercrantz Group AB ser A",
    "value_sek": 9112588.0,
    "t": 1797270568.8089802
+  },
+  {
+   "issuer": "Lagercrantz Group AB",
+   "person": "Karin Mellegård Djärf",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Lagercrantz Group AB ser A",
+   "value_sek": 1139073.5,
+   "t": 1797276048.7276921
+  },
+  {
+   "issuer": "Webrock Ventures AB",
+   "person": "Christian Manhusen",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Webrock Ventures AB aktie",
+   "value_sek": 750000.0,
+   "t": 1797276051.251387
+  },
+  {
+   "issuer": "Lagercrantz Group AB",
+   "person": "Jonas Ahlberg",
+   "position": "Deputy CEO/Deputy Managing Director",
+   "instrument": "Lagercrantz Group AB ser A",
+   "value_sek": 5695367.5,
+   "t": 1797276054.2883127
   }
  ],
  "clusters": {
