@@ -257,7 +257,14 @@
   "Aktiebolaget Electrolux|Karin Overbeck|14/12/2026|acquisition|14000": 1797264183.8774679,
   "Fragbite Group AB (publ)|Daniel Pereaux|10/12/2026|disposal|100": 1797264186.6864924,
   "Fragbite Group AB (publ)|Daniel Pereaux|10/12/2026|acquisition|29": 1797264186.686506,
-  "VAXXA AB|Per Örtenholm Hägerö|14/12/2026|acquisition|100000": 1797264186.686513
+  "VAXXA AB|Per Örtenholm Hägerö|14/12/2026|acquisition|100000": 1797264186.686513,
+  "Lagercrantz Group AB|Patrik Klerck|14/12/2026|acquisition|5000": 1797270564.246821,
+  "Lagercrantz Group AB|Nils Martin Sirvell|14/12/2026|acquisition|5000": 1797270567.4733982,
+  "Saniona AB|Carrie Cook|11/12/2026|acquisition|11783": 1797270567.798472,
+  "Lagercrantz Group AB|Lars Andreas Heder|14/12/2026|acquisition|10000": 1797270567.79848,
+  "Lagercrantz Group AB|Daniel Andersson|14/12/2026|acquisition|5000": 1797270568.1090732,
+  "Lagercrantz Group AB|Magnus Nilsson|14/12/2026|acquisition|10000": 1797270568.4242768,
+  "Lagercrantz Group AB|Jörgen Wigh|14/12/2026|acquisition|40000": 1797270568.8089757
  },
  "buys": [
   {
@@ -1843,6 +1850,62 @@
    "instrument": "Vaxxa",
    "value_sek": 24200.0,
    "t": 1797264186.6865146
+  },
+  {
+   "issuer": "Lagercrantz Group AB",
+   "person": "Patrik Klerck",
+   "position": "Other senior executive",
+   "instrument": "Lagercrantz Group AB ser A",
+   "value_sek": 1139073.5,
+   "t": 1797270564.2468286
+  },
+  {
+   "issuer": "Lagercrantz Group AB",
+   "person": "Nils Martin Sirvell",
+   "position": "Other senior executive",
+   "instrument": "Lagercrantz Group AB ser A",
+   "value_sek": 1139073.5,
+   "t": 1797270567.4734058
+  },
+  {
+   "issuer": "Saniona AB",
+   "person": "Carrie Cook",
+   "position": "Other senior executive",
+   "instrument": "Saniona AB",
+   "value_sek": 108403.59999999999,
+   "t": 1797270567.7984774
+  },
+  {
+   "issuer": "Lagercrantz Group AB",
+   "person": "Lars Andreas Heder",
+   "position": "Other senior executive",
+   "instrument": "Lagercrantz Group AB ser A",
+   "value_sek": 2278147.0,
+   "t": 1797270567.7984817
+  },
+  {
+   "issuer": "Lagercrantz Group AB",
+   "person": "Daniel Andersson",
+   "position": "Other senior executive",
+   "instrument": "Lagercrantz Group AB ser A",
+   "value_sek": 1139073.5,
+   "t": 1797270568.1090777
+  },
+  {
+   "issuer": "Lagercrantz Group AB",
+   "person": "Magnus Nilsson",
+   "position": "Other senior executive",
+   "instrument": "Aktie",
+   "value_sek": 2278147.0,
+   "t": 1797270568.4242814
+  },
+  {
+   "issuer": "Lagercrantz Group AB",
+   "person": "Jörgen Wigh",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Lagercrantz Group AB ser A",
+   "value_sek": 9112588.0,
+   "t": 1797270568.8089802
   }
  ],
  "clusters": {
@@ -1860,6 +1923,7 @@
   "Micropos Medical AB (publ)": 1797167441.9539483,
   "Clas Ohlson Aktiebolag": 1797257375.48943,
   "Tången Industrikapital AB (publ)": 1797257375.8057766,
-  "Nordheim Capital AB (publ)": 1797257376.109714
+  "Nordheim Capital AB (publ)": 1797257376.109714,
+  "Lagercrantz Group AB": 1797270569.4749732
  }
 }
