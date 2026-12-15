@@ -289,7 +289,17 @@
   "Corem Property Group AB|Rutger Arnhult|11/12/2026|acquisition|23332": 1797346959.9271564,
   "Corem Property Group AB|Rutger Arnhult|14/12/2026|disposal|5000000": 1797346959.9271605,
   "Keo Capital AB|Halvard Idland|11/12/2026|internal transaction – acquisition|1187921": 1797346960.3599882,
-  "Keo Capital AB|Halvard Idland|11/12/2026|internal transaction – disposal|20782268": 1797346963.184637
+  "Keo Capital AB|Halvard Idland|11/12/2026|internal transaction – disposal|20782268": 1797346963.184637,
+  "Arbona AB|Håkan Blomdahl|11/12/2026|acquisition|7623": 1797353554.0834267,
+  "BioInvent International AB|Bernd Seizinger|11/12/2026|acquisition|60000": 1797353554.083439,
+  "Gentoo Media Inc|Jonas Warrer|15/12/2026|acquisition|100000": 1797353554.083444,
+  "Lagercrantz Group AB|Fredrik Börjesson|14/12/2026|acquisition|150": 1797353557.1186297,
+  "Addtech AB|Fredrik Börjesson|14/12/2026|acquisition|100": 1797353557.118642,
+  "Lundin Mining Corporation|Adam Lundin|14/12/2026|acquisition|858100": 1797353557.1186466,
+  "Saniona AB|Carrie Cook|14/12/2026|acquisition|7400": 1797353560.1099725,
+  "Bergman & Beving Aktiebolag|Fredrik Börjesson|14/12/2026|acquisition|130": 1797353560.1099856,
+  "keo capital ab|Halvard Idland|11/12/2026|internal transaction – acquisition|6039501": 1797353560.1099904,
+  "keo capital ab|Halvard Idland|11/12/2026|acquisition|100000": 1797353563.0395236
  },
  "buys": [
   {
@@ -2075,6 +2085,86 @@
    "instrument": "Maha Energy AB",
    "value_sek": 9729072.99,
    "t": 1797346960.359999
+  },
+  {
+   "issuer": "Arbona AB",
+   "person": "Håkan Blomdahl",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Arbona A",
+   "value_sek": 28166.985,
+   "t": 1797353554.0834358
+  },
+  {
+   "issuer": "BioInvent International AB",
+   "person": "Bernd Seizinger",
+   "position": "Member of the Board of Directors",
+   "instrument": "BioInvent International AB",
+   "value_sek": 67200.0,
+   "t": 1797353554.0834422
+  },
+  {
+   "issuer": "Gentoo Media Inc",
+   "person": "Jonas Warrer",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Gentoo Media Inc",
+   "value_sek": 438150.0,
+   "t": 1797353554.083446
+  },
+  {
+   "issuer": "Lagercrantz Group AB",
+   "person": "Fredrik Börjesson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Lagercrantz Group AB ser B",
+   "value_sek": 35325.0,
+   "t": 1797353557.1186385
+  },
+  {
+   "issuer": "Addtech AB",
+   "person": "Fredrik Börjesson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Addtech AB ser. B",
+   "value_sek": 33770.0,
+   "t": 1797353557.1186445
+  },
+  {
+   "issuer": "Lundin Mining Corporation",
+   "person": "Adam Lundin",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Lundin Mining Corporation",
+   "value_sek": 21553593.48125,
+   "t": 1797353557.118648
+  },
+  {
+   "issuer": "Saniona AB",
+   "person": "Carrie Cook",
+   "position": "Other senior executive",
+   "instrument": "Saniona AB",
+   "value_sek": 68080.0,
+   "t": 1797353560.109982
+  },
+  {
+   "issuer": "Bergman & Beving Aktiebolag",
+   "person": "Fredrik Börjesson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Bergman & Beving AB ser. B",
+   "value_sek": 34931.0,
+   "t": 1797353560.1099877
+  },
+  {
+   "issuer": "keo capital ab",
+   "person": "Halvard Idland",
+   "position": "Member of the Board of Directors",
+   "instrument": "Maha Energy AB",
+   "value_sek": 48626513.19,
+   "t": 1797353560.1099932
+  },
+  {
+   "issuer": "keo capital ab",
+   "person": "Halvard Idland",
+   "position": "Member of the Board of Directors",
+   "instrument": "Maha Energy AB",
+   "value_sek": 441000.0,
+   "t": 1797353563.0395327
   }
  ],
  "clusters": {
@@ -2094,6 +2184,8 @@
   "Tången Industrikapital AB (publ)": 1797257375.8057766,
   "Nordheim Capital AB (publ)": 1797257376.109714,
   "Lagercrantz Group AB": 1797270569.4749732,
-  "Lundin Mining Corporation": 1797285479.2206469
+  "Lundin Mining Corporation": 1797285479.2206469,
+  "BioInvent International AB": 1797353566.6673367,
+  "Bergman & Beving Aktiebolag": 1797353569.6309888
  }
 }
