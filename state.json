@@ -273,7 +273,9 @@
   "Advenica AB (publ)|Ove Linde|08/12/2026|disposal|22954": 1797285478.9047017,
   "Advenica AB (publ)|Ove Linde|09/12/2026|disposal|14520": 1797285478.904706,
   "Advenica AB (publ)|Ove Linde|10/12/2026|disposal|20000": 1797285478.904709,
-  "Advenica AB (publ)|Ove Linde|11/12/2026|disposal|2528": 1797285478.9047127
+  "Advenica AB (publ)|Ove Linde|11/12/2026|disposal|2528": 1797285478.9047127,
+  "Bergman & Beving Aktiebolag|Magnus Söderlind|14/12/2026|acquisition|20000": 1797321293.121941,
+  "Unlimited Travel Group UTG AB (publ)|John Andersson Löfström|14/12/2026|acquisition|14480": 1797321295.951012
  },
  "buys": [
   {
@@ -1947,6 +1949,22 @@
    "instrument": "Lundin Mining Corporation",
    "value_sek": 18216361.828,
    "t": 1797285475.9868743
+  },
+  {
+   "issuer": "Bergman & Beving Aktiebolag",
+   "person": "Magnus Söderlind",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Bergman & Beving AB ser. A",
+   "value_sek": 5266000.0,
+   "t": 1797321293.1219497
+  },
+  {
+   "issuer": "Unlimited Travel Group UTG AB (publ)",
+   "person": "John Andersson Löfström",
+   "position": "Member of the Board of Directors",
+   "instrument": "Unlimited Travel Group AB",
+   "value_sek": 282649.6,
+   "t": 1797321295.9510229
   }
  ],
  "clusters": {
