@@ -278,7 +278,12 @@
   "Unlimited Travel Group UTG AB (publ)|John Andersson Löfström|14/12/2026|acquisition|14480": 1797321295.951012,
   "Gentoo Media Inc|Jonas Warrer|11/12/2026|acquisition|36622": 1797328559.7259545,
   "Gentoo Media Inc|Jonas Warrer|14/12/2026|acquisition|65000": 1797328559.725967,
-  "Lundin Mining Corporation|Adam Lundin|11/12/2026|acquisition|141900": 1797328562.7581954
+  "Lundin Mining Corporation|Adam Lundin|11/12/2026|acquisition|141900": 1797328562.7581954,
+  "Hanza AB|Georg Weber|09/12/2026|acquisition|1440": 1797334655.831378,
+  "Nordisk Bergteknik AB (publ)|Göran Näsholm|08/12/2026|acquisition|11545": 1797334655.83139,
+  "Orexo AB|Friedrich von Bohlen|15/12/2026|acquisition|300000": 1797334655.831394,
+  "Nordheim Capital AB (publ)|Björn Germer|10/12/2026|subscription|4861": 1797334655.831397,
+  "Heba Fastighets AB|Johan Vogel|14/12/2026|acquisition|500000": 1797334655.8313997
  },
  "buys": [
   {
@@ -1992,6 +1997,46 @@
    "instrument": "Lundin Mining Corporation",
    "value_sek": 3651623.4025,
    "t": 1797328562.7582042
+  },
+  {
+   "issuer": "Hanza AB",
+   "person": "Georg Weber",
+   "position": "Member of the Board of Directors",
+   "instrument": "HANZA",
+   "value_sek": 237470.4,
+   "t": 1797334655.8313866
+  },
+  {
+   "issuer": "Nordisk Bergteknik AB (publ)",
+   "person": "Göran Näsholm",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nordisk Bergteknik AB ser. B",
+   "value_sek": 87511.1,
+   "t": 1797334655.8313925
+  },
+  {
+   "issuer": "Orexo AB",
+   "person": "Friedrich von Bohlen",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Orexo AB",
+   "value_sek": 201000.0,
+   "t": 1797334655.8313954
+  },
+  {
+   "issuer": "Nordheim Capital AB (publ)",
+   "person": "Björn Germer",
+   "position": "Member of the Board of Directors",
+   "instrument": "Nordheim Capital AB (publ)",
+   "value_sek": 130517.85,
+   "t": 1797334655.831399
+  },
+  {
+   "issuer": "Heba Fastighets AB",
+   "person": "Johan Vogel",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Heba Fastighets AB Serie B",
+   "value_sek": 13732476.2586,
+   "t": 1797334655.8314006
   }
  ],
  "clusters": {
