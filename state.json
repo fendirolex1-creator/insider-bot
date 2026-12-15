@@ -283,7 +283,13 @@
   "Nordisk Bergteknik AB (publ)|Göran Näsholm|08/12/2026|acquisition|11545": 1797334655.83139,
   "Orexo AB|Friedrich von Bohlen|15/12/2026|acquisition|300000": 1797334655.831394,
   "Nordheim Capital AB (publ)|Björn Germer|10/12/2026|subscription|4861": 1797334655.831397,
-  "Heba Fastighets AB|Johan Vogel|14/12/2026|acquisition|500000": 1797334655.8313997
+  "Heba Fastighets AB|Johan Vogel|14/12/2026|acquisition|500000": 1797334655.8313997,
+  "Corem Property Group AB|Rutger Arnhult|14/12/2026|acquisition|5076262": 1797346956.953157,
+  "Moberg Pharma AB (publ)|Lars Johansson|15/12/2026|acquisition|10000": 1797346959.9271429,
+  "Corem Property Group AB|Rutger Arnhult|11/12/2026|acquisition|23332": 1797346959.9271564,
+  "Corem Property Group AB|Rutger Arnhult|14/12/2026|disposal|5000000": 1797346959.9271605,
+  "Keo Capital AB|Halvard Idland|11/12/2026|internal transaction – acquisition|1187921": 1797346960.3599882,
+  "Keo Capital AB|Halvard Idland|11/12/2026|internal transaction – disposal|20782268": 1797346963.184637
  },
  "buys": [
   {
@@ -2037,6 +2043,38 @@
    "instrument": "Heba Fastighets AB Serie B",
    "value_sek": 13732476.2586,
    "t": 1797334655.8314006
+  },
+  {
+   "issuer": "Corem Property Group AB",
+   "person": "Rutger Arnhult",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Corem Property Group AB ser. B",
+   "value_sek": 13147015.2508,
+   "t": 1797346956.9531653
+  },
+  {
+   "issuer": "Moberg Pharma AB (publ)",
+   "person": "Lars Johansson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Moberg Pharma AB",
+   "value_sek": 88500.0,
+   "t": 1797346959.9271526
+  },
+  {
+   "issuer": "Corem Property Group AB",
+   "person": "Rutger Arnhult",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Corem Property Group AB ser. B",
+   "value_sek": 58609.984,
+   "t": 1797346959.9271584
+  },
+  {
+   "issuer": "Keo Capital AB",
+   "person": "Halvard Idland",
+   "position": "Member of the Board of Directors",
+   "instrument": "Maha Energy AB",
+   "value_sek": 9729072.99,
+   "t": 1797346960.359999
   }
  ],
  "clusters": {
