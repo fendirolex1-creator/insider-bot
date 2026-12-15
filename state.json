@@ -300,7 +300,9 @@
   "Bergman & Beving Aktiebolag|Fredrik Börjesson|14/12/2026|acquisition|130": 1797353560.1099856,
   "keo capital ab|Halvard Idland|11/12/2026|internal transaction – acquisition|6039501": 1797353560.1099904,
   "keo capital ab|Halvard Idland|11/12/2026|acquisition|100000": 1797353563.0395236,
-  "Byggmästare Anders J Ahlström Holding AB (publ)|Hidayet Tercan Sidea|10/12/2026|disposal|43020": 1797358555.3421488
+  "Byggmästare Anders J Ahlström Holding AB (publ)|Hidayet Tercan Sidea|10/12/2026|disposal|43020": 1797358555.3421488,
+  "K-Fast Holding AB *|Camilla Wiksten|15/12/2026|disposal|3916": 1797364609.5218792,
+  "Coegin Pharma AB|Lars Rasmussen|14/12/2026|acquisition|8500": 1797364609.5218892
  },
  "buys": [
   {
@@ -2166,6 +2168,14 @@
    "instrument": "Maha Energy AB",
    "value_sek": 441000.0,
    "t": 1797353563.0395327
+  },
+  {
+   "issuer": "Coegin Pharma AB",
+   "person": "Lars Rasmussen",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Coegin Pharma AB share",
+   "value_sek": 17929.13,
+   "t": 1797364609.5218918
   }
  ],
  "clusters": {
