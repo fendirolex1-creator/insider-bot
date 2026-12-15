@@ -275,7 +275,10 @@
   "Advenica AB (publ)|Ove Linde|10/12/2026|disposal|20000": 1797285478.904709,
   "Advenica AB (publ)|Ove Linde|11/12/2026|disposal|2528": 1797285478.9047127,
   "Bergman & Beving Aktiebolag|Magnus Söderlind|14/12/2026|acquisition|20000": 1797321293.121941,
-  "Unlimited Travel Group UTG AB (publ)|John Andersson Löfström|14/12/2026|acquisition|14480": 1797321295.951012
+  "Unlimited Travel Group UTG AB (publ)|John Andersson Löfström|14/12/2026|acquisition|14480": 1797321295.951012,
+  "Gentoo Media Inc|Jonas Warrer|11/12/2026|acquisition|36622": 1797328559.7259545,
+  "Gentoo Media Inc|Jonas Warrer|14/12/2026|acquisition|65000": 1797328559.725967,
+  "Lundin Mining Corporation|Adam Lundin|11/12/2026|acquisition|141900": 1797328562.7581954
  },
  "buys": [
   {
@@ -1965,6 +1968,30 @@
    "instrument": "Unlimited Travel Group AB",
    "value_sek": 282649.6,
    "t": 1797321295.9510229
+  },
+  {
+   "issuer": "Gentoo Media Inc",
+   "person": "Jonas Warrer",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Gentoo Media Inc",
+   "value_sek": 164799.0,
+   "t": 1797328559.7259634
+  },
+  {
+   "issuer": "Gentoo Media Inc",
+   "person": "Jonas Warrer",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Gentoo Media Inc",
+   "value_sek": 292110.0,
+   "t": 1797328559.7259703
+  },
+  {
+   "issuer": "Lundin Mining Corporation",
+   "person": "Adam Lundin",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Lundin Mining Corporation",
+   "value_sek": 3651623.4025,
+   "t": 1797328562.7582042
   }
  ],
  "clusters": {
