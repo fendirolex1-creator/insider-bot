@@ -302,7 +302,12 @@
   "keo capital ab|Halvard Idland|11/12/2026|acquisition|100000": 1797353563.0395236,
   "Byggmästare Anders J Ahlström Holding AB (publ)|Hidayet Tercan Sidea|10/12/2026|disposal|43020": 1797358555.3421488,
   "K-Fast Holding AB *|Camilla Wiksten|15/12/2026|disposal|3916": 1797364609.5218792,
-  "Coegin Pharma AB|Lars Rasmussen|14/12/2026|acquisition|8500": 1797364609.5218892
+  "Coegin Pharma AB|Lars Rasmussen|14/12/2026|acquisition|8500": 1797364609.5218892,
+  "Investor Aktiebolag|Thomas Kidane|15/12/2026|acquisition|1260": 1797374019.9349794,
+  "Studsvik AB|Andreas Fredrik Pettersson Rohman|01/10/2026|acquisition|2380": 1797374022.728638,
+  "Studsvik AB|Andreas Fredrik Pettersson Rohman|11/12/2026|acquisition|11147": 1797374025.5371068,
+  "Studsvik AB|Andreas Fredrik Pettersson Rohman|14/12/2026|acquisition|10000": 1797374025.8118074,
+  "Studsvik AB|Andreas Fredrik Pettersson Rohman|15/12/2026|acquisition|11921": 1797374026.1091378
  },
  "buys": [
   {
@@ -2176,6 +2181,46 @@
    "instrument": "Coegin Pharma AB share",
    "value_sek": 17929.13,
    "t": 1797364609.5218918
+  },
+  {
+   "issuer": "Investor Aktiebolag",
+   "person": "Thomas Kidane",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Investor AB ser. A",
+   "value_sek": 503622.0,
+   "t": 1797374019.9349892
+  },
+  {
+   "issuer": "Studsvik AB",
+   "person": "Andreas Fredrik Pettersson Rohman",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Studsvik AB",
+   "value_sek": 500252.2,
+   "t": 1797374022.728649
+  },
+  {
+   "issuer": "Studsvik AB",
+   "person": "Andreas Fredrik Pettersson Rohman",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Studsvik AB",
+   "value_sek": 2139873.9842000003,
+   "t": 1797374025.5371156
+  },
+  {
+   "issuer": "Studsvik AB",
+   "person": "Andreas Fredrik Pettersson Rohman",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Studsvik AB",
+   "value_sek": 1972400.0,
+   "t": 1797374025.8118172
+  },
+  {
+   "issuer": "Studsvik AB",
+   "person": "Andreas Fredrik Pettersson Rohman",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Studsvik AB",
+   "value_sek": 2389445.2399999998,
+   "t": 1797374026.1091475
   }
  ],
  "clusters": {
