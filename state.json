@@ -335,7 +335,10 @@
   "Skanska AB|Staale Roed|12/12/2026|allotment|182": 1797411114.8683534,
   "Skanska AB|Claes Larsson|12/12/2026|allotment|243": 1797411114.8683546,
   "Skanska AB|Anders Danielsson|12/12/2026|allotment|473": 1797411114.8683558,
-  "AcadeMedia AB|Mikael Helmerson|14/12/2026|pledging|3500000": 1797411114.8683572
+  "AcadeMedia AB|Mikael Helmerson|14/12/2026|pledging|3500000": 1797411114.8683572,
+  "CANTARGIA AB|Patrik Renblad|16/12/2026|acquisition|52729": 1797414474.7064536,
+  "Enity Holding AB (Publ)|Björn Lander|15/12/2026|internal transaction – disposal|10559": 1797414474.7064695,
+  "Enity Holding AB (Publ)|Björn Lander|15/12/2026|internal transaction – acquisition|10559": 1797414474.706476
  },
  "buys": [
   {
@@ -2369,6 +2372,22 @@
    "instrument": "Skanska AB ser. B",
    "value_sek": 137601.93944,
    "t": 1797411114.8683434
+  },
+  {
+   "issuer": "CANTARGIA AB",
+   "person": "Patrik Renblad",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Cantargia AB",
+   "value_sek": 61640.201,
+   "t": 1797414474.7064645
+  },
+  {
+   "issuer": "Enity Holding AB (Publ)",
+   "person": "Björn Lander",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Enity Holding AB (Publ)",
+   "value_sek": 879564.7,
+   "t": 1797414474.7064788
   }
  ],
  "clusters": {
