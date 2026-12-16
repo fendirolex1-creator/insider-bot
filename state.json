@@ -311,7 +311,11 @@
   "BioInvent International AB|Scott Zinober|14/12/2026|acquisition|234256": 1797398006.043215,
   "BioInvent International AB|Scott Zinober|15/12/2026|acquisition|515744": 1797398009.1925755,
   "IMHO Intermedia House AB|Lars Joachim Rambe|14/12/2026|acquisition|200000": 1797403988.7597039,
-  "IMHO Intermedia House AB|Lars Joachim Rambe|15/12/2026|acquisition|50000": 1797403988.7597144
+  "IMHO Intermedia House AB|Lars Joachim Rambe|15/12/2026|acquisition|50000": 1797403988.7597144,
+  "Vaccinium Holding ApS|Karl Kristian Bergman Jensen|09/12/2026|disposal|10000": 1797407629.789244,
+  "Vaccinium Holding ApS|Karl Kristian Bergman Jensen|14/12/2026|disposal|10000": 1797407629.789255,
+  "Nanologica AB (publ)|Thomas Eldered|14/12/2026|subscription|20833330": 1797407629.7892578,
+  "Absolent Air Care Group AB|Nils-Johan Andersson|16/12/2026|disposal|566049": 1797407632.9071016
  },
  "buys": [
   {
@@ -2257,6 +2261,14 @@
    "instrument": "Hoi Publishing B",
    "value_sek": 1150.0,
    "t": 1797403988.7597167
+  },
+  {
+   "issuer": "Nanologica AB (publ)",
+   "person": "Thomas Eldered",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nanologica AB",
+   "value_sek": 3499999.4400000004,
+   "t": 1797407629.7892597
   }
  ],
  "clusters": {
