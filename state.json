@@ -355,7 +355,8 @@
   "Agtira AB|Peter Sendelbach|16/12/2026|acquisition|8000": 1797431555.3981757,
   "Prolight Diagnostics AB|Tobias Volker|16/12/2026|acquisition|7000": 1797434777.8234048,
   "Sweden BuyersClub AB|Emil Henriksson|15/12/2026|acquisition|3340": 1797434777.8234196,
-  "Acuvi AB|Jens Lagergren|16/12/2026|acquisition|5000": 1797434777.823426
+  "Acuvi AB|Jens Lagergren|16/12/2026|acquisition|5000": 1797434777.823426,
+  "Emittentens LEI-kod|Lars-Ola Lundkvist|16/12/2026|acquisition|300": 1797437395.015422
  },
  "buys": [
   {
@@ -2485,6 +2486,14 @@
    "instrument": "Acuvi AB",
    "value_sek": 25750.0,
    "t": 1797434777.8234286
+  },
+  {
+   "issuer": "Emittentens LEI-kod",
+   "person": "Lars-Ola Lundkvist",
+   "position": "Member of the Board of Directors",
+   "instrument": "Karnell Group B",
+   "value_sek": 24840.0,
+   "t": 1797437395.0154617
   }
  ],
  "clusters": {
