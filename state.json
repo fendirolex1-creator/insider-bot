@@ -343,7 +343,14 @@
   "NCC AB|Johan Lindqvist|15/12/2026|acquisition|1500": 1797417913.0865452,
   "MIPS AB|Jonas Söderqvist|14/12/2026|disposal|1085": 1797420628.4078481,
   "Sweden BuyersClub AB|Johan Rosenson|16/12/2026|acquisition|3000": 1797420628.4078624,
-  "Sweden BuyersClub AB|Johan Rosenson|15/12/2026|acquisition|1000": 1797420628.4078684
+  "Sweden BuyersClub AB|Johan Rosenson|15/12/2026|acquisition|1000": 1797420628.4078684,
+  "Inission AB|Olle Hulteberg|14/12/2026|acquisition|3972988": 1797427915.7196603,
+  "Inission AB|Olle Hulteberg|14/12/2026|acquisition|960000": 1797427915.7196765,
+  "Inission AB|Olle Hulteberg|14/12/2026|disposal|3972988": 1797427915.7196817,
+  "Inission AB|Olle Hulteberg|14/12/2026|disposal|960000": 1797427915.719685,
+  "Lagercrantz Group AB|Malin Nordesjö|14/12/2026|gift received|150": 1797427915.7196882,
+  "Addtech AB|Malin Nordesjö|14/12/2026|gift received|100": 1797427915.7196906,
+  "Bergman & Beving Aktiebolag|Malin Nordesjö|14/12/2026|gift received|130": 1797427915.7196922
  },
  "buys": [
   {
@@ -2417,6 +2424,22 @@
    "instrument": "Sweden BuyersClub AB",
    "value_sek": 6800.0,
    "t": 1797420628.4078705
+  },
+  {
+   "issuer": "Inission AB",
+   "person": "Olle Hulteberg",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Inission AB Aktie serie B",
+   "value_sek": 79459.76,
+   "t": 1797427915.719672
+  },
+  {
+   "issuer": "Inission AB",
+   "person": "Olle Hulteberg",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Inission AB Aktie serie A",
+   "value_sek": 19200.0,
+   "t": 1797427915.7196798
   }
  ],
  "clusters": {
