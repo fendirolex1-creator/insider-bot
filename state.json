@@ -352,7 +352,10 @@
   "Addtech AB|Malin Nordesjö|14/12/2026|gift received|100": 1797427915.7196906,
   "Bergman & Beving Aktiebolag|Malin Nordesjö|14/12/2026|gift received|130": 1797427915.7196922,
   "Agtira AB|Peter Sendelbach|14/12/2026|acquisition|15044": 1797431555.3981593,
-  "Agtira AB|Peter Sendelbach|16/12/2026|acquisition|8000": 1797431555.3981757
+  "Agtira AB|Peter Sendelbach|16/12/2026|acquisition|8000": 1797431555.3981757,
+  "Prolight Diagnostics AB|Tobias Volker|16/12/2026|acquisition|7000": 1797434777.8234048,
+  "Sweden BuyersClub AB|Emil Henriksson|15/12/2026|acquisition|3340": 1797434777.8234196,
+  "Acuvi AB|Jens Lagergren|16/12/2026|acquisition|5000": 1797434777.823426
  },
  "buys": [
   {
@@ -2458,6 +2461,30 @@
    "instrument": "Agtira AB ser. B",
    "value_sek": 17360.0,
    "t": 1797431555.3981798
+  },
+  {
+   "issuer": "Prolight Diagnostics AB",
+   "person": "Tobias Volker",
+   "position": "Member of the Board of Directors",
+   "instrument": "Prolight Diagnostics",
+   "value_sek": 116830.00000000001,
+   "t": 1797434777.8234155
+  },
+  {
+   "issuer": "Sweden BuyersClub AB",
+   "person": "Emil Henriksson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Sweden BuyersClub AB",
+   "value_sek": 23380.0,
+   "t": 1797434777.823424
+  },
+  {
+   "issuer": "Acuvi AB",
+   "person": "Jens Lagergren",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Acuvi AB",
+   "value_sek": 25750.0,
+   "t": 1797434777.8234286
   }
  ],
  "clusters": {
