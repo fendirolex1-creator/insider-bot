@@ -350,7 +350,9 @@
   "Inission AB|Olle Hulteberg|14/12/2026|disposal|960000": 1797427915.719685,
   "Lagercrantz Group AB|Malin Nordesjö|14/12/2026|gift received|150": 1797427915.7196882,
   "Addtech AB|Malin Nordesjö|14/12/2026|gift received|100": 1797427915.7196906,
-  "Bergman & Beving Aktiebolag|Malin Nordesjö|14/12/2026|gift received|130": 1797427915.7196922
+  "Bergman & Beving Aktiebolag|Malin Nordesjö|14/12/2026|gift received|130": 1797427915.7196922,
+  "Agtira AB|Peter Sendelbach|14/12/2026|acquisition|15044": 1797431555.3981593,
+  "Agtira AB|Peter Sendelbach|16/12/2026|acquisition|8000": 1797431555.3981757
  },
  "buys": [
   {
@@ -2440,6 +2442,22 @@
    "instrument": "Inission AB Aktie serie A",
    "value_sek": 19200.0,
    "t": 1797427915.7196798
+  },
+  {
+   "issuer": "Agtira AB",
+   "person": "Peter Sendelbach",
+   "position": "Member of the Board of Directors",
+   "instrument": "Agtira AB ser. B",
+   "value_sek": 33096.8,
+   "t": 1797431555.3981712
+  },
+  {
+   "issuer": "Agtira AB",
+   "person": "Peter Sendelbach",
+   "position": "Member of the Board of Directors",
+   "instrument": "Agtira AB ser. B",
+   "value_sek": 17360.0,
+   "t": 1797431555.3981798
   }
  ],
  "clusters": {
