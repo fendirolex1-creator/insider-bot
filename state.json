@@ -363,7 +363,8 @@
   "Nodebis Applications AB (publ)|Lars Save|16/12/2026|dividend distributed|1573489": 1797444491.9982212,
   "Mofast AB (Publ)|Malcolm Lidbeck|16/12/2026|acquisition|10000": 1797447481.3817544,
   "Nordisk Bergteknik AB (publ)|Göran Näsholm|16/12/2026|acquisition|8455": 1797452254.4724045,
-  "AlzeCure Pharma AB|Eggert Mörling|16/12/2026|acquisition|7258": 1797455533.2151968
+  "AlzeCure Pharma AB|Eggert Mörling|16/12/2026|acquisition|7258": 1797455533.2151968,
+  "Mofast AB (Publ)|Magnus Malm|16/12/2026|acquisition|100000": 1797458116.2954636
  },
  "buys": [
   {
@@ -2533,6 +2534,14 @@
    "instrument": "AlzeCure Pharma AB",
    "value_sek": 42386.72,
    "t": 1797455533.215208
+  },
+  {
+   "issuer": "Mofast AB (Publ)",
+   "person": "Magnus Malm",
+   "position": "Member of the Board of Directors",
+   "instrument": "Mofast",
+   "value_sek": 1280000.0,
+   "t": 1797458116.2954786
   }
  ],
  "clusters": {
@@ -2555,6 +2564,7 @@
   "Lundin Mining Corporation": 1797285479.2206469,
   "BioInvent International AB": 1797353566.6673367,
   "Bergman & Beving Aktiebolag": 1797353569.6309888,
-  "Skanska AB": 1797411118.1098495
+  "Skanska AB": 1797411118.1098495,
+  "Mofast AB (Publ)": 1797458119.4459636
  }
 }
