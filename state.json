@@ -315,7 +315,27 @@
   "Vaccinium Holding ApS|Karl Kristian Bergman Jensen|09/12/2026|disposal|10000": 1797407629.789244,
   "Vaccinium Holding ApS|Karl Kristian Bergman Jensen|14/12/2026|disposal|10000": 1797407629.789255,
   "Nanologica AB (publ)|Thomas Eldered|14/12/2026|subscription|20833330": 1797407629.7892578,
-  "Absolent Air Care Group AB|Nils-Johan Andersson|16/12/2026|disposal|566049": 1797407632.9071016
+  "Absolent Air Care Group AB|Nils-Johan Andersson|16/12/2026|disposal|566049": 1797407632.9071016,
+  "Skanska AB|Hans Reinholdsson|11/12/2026|acquisition|7": 1797411114.8683102,
+  "Skanska AB|Malte Fält|11/12/2026|acquisition|8": 1797411114.8683236,
+  "Skanska AB|Fredrik Norrman|11/12/2026|acquisition|14": 1797411114.8683276,
+  "Skanska AB|Lena Hök|11/12/2026|acquisition|108": 1797411114.8683305,
+  "Skanska AB|Therese Tegner|11/12/2026|acquisition|114": 1797411114.868333,
+  "Skanska AB|Åsa Widholm Thunman|11/12/2026|acquisition|133": 1797411114.8683352,
+  "Skanska AB|Pontus Winqvist|11/12/2026|acquisition|150": 1797411114.8683374,
+  "Skanska AB|Claes Larsson|11/12/2026|acquisition|210": 1797411114.8683393,
+  "Skanska AB|Richard Kennedy|11/12/2026|acquisition|375": 1797411114.868341,
+  "Skanska AB|Anders Danielsson|11/12/2026|acquisition|434": 1797411114.8683426,
+  "Skanska AB|Malte Fält|12/12/2026|allotment|3": 1797411114.868344,
+  "Skanska AB|Hans Reinholdsson|12/12/2026|allotment|3": 1797411114.8683457,
+  "Skanska AB|Fredrik Norrman|12/12/2026|allotment|6": 1797411114.8683472,
+  "Skanska AB|Pontus Winqvist|12/12/2026|allotment|27": 1797411114.8683486,
+  "Skanska AB|Lena Hök|12/12/2026|allotment|118": 1797411114.8683503,
+  "Skanska AB|Therese Tegner|12/12/2026|allotment|129": 1797411114.8683515,
+  "Skanska AB|Staale Roed|12/12/2026|allotment|182": 1797411114.8683534,
+  "Skanska AB|Claes Larsson|12/12/2026|allotment|243": 1797411114.8683546,
+  "Skanska AB|Anders Danielsson|12/12/2026|allotment|473": 1797411114.8683558,
+  "AcadeMedia AB|Mikael Helmerson|14/12/2026|pledging|3500000": 1797411114.8683572
  },
  "buys": [
   {
@@ -2269,6 +2289,86 @@
    "instrument": "Nanologica AB",
    "value_sek": 3499999.4400000004,
    "t": 1797407629.7892597
+  },
+  {
+   "issuer": "Skanska AB",
+   "person": "Hans Reinholdsson",
+   "position": "Employee Representative of the Board of Directors or deputy Employee Representative of the Board of Directors",
+   "instrument": "Skanska AB ser. B",
+   "value_sek": 2219.38612,
+   "t": 1797411114.8683197
+  },
+  {
+   "issuer": "Skanska AB",
+   "person": "Malte Fält",
+   "position": "Employee Representative of the Board of Directors or deputy Employee Representative of the Board of Directors",
+   "instrument": "Skanska AB ser. B",
+   "value_sek": 2536.44128,
+   "t": 1797411114.8683262
+  },
+  {
+   "issuer": "Skanska AB",
+   "person": "Fredrik Norrman",
+   "position": "Employee Representative of the Board of Directors or deputy Employee Representative of the Board of Directors",
+   "instrument": "Skanska AB ser. B",
+   "value_sek": 4438.77224,
+   "t": 1797411114.8683293
+  },
+  {
+   "issuer": "Skanska AB",
+   "person": "Lena Hök",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Skanska AB ser. B",
+   "value_sek": 34241.95728,
+   "t": 1797411114.8683317
+  },
+  {
+   "issuer": "Skanska AB",
+   "person": "Therese Tegner",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Skanska AB ser. B",
+   "value_sek": 36144.28824,
+   "t": 1797411114.868334
+  },
+  {
+   "issuer": "Skanska AB",
+   "person": "Åsa Widholm Thunman",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Skanska AB ser. B",
+   "value_sek": 42168.33628,
+   "t": 1797411114.8683364
+  },
+  {
+   "issuer": "Skanska AB",
+   "person": "Pontus Winqvist",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Skanska AB ser. B",
+   "value_sek": 47558.274,
+   "t": 1797411114.8683383
+  },
+  {
+   "issuer": "Skanska AB",
+   "person": "Claes Larsson",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Skanska AB ser. B",
+   "value_sek": 66581.5836,
+   "t": 1797411114.86834
+  },
+  {
+   "issuer": "Skanska AB",
+   "person": "Richard Kennedy",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Skanska AB ser. B",
+   "value_sek": 118895.685,
+   "t": 1797411114.8683417
+  },
+  {
+   "issuer": "Skanska AB",
+   "person": "Anders Danielsson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Skanska AB ser. B",
+   "value_sek": 137601.93944,
+   "t": 1797411114.8683434
   }
  ],
  "clusters": {
@@ -2290,6 +2390,7 @@
   "Lagercrantz Group AB": 1797270569.4749732,
   "Lundin Mining Corporation": 1797285479.2206469,
   "BioInvent International AB": 1797353566.6673367,
-  "Bergman & Beving Aktiebolag": 1797353569.6309888
+  "Bergman & Beving Aktiebolag": 1797353569.6309888,
+  "Skanska AB": 1797411118.1098495
  }
 }
