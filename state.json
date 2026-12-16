@@ -356,7 +356,8 @@
   "Prolight Diagnostics AB|Tobias Volker|16/12/2026|acquisition|7000": 1797434777.8234048,
   "Sweden BuyersClub AB|Emil Henriksson|15/12/2026|acquisition|3340": 1797434777.8234196,
   "Acuvi AB|Jens Lagergren|16/12/2026|acquisition|5000": 1797434777.823426,
-  "Emittentens LEI-kod|Lars-Ola Lundkvist|16/12/2026|acquisition|300": 1797437395.015422
+  "Emittentens LEI-kod|Lars-Ola Lundkvist|16/12/2026|acquisition|300": 1797437395.015422,
+  "Tele2 AB|Thomas Reynaud|11/12/2026|acquisition|7378284": 1797440095.2185967
  },
  "buys": [
   {
@@ -2494,6 +2495,14 @@
    "instrument": "Karnell Group B",
    "value_sek": 24840.0,
    "t": 1797437395.0154617
+  },
+  {
+   "issuer": "Tele2 AB",
+   "person": "Thomas Reynaud",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Tele2 AB ser. B",
+   "value_sek": 1220825627.208,
+   "t": 1797440095.2186072
   }
  ],
  "clusters": {
