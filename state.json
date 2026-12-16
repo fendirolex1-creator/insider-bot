@@ -340,7 +340,10 @@
   "Enity Holding AB (Publ)|Björn Lander|15/12/2026|internal transaction – disposal|10559": 1797414474.7064695,
   "Enity Holding AB (Publ)|Björn Lander|15/12/2026|internal transaction – acquisition|10559": 1797414474.706476,
   "Freja eID Group AB|Morgan Sellén|14/12/2026|disposal|2000": 1797417913.0865345,
-  "NCC AB|Johan Lindqvist|15/12/2026|acquisition|1500": 1797417913.0865452
+  "NCC AB|Johan Lindqvist|15/12/2026|acquisition|1500": 1797417913.0865452,
+  "MIPS AB|Jonas Söderqvist|14/12/2026|disposal|1085": 1797420628.4078481,
+  "Sweden BuyersClub AB|Johan Rosenson|16/12/2026|acquisition|3000": 1797420628.4078624,
+  "Sweden BuyersClub AB|Johan Rosenson|15/12/2026|acquisition|1000": 1797420628.4078684
  },
  "buys": [
   {
@@ -2398,6 +2401,22 @@
    "instrument": "NCC B",
    "value_sek": 284967.1005,
    "t": 1797417913.0865483
+  },
+  {
+   "issuer": "Sweden BuyersClub AB",
+   "person": "Johan Rosenson",
+   "position": "Other senior executive",
+   "instrument": "Sweden BuyersClub AB",
+   "value_sek": 20700.0,
+   "t": 1797420628.4078665
+  },
+  {
+   "issuer": "Sweden BuyersClub AB",
+   "person": "Johan Rosenson",
+   "position": "Other senior executive",
+   "instrument": "Sweden BuyersClub AB",
+   "value_sek": 6800.0,
+   "t": 1797420628.4078705
   }
  ],
  "clusters": {
