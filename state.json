@@ -307,7 +307,9 @@
   "Studsvik AB|Andreas Fredrik Pettersson Rohman|01/10/2026|acquisition|2380": 1797374022.728638,
   "Studsvik AB|Andreas Fredrik Pettersson Rohman|11/12/2026|acquisition|11147": 1797374025.5371068,
   "Studsvik AB|Andreas Fredrik Pettersson Rohman|14/12/2026|acquisition|10000": 1797374025.8118074,
-  "Studsvik AB|Andreas Fredrik Pettersson Rohman|15/12/2026|acquisition|11921": 1797374026.1091378
+  "Studsvik AB|Andreas Fredrik Pettersson Rohman|15/12/2026|acquisition|11921": 1797374026.1091378,
+  "BioInvent International AB|Scott Zinober|14/12/2026|acquisition|234256": 1797398006.043215,
+  "BioInvent International AB|Scott Zinober|15/12/2026|acquisition|515744": 1797398009.1925755
  },
  "buys": [
   {
@@ -2221,6 +2223,22 @@
    "instrument": "Studsvik AB",
    "value_sek": 2389445.2399999998,
    "t": 1797374026.1091475
+  },
+  {
+   "issuer": "BioInvent International AB",
+   "person": "Scott Zinober",
+   "position": "Member of the Board of Directors",
+   "instrument": "BioInvent International AB SE0015244250",
+   "value_sek": 307999.7888,
+   "t": 1797398006.0432243
+  },
+  {
+   "issuer": "BioInvent International AB",
+   "person": "Scott Zinober",
+   "position": "Member of the Board of Directors",
+   "instrument": "BioInvent International AB SE0015244250",
+   "value_sek": 667218.0128,
+   "t": 1797398009.1925857
   }
  ],
  "clusters": {
