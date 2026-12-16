@@ -309,7 +309,9 @@
   "Studsvik AB|Andreas Fredrik Pettersson Rohman|14/12/2026|acquisition|10000": 1797374025.8118074,
   "Studsvik AB|Andreas Fredrik Pettersson Rohman|15/12/2026|acquisition|11921": 1797374026.1091378,
   "BioInvent International AB|Scott Zinober|14/12/2026|acquisition|234256": 1797398006.043215,
-  "BioInvent International AB|Scott Zinober|15/12/2026|acquisition|515744": 1797398009.1925755
+  "BioInvent International AB|Scott Zinober|15/12/2026|acquisition|515744": 1797398009.1925755,
+  "IMHO Intermedia House AB|Lars Joachim Rambe|14/12/2026|acquisition|200000": 1797403988.7597039,
+  "IMHO Intermedia House AB|Lars Joachim Rambe|15/12/2026|acquisition|50000": 1797403988.7597144
  },
  "buys": [
   {
@@ -2239,6 +2241,22 @@
    "instrument": "BioInvent International AB SE0015244250",
    "value_sek": 667218.0128,
    "t": 1797398009.1925857
+  },
+  {
+   "issuer": "IMHO Intermedia House AB",
+   "person": "Lars Joachim Rambe",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Hoi Publishing B",
+   "value_sek": 4600.0,
+   "t": 1797403988.7597113
+  },
+  {
+   "issuer": "IMHO Intermedia House AB",
+   "person": "Lars Joachim Rambe",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Hoi Publishing B",
+   "value_sek": 1150.0,
+   "t": 1797403988.7597167
   }
  ],
  "clusters": {
