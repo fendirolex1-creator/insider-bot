@@ -338,7 +338,9 @@
   "AcadeMedia AB|Mikael Helmerson|14/12/2026|pledging|3500000": 1797411114.8683572,
   "CANTARGIA AB|Patrik Renblad|16/12/2026|acquisition|52729": 1797414474.7064536,
   "Enity Holding AB (Publ)|Björn Lander|15/12/2026|internal transaction – disposal|10559": 1797414474.7064695,
-  "Enity Holding AB (Publ)|Björn Lander|15/12/2026|internal transaction – acquisition|10559": 1797414474.706476
+  "Enity Holding AB (Publ)|Björn Lander|15/12/2026|internal transaction – acquisition|10559": 1797414474.706476,
+  "Freja eID Group AB|Morgan Sellén|14/12/2026|disposal|2000": 1797417913.0865345,
+  "NCC AB|Johan Lindqvist|15/12/2026|acquisition|1500": 1797417913.0865452
  },
  "buys": [
   {
@@ -2388,6 +2390,14 @@
    "instrument": "Enity Holding AB (Publ)",
    "value_sek": 879564.7,
    "t": 1797414474.7064788
+  },
+  {
+   "issuer": "NCC AB",
+   "person": "Johan Lindqvist",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "NCC B",
+   "value_sek": 284967.1005,
+   "t": 1797417913.0865483
   }
  ],
  "clusters": {
