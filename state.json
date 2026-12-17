@@ -387,7 +387,9 @@
   "Transiro Holding AB|Johan Eriksson|15/12/2026|acquisition|2400000": 1797508609.5192327,
   "Ogunsen AB (publ)|Niklas Pålsson|17/12/2026|acquisition|3883": 1797508609.5192425,
   "EQL Pharma AB|Christer fåhraeus|16/12/2026|acquisition|8020": 1797508609.519247,
-  "EQL Pharma AB|Christer fåhraeus|15/12/2026|acquisition|17778": 1797508609.5192504
+  "EQL Pharma AB|Christer fåhraeus|15/12/2026|acquisition|17778": 1797508609.5192504,
+  "BioInvent International AB|Bernd Seizinger|16/12/2026|acquisition|38376": 1797511660.4877832,
+  "BioInvent International AB|Bernd Seizinger|17/12/2026|acquisition|1624": 1797511660.4877965
  },
  "buys": [
   {
@@ -2677,6 +2679,22 @@
    "instrument": "EQL Pharma",
    "value_sek": 422405.28,
    "t": 1797508609.5192523
+  },
+  {
+   "issuer": "BioInvent International AB",
+   "person": "Bernd Seizinger",
+   "position": "Member of the Board of Directors",
+   "instrument": "BioInvent International AB",
+   "value_sek": 48353.76,
+   "t": 1797511660.4877925
+  },
+  {
+   "issuer": "BioInvent International AB",
+   "person": "Bernd Seizinger",
+   "position": "Member of the Board of Directors",
+   "instrument": "BioInvent International AB",
+   "value_sek": 2760.7999999999997,
+   "t": 1797511660.4878
   }
  ],
  "clusters": {
