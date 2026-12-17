@@ -389,7 +389,9 @@
   "EQL Pharma AB|Christer fåhraeus|16/12/2026|acquisition|8020": 1797508609.519247,
   "EQL Pharma AB|Christer fåhraeus|15/12/2026|acquisition|17778": 1797508609.5192504,
   "BioInvent International AB|Bernd Seizinger|16/12/2026|acquisition|38376": 1797511660.4877832,
-  "BioInvent International AB|Bernd Seizinger|17/12/2026|acquisition|1624": 1797511660.4877965
+  "BioInvent International AB|Bernd Seizinger|17/12/2026|acquisition|1624": 1797511660.4877965,
+  "Zenergy AB|Anders Kumlin|17/12/2026|acquisition|4000000": 1797515582.5107458,
+  "Careium AB (publ)|Ulrik Nilsson|16/12/2026|acquisition|1500": 1797515582.5107622
  },
  "buys": [
   {
@@ -2695,6 +2697,22 @@
    "instrument": "BioInvent International AB",
    "value_sek": 2760.7999999999997,
    "t": 1797511660.4878
+  },
+  {
+   "issuer": "Zenergy AB",
+   "person": "Anders Kumlin",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Zenergy B",
+   "value_sek": 112200.0,
+   "t": 1797515582.5107582
+  },
+  {
+   "issuer": "Careium AB (publ)",
+   "person": "Ulrik Nilsson",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Careium AB",
+   "value_sek": 43950.0,
+   "t": 1797515582.5107646
   }
  ],
  "clusters": {
@@ -2718,6 +2736,7 @@
   "BioInvent International AB": 1797353566.6673367,
   "Bergman & Beving Aktiebolag": 1797353569.6309888,
   "Skanska AB": 1797411118.1098495,
-  "Mofast AB (Publ)": 1797458119.4459636
+  "Mofast AB (Publ)": 1797458119.4459636,
+  "Careium AB (publ)": 1797515585.4825535
  }
 }
