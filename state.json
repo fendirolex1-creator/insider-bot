@@ -382,7 +382,12 @@
   "Mofast AB (Publ)|Samuel Eric Fischbein|16/12/2026|acquisition|35461": 1797500640.2858944,
   "AlzeCure Pharma AB|Eggert Mörling|11/12/2026|acquisition|15000": 1797500642.9946342,
   "AlzeCure Pharma AB|Eggert Mörling|15/12/2026|acquisition|17742": 1797500642.9946465,
-  "AB Sagax|Staffan Salén|16/12/2026|disposal|1000000": 1797500642.994651
+  "AB Sagax|Staffan Salén|16/12/2026|disposal|1000000": 1797500642.994651,
+  "Prostatype Genomics AB|Michael Häggman|16/12/2026|exercise increase|1430000": 1797508609.519225,
+  "Transiro Holding AB|Johan Eriksson|15/12/2026|acquisition|2400000": 1797508609.5192327,
+  "Ogunsen AB (publ)|Niklas Pålsson|17/12/2026|acquisition|3883": 1797508609.5192425,
+  "EQL Pharma AB|Christer fåhraeus|16/12/2026|acquisition|8020": 1797508609.519247,
+  "EQL Pharma AB|Christer fåhraeus|15/12/2026|acquisition|17778": 1797508609.5192504
  },
  "buys": [
   {
@@ -2640,6 +2645,38 @@
    "instrument": "AlzeCure Pharma AB",
    "value_sek": 105919.73999999999,
    "t": 1797500642.994649
+  },
+  {
+   "issuer": "Transiro Holding AB",
+   "person": "Johan Eriksson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Transiro Holding",
+   "value_sek": 80841.59999999999,
+   "t": 1797508609.519239
+  },
+  {
+   "issuer": "Ogunsen AB (publ)",
+   "person": "Niklas Pålsson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory, Other senior executive",
+   "instrument": "Ogunsen AB ser. B",
+   "value_sek": 100530.87,
+   "t": 1797508609.5192454
+  },
+  {
+   "issuer": "EQL Pharma AB",
+   "person": "Christer fåhraeus",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "EQL Pharma",
+   "value_sek": 192480.0,
+   "t": 1797508609.5192492
+  },
+  {
+   "issuer": "EQL Pharma AB",
+   "person": "Christer fåhraeus",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "EQL Pharma",
+   "value_sek": 422405.28,
+   "t": 1797508609.5192523
   }
  ],
  "clusters": {
