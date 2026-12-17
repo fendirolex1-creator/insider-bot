@@ -400,7 +400,8 @@
   "Bahnhof AB (publ)|Jens Nylander|17/12/2026|disposal|16700": 1797531367.168747,
   "Bahnhof AB (publ)|J Nylander Invest AB|17/12/2026|disposal|16700": 1797535058.990478,
   "Securitas AB|Jorge Couto|17/12/2026|disposal|28000": 1797535058.990498,
-  "Sleep Cycle AB (publ)|Andreas Källström Säfweräng|16/12/2026|disposal|136449": 1797537721.022887
+  "Sleep Cycle AB (publ)|Andreas Källström Säfweräng|16/12/2026|disposal|136449": 1797537721.022887,
+  "ONLINE BRANDS NORDIC AB|Fredrik Lindquist|16/12/2026|acquisition|3000": 1797540723.4797757
  },
  "buys": [
   {
@@ -2754,6 +2755,14 @@
    "instrument": "Fills in automatically when you enter ISIN code",
    "value_sek": 4527040.0,
    "t": 1797528917.084694
+  },
+  {
+   "issuer": "ONLINE BRANDS NORDIC AB",
+   "person": "Fredrik Lindquist",
+   "position": "Member of the Board of Directors",
+   "instrument": "Online Brands Nordic AB",
+   "value_sek": 57000.0,
+   "t": 1797540723.479807
   }
  ],
  "clusters": {
