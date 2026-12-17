@@ -366,7 +366,17 @@
   "AlzeCure Pharma AB|Eggert Mörling|16/12/2026|acquisition|7258": 1797455533.2151968,
   "Mofast AB (Publ)|Magnus Malm|16/12/2026|acquisition|100000": 1797458116.2954636,
   "Nodebis Applications AB (publ)|Lena Sundsvik|16/12/2026|dividend received|50000": 1797494051.4373784,
-  "Unibap Space Solutions AB|Andras Vajlok|15/12/2026|disposal|500000": 1797494051.437386
+  "Unibap Space Solutions AB|Andras Vajlok|15/12/2026|disposal|500000": 1797494051.437386,
+  "Nodebis Applications AB (publ)|Paul Lennart Rehn|16/12/2026|dividend received|45000": 1797497233.9824095,
+  "Nodebis Applications AB (publ)|P Rehn Investment AB|16/12/2026|dividend received|155000": 1797497233.9824166,
+  "Nodebis Applications AB (publ)|P Rehn Investment AB|14/12/2026|acquisition|45000": 1797497233.982419,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|14/12/2026|acquisition|5000": 1797497236.7800636,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|15/12/2026|acquisition|912": 1797497236.780073,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|16/12/2026|acquisition|38364": 1797497236.7800763,
+  "INTERNATIONAL PETROLEUM CORPORATION|William Axel Walter Lundin|16/12/2026|acquisition|22700": 1797497236.7800786,
+  "Catena Media plc|Martin Zetterlund|15/12/2026|disposal|176852": 1797497239.5570781,
+  "Catena Media plc|Martin Zetterlund|16/12/2026|disposal|123148": 1797497239.5570846,
+  "Nodebis Applications AB (publ)|Margareta Strandbacke|16/12/2026|dividend received|1500": 1797497239.5570872
  },
  "buys": [
   {
@@ -2544,6 +2554,46 @@
    "instrument": "Mofast",
    "value_sek": 1280000.0,
    "t": 1797458116.2954786
+  },
+  {
+   "issuer": "Nodebis Applications AB (publ)",
+   "person": "P Rehn Investment AB",
+   "position": "Member of the Board of Directors",
+   "instrument": "Nodebis Applications",
+   "value_sek": 999900.0,
+   "t": 1797497233.9824238
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 8300.0,
+   "t": 1797497236.7800698
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 1440.96,
+   "t": 1797497236.7800746
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 63070.416,
+   "t": 1797497236.7800772
+  },
+  {
+   "issuer": "INTERNATIONAL PETROLEUM CORPORATION",
+   "person": "William Axel Walter Lundin",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "International Petroleum Corporation",
+   "value_sek": 5439737.2,
+   "t": 1797497236.7800796
   }
  ],
  "clusters": {
