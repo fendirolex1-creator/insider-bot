@@ -391,7 +391,10 @@
   "BioInvent International AB|Bernd Seizinger|16/12/2026|acquisition|38376": 1797511660.4877832,
   "BioInvent International AB|Bernd Seizinger|17/12/2026|acquisition|1624": 1797511660.4877965,
   "Zenergy AB|Anders Kumlin|17/12/2026|acquisition|4000000": 1797515582.5107458,
-  "Careium AB (publ)|Ulrik Nilsson|16/12/2026|acquisition|1500": 1797515582.5107622
+  "Careium AB (publ)|Ulrik Nilsson|16/12/2026|acquisition|1500": 1797515582.5107622,
+  "NFGAB|Ola Carlsson|17/12/2026|acquisition|556": 1797518626.47323,
+  "NFGAB|Ola Carlsson|16/12/2026|acquisition|556": 1797518626.4732423,
+  "Rusta AB|Anna Renée Cathrine Westerberg Wigzell|16/12/2026|acquisition|8178": 1797518626.4732478
  },
  "buys": [
   {
@@ -2713,6 +2716,30 @@
    "instrument": "Careium AB",
    "value_sek": 43950.0,
    "t": 1797515582.5107646
+  },
+  {
+   "issuer": "NFGAB",
+   "person": "Ola Carlsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Nordic Flanges Group AB",
+   "value_sek": 15012.0,
+   "t": 1797518626.473239
+  },
+  {
+   "issuer": "NFGAB",
+   "person": "Ola Carlsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Nordic Flanges Group AB",
+   "value_sek": 15012.0,
+   "t": 1797518626.4732454
+  },
+  {
+   "issuer": "Rusta AB",
+   "person": "Anna Renée Cathrine Westerberg Wigzell",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Rusta AB",
+   "value_sek": 687442.68,
+   "t": 1797518626.4732494
   }
  ],
  "clusters": {
