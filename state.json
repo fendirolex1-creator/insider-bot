@@ -376,7 +376,13 @@
   "INTERNATIONAL PETROLEUM CORPORATION|William Axel Walter Lundin|16/12/2026|acquisition|22700": 1797497236.7800786,
   "Catena Media plc|Martin Zetterlund|15/12/2026|disposal|176852": 1797497239.5570781,
   "Catena Media plc|Martin Zetterlund|16/12/2026|disposal|123148": 1797497239.5570846,
-  "Nodebis Applications AB (publ)|Margareta Strandbacke|16/12/2026|dividend received|1500": 1797497239.5570872
+  "Nodebis Applications AB (publ)|Margareta Strandbacke|16/12/2026|dividend received|1500": 1797497239.5570872,
+  "Oneflow AB|Lars Appelstål|17/12/2026|subscription|69863": 1797500637.5486388,
+  "MOMENT GROUP AB|Leif West|16/12/2026|acquisition|1534": 1797500640.285881,
+  "Mofast AB (Publ)|Samuel Eric Fischbein|16/12/2026|acquisition|35461": 1797500640.2858944,
+  "AlzeCure Pharma AB|Eggert Mörling|11/12/2026|acquisition|15000": 1797500642.9946342,
+  "AlzeCure Pharma AB|Eggert Mörling|15/12/2026|acquisition|17742": 1797500642.9946465,
+  "AB Sagax|Staffan Salén|16/12/2026|disposal|1000000": 1797500642.994651
  },
  "buys": [
   {
@@ -2594,6 +2600,46 @@
    "instrument": "International Petroleum Corporation",
    "value_sek": 5439737.2,
    "t": 1797497236.7800796
+  },
+  {
+   "issuer": "Oneflow AB",
+   "person": "Lars Appelstål",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Oneflow AB",
+   "value_sek": 1233081.95,
+   "t": 1797500637.5486476
+  },
+  {
+   "issuer": "MOMENT GROUP AB",
+   "person": "Leif West",
+   "position": "Member of the Board of Directors",
+   "instrument": "Moment Group AB",
+   "value_sek": 7915.4400000000005,
+   "t": 1797500640.2858906
+  },
+  {
+   "issuer": "Mofast AB (Publ)",
+   "person": "Samuel Eric Fischbein",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Mofast",
+   "value_sek": 457446.9,
+   "t": 1797500640.2858968
+  },
+  {
+   "issuer": "AlzeCure Pharma AB",
+   "person": "Eggert Mörling",
+   "position": "Member of the Board of Directors",
+   "instrument": "AlzeCure Pharma AB",
+   "value_sek": 92400.0,
+   "t": 1797500642.9946427
+  },
+  {
+   "issuer": "AlzeCure Pharma AB",
+   "person": "Eggert Mörling",
+   "position": "Member of the Board of Directors",
+   "instrument": "AlzeCure Pharma AB",
+   "value_sek": 105919.73999999999,
+   "t": 1797500642.994649
   }
  ],
  "clusters": {
