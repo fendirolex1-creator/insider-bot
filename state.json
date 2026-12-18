@@ -417,7 +417,9 @@
   "SAAB Aktiebolag|Carl-Johan Bergholm|18/12/2026|disposal|11000": 1797604200.2938397,
   "Studentbostäder i Norden AB (publ)|Bo Netz|16/12/2026|acquisition|100000": 1797604202.5445075,
   "Mendus AB|Sven Arne Andreasson|18/12/2026|acquisition|31293": 1797604202.544523,
-  "Trelleborg AB|Peter Lennart Nilsson|18/12/2026|acquisition|850": 1797607134.6642473
+  "Trelleborg AB|Peter Lennart Nilsson|18/12/2026|acquisition|850": 1797607134.6642473,
+  "Skolon AB|Per-Anders Johansson|18/12/2026|acquisition|508390": 1797610153.4052076,
+  "Nordisk Bergteknik AB (publ)|Göran Näsholm|18/12/2026|acquisition|10000": 1797610156.3600833
  },
  "buys": [
   {
@@ -2419,6 +2421,22 @@
    "instrument": "Trelleborg AB ser. B",
    "value_sek": 396950.0,
    "t": 1797607134.6642563
+  },
+  {
+   "issuer": "Skolon AB",
+   "person": "Per-Anders Johansson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Skolon AB",
+   "value_sek": 9659410.0,
+   "t": 1797610153.4052227
+  },
+  {
+   "issuer": "Nordisk Bergteknik AB (publ)",
+   "person": "Göran Näsholm",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nordisk Bergteknik AB ser. B",
+   "value_sek": 78600.0,
+   "t": 1797610156.3600981
   }
  ],
  "clusters": {
