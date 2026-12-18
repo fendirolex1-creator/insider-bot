@@ -406,7 +406,9 @@
   "Corem Property Group AB|Rutger Arnhult|16/12/2026|acquisition|450000": 1797582683.830151,
   "Corem Property Group AB|Rutger Arnhult|17/12/2026|acquisition|100000": 1797582687.4653645,
   "Prolight Diagnostics|Fredrik Alpsten|18/12/2026|acquisition|7000": 1797582687.4653795,
-  "Front Ventures AB (publ) (556935-4946)|Jonas Malmgren|16/12/2026|disposal|1700": 1797582687.4653838
+  "Front Ventures AB (publ) (556935-4946)|Jonas Malmgren|16/12/2026|disposal|1700": 1797582687.4653838,
+  "Freemelt Holding AB (publ)|Martin Granlund|15/12/2026|subscription|23334": 1797586115.3092685,
+  "Sleep Cycle AB (publ)|Gustav Forssell|16/12/2026|acquisition|122449": 1797586115.3092816
  },
  "buys": [
   {
@@ -2800,6 +2802,22 @@
    "instrument": "Prolight Diagnostics",
    "value_sek": 118860.0,
    "t": 1797582687.4653811
+  },
+  {
+   "issuer": "Freemelt Holding AB (publ)",
+   "person": "Martin Granlund",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Freemelt Holding AB (publ)",
+   "value_sek": 23334.0,
+   "t": 1797586115.3092775
+  },
+  {
+   "issuer": "Sleep Cycle AB (publ)",
+   "person": "Gustav Forssell",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Sleep Cycle AB",
+   "value_sek": 3000000.5,
+   "t": 1797586115.3092852
   }
  ],
  "clusters": {
@@ -2825,6 +2843,7 @@
   "Skanska AB": 1797411118.1098495,
   "Mofast AB (Publ)": 1797458119.4459636,
   "Careium AB (publ)": 1797515585.4825535,
-  "Absolent Air Care Group AB": 1797582688.6594625
+  "Absolent Air Care Group AB": 1797582688.6594625,
+  "Sleep Cycle AB (publ)": 1797586118.908503
  }
 }
