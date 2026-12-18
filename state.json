@@ -401,7 +401,12 @@
   "Bahnhof AB (publ)|J Nylander Invest AB|17/12/2026|disposal|16700": 1797535058.990478,
   "Securitas AB|Jorge Couto|17/12/2026|disposal|28000": 1797535058.990498,
   "Sleep Cycle AB (publ)|Andreas Källström Säfweräng|16/12/2026|disposal|136449": 1797537721.022887,
-  "ONLINE BRANDS NORDIC AB|Fredrik Lindquist|16/12/2026|acquisition|3000": 1797540723.4797757
+  "ONLINE BRANDS NORDIC AB|Fredrik Lindquist|16/12/2026|acquisition|3000": 1797540723.4797757,
+  "Absolent Air Care Group AB|Nils-Johan Andersson|16/12/2026|acquisition|250": 1797582683.830139,
+  "Corem Property Group AB|Rutger Arnhult|16/12/2026|acquisition|450000": 1797582683.830151,
+  "Corem Property Group AB|Rutger Arnhult|17/12/2026|acquisition|100000": 1797582687.4653645,
+  "Prolight Diagnostics|Fredrik Alpsten|18/12/2026|acquisition|7000": 1797582687.4653795,
+  "Front Ventures AB (publ) (556935-4946)|Jonas Malmgren|16/12/2026|disposal|1700": 1797582687.4653838
  },
  "buys": [
   {
@@ -2763,6 +2768,38 @@
    "instrument": "Online Brands Nordic AB",
    "value_sek": 57000.0,
    "t": 1797540723.479807
+  },
+  {
+   "issuer": "Absolent Air Care Group AB",
+   "person": "Nils-Johan Andersson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Absolent Air Care Group AB",
+   "value_sek": 52335.0,
+   "t": 1797582683.8301477
+  },
+  {
+   "issuer": "Corem Property Group AB",
+   "person": "Rutger Arnhult",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Corem Property Group AB ser. B",
+   "value_sek": 1147500.0,
+   "t": 1797582683.8301537
+  },
+  {
+   "issuer": "Corem Property Group AB",
+   "person": "Rutger Arnhult",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Corem Property Group AB ser. B",
+   "value_sek": 249500.0,
+   "t": 1797582687.465375
+  },
+  {
+   "issuer": "Prolight Diagnostics",
+   "person": "Fredrik Alpsten",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Prolight Diagnostics",
+   "value_sek": 118860.0,
+   "t": 1797582687.4653811
   }
  ],
  "clusters": {
@@ -2787,6 +2824,7 @@
   "Bergman & Beving Aktiebolag": 1797353569.6309888,
   "Skanska AB": 1797411118.1098495,
   "Mofast AB (Publ)": 1797458119.4459636,
-  "Careium AB (publ)": 1797515585.4825535
+  "Careium AB (publ)": 1797515585.4825535,
+  "Absolent Air Care Group AB": 1797582688.6594625
  }
 }
