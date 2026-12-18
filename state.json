@@ -425,22 +425,6 @@
  },
  "buys": [
   {
-   "issuer": "GASPOROX AB (PUBL)",
-   "person": "Märta Lewander Xu",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Gasporox AB",
-   "value_sek": 50016.697771,
-   "t": 1796408900.1064968
-  },
-  {
-   "issuer": "GASPOROX AB (PUBL)",
-   "person": "Märta Lewander Xu",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Gasporox AB",
-   "value_sek": 99968.0,
-   "t": 1796408900.1065028
-  },
-  {
    "issuer": "Netel Holding AB (publ)",
    "person": "Alireza Etemad",
    "position": "Chairman of the Board of Directors",
