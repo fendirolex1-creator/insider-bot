@@ -412,7 +412,11 @@
   "Balco Group AB|Karl Håkan Viktor Arvidsson|18/12/2026|acquisition|2500": 1797594792.0371132,
   "Sdiptech AB (publ)|Jakob Holm|15/12/2026|disposal|2500": 1797594792.0371244,
   "Freemelt Holding AB (publ)|Martin Granlund|18/12/2026|exchange increase|106666": 1797594792.037128,
-  "Lyckegård Group AB|Vegard Søraunet|17/12/2026|acquisition|3967283": 1797597939.040034
+  "Lyckegård Group AB|Vegard Søraunet|17/12/2026|acquisition|3967283": 1797597939.040034,
+  "Instalco AB|Anders Lundin|16/12/2026|acquisition|3000": 1797604200.2938259,
+  "SAAB Aktiebolag|Carl-Johan Bergholm|18/12/2026|disposal|11000": 1797604200.2938397,
+  "Studentbostäder i Norden AB (publ)|Bo Netz|16/12/2026|acquisition|100000": 1797604202.5445075,
+  "Mendus AB|Sven Arne Andreasson|18/12/2026|acquisition|31293": 1797604202.544523
  },
  "buys": [
   {
@@ -2446,6 +2450,30 @@
    "instrument": "Lyckegård Group AB",
    "value_sek": 9521479.2,
    "t": 1797597939.0400424
+  },
+  {
+   "issuer": "Instalco AB",
+   "person": "Anders Lundin",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Instalco AB",
+   "value_sek": 123000.0,
+   "t": 1797604200.2938352
+  },
+  {
+   "issuer": "Studentbostäder i Norden AB (publ)",
+   "person": "Bo Netz",
+   "position": "Member of the Board of Directors",
+   "instrument": "Studentbostäder i Norden AB",
+   "value_sek": 117300.0,
+   "t": 1797604202.5445185
+  },
+  {
+   "issuer": "Mendus AB",
+   "person": "Sven Arne Andreasson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Mendus AB",
+   "value_sek": 132187.89059999998,
+   "t": 1797604202.5445259
   }
  ],
  "clusters": {
