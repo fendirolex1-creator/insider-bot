@@ -425,22 +425,6 @@
  },
  "buys": [
   {
-   "issuer": "Netel Holding AB (publ)",
-   "person": "Alireza Etemad",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Netel Holding AB",
-   "value_sek": 294185.39,
-   "t": 1796416454.799821
-  },
-  {
-   "issuer": "Netel Holding AB (publ)",
-   "person": "Alireza Etemad",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Netel Holding AB",
-   "value_sek": 149237.395,
-   "t": 1796416457.7423472
-  },
-  {
    "issuer": "Nodebis Applications AB (publ)",
    "person": "Lars Save",
    "position": "Chairman of the Board of Directors",
