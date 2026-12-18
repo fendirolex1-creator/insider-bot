@@ -428,14 +428,6 @@
  },
  "buys": [
   {
-   "issuer": "Nodebis Applications AB (publ)",
-   "person": "Lars Save",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Nodebis Applications",
-   "value_sek": 1071869.5999999999,
-   "t": 1796423974.7182534
-  },
-  {
    "issuer": "Micropos Medical AB (publ)",
    "person": "Richard Birger Forsberg",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
