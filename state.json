@@ -419,41 +419,11 @@
   "Mendus AB|Sven Arne Andreasson|18/12/2026|acquisition|31293": 1797604202.544523,
   "Trelleborg AB|Peter Lennart Nilsson|18/12/2026|acquisition|850": 1797607134.6642473,
   "Skolon AB|Per-Anders Johansson|18/12/2026|acquisition|508390": 1797610153.4052076,
-  "Nordisk Bergteknik AB (publ)|Göran Näsholm|18/12/2026|acquisition|10000": 1797610156.3600833
+  "Nordisk Bergteknik AB (publ)|Göran Näsholm|18/12/2026|acquisition|10000": 1797610156.3600833,
+  "Boho Group AB|Jörgen Cederholm|15/12/2026|acquisition|3000": 1797615084.5096767,
+  "Boho Group AB|Jörgen Cederholm|15/12/2026|disposal|12036": 1797615084.5096898
  },
  "buys": [
-  {
-   "issuer": "Arbona AB",
-   "person": "Håkan Blomdahl",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Arbona A",
-   "value_sek": 63200.27,
-   "t": 1796405316.989598
-  },
-  {
-   "issuer": "Arbona AB",
-   "person": "Håkan Blomdahl",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Arbona A",
-   "value_sek": 417056.64,
-   "t": 1796405316.9896038
-  },
-  {
-   "issuer": "Arbona AB",
-   "person": "Håkan Blomdahl",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Arbona A",
-   "value_sek": 182500.0,
-   "t": 1796405320.07935
-  },
-  {
-   "issuer": "Arbona AB",
-   "person": "Håkan Blomdahl",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Arbona A",
-   "value_sek": 473911.69,
-   "t": 1796405320.0793562
-  },
   {
    "issuer": "GASPOROX AB (PUBL)",
    "person": "Märta Lewander Xu",
@@ -2437,6 +2407,14 @@
    "instrument": "Nordisk Bergteknik AB ser. B",
    "value_sek": 78600.0,
    "t": 1797610156.3600981
+  },
+  {
+   "issuer": "Boho Group AB",
+   "person": "Jörgen Cederholm",
+   "position": "Member of the Board of Directors",
+   "instrument": "Boho Group AB",
+   "value_sek": 19500.0,
+   "t": 1797615084.5096865
   }
  ],
  "clusters": {
