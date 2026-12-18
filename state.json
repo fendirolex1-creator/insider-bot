@@ -416,73 +416,10 @@
   "Instalco AB|Anders Lundin|16/12/2026|acquisition|3000": 1797604200.2938259,
   "SAAB Aktiebolag|Carl-Johan Bergholm|18/12/2026|disposal|11000": 1797604200.2938397,
   "Studentbostäder i Norden AB (publ)|Bo Netz|16/12/2026|acquisition|100000": 1797604202.5445075,
-  "Mendus AB|Sven Arne Andreasson|18/12/2026|acquisition|31293": 1797604202.544523
+  "Mendus AB|Sven Arne Andreasson|18/12/2026|acquisition|31293": 1797604202.544523,
+  "Trelleborg AB|Peter Lennart Nilsson|18/12/2026|acquisition|850": 1797607134.6642473
  },
  "buys": [
-  {
-   "issuer": "Moberg Pharma AB (publ)",
-   "person": "Richard Ding",
-   "position": "Member of the Board of Directors",
-   "instrument": "Moberg Pharma AB",
-   "value_sek": 18400.0,
-   "t": 1796396800.7653053
-  },
-  {
-   "issuer": "VIMAB Group AB (publ)",
-   "person": "Lars Peter Fredell",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "vimab aktie",
-   "value_sek": 262500.0,
-   "t": 1796396800.7653112
-  },
-  {
-   "issuer": "Dormy Corporation AB (publ)",
-   "person": "Jesper Alm",
-   "position": "Member of the Board of Directors",
-   "instrument": "Dormy Corporation AB stamaktie",
-   "value_sek": 98960.0,
-   "t": 1796396806.7699904
-  },
-  {
-   "issuer": "Balco Group AB",
-   "person": "Michael Wickell",
-   "position": "Member of the Board of Directors",
-   "instrument": "Balco Group AB",
-   "value_sek": 134200.0,
-   "t": 1796396806.7699957
-  },
-  {
-   "issuer": "M.O.B.A. Network AB (publ)",
-   "person": "Björn Mannerqvist",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "M.O.B.A. Network AB",
-   "value_sek": 250000.09999999998,
-   "t": 1796396806.7700002
-  },
-  {
-   "issuer": "Gentoo Media Inc.",
-   "person": "Jonas Warrer",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Gentoo Media Inc.",
-   "value_sek": 118583.921235,
-   "t": 1796396809.930176
-  },
-  {
-   "issuer": "Gentoo Media Inc.",
-   "person": "Jonas Warrer",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Gentoo Media Inc.",
-   "value_sek": 361411.993163,
-   "t": 1796396809.9301822
-  },
-  {
-   "issuer": "Gentoo Media Inc.",
-   "person": "Jonas Warrer",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Gentoo Media Inc.",
-   "value_sek": 152557.955,
-   "t": 1796396812.9117835
-  },
   {
    "issuer": "Arbona AB",
    "person": "Håkan Blomdahl",
@@ -2474,10 +2411,17 @@
    "instrument": "Mendus AB",
    "value_sek": 132187.89059999998,
    "t": 1797604202.5445259
+  },
+  {
+   "issuer": "Trelleborg AB",
+   "person": "Peter Lennart Nilsson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Trelleborg AB ser. B",
+   "value_sek": 396950.0,
+   "t": 1797607134.6642563
   }
  ],
  "clusters": {
-  "Gentoo Media Inc.": 1796396813.3201046,
   "Qlife Holding AB": 1796476964.4022884,
   "Nordisk Bergteknik AB (publ)": 1796657059.895064,
   "Arbona AB": 1796852392.8529973,
@@ -2498,6 +2442,7 @@
   "Careium AB (publ)": 1797515585.4825535,
   "Absolent Air Care Group AB": 1797582688.6594625,
   "Sleep Cycle AB (publ)": 1797586118.908503,
-  "Nodebis Applications AB (publ)": 1797597944.4983125
+  "Nodebis Applications AB (publ)": 1797597944.4983125,
+  "Trelleborg AB": 1797607137.964997
  }
 }
