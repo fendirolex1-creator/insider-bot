@@ -421,17 +421,12 @@
   "Skolon AB|Per-Anders Johansson|18/12/2026|acquisition|508390": 1797610153.4052076,
   "Nordisk Bergteknik AB (publ)|Göran Näsholm|18/12/2026|acquisition|10000": 1797610156.3600833,
   "Boho Group AB|Jörgen Cederholm|15/12/2026|acquisition|3000": 1797615084.5096767,
-  "Boho Group AB|Jörgen Cederholm|15/12/2026|disposal|12036": 1797615084.5096898
+  "Boho Group AB|Jörgen Cederholm|15/12/2026|disposal|12036": 1797615084.5096898,
+  "Sleep Cycle AB (publ)|Steven Savoca|15/12/2026|acquisition|4000": 1797630502.106517,
+  "Nodebis Applications AB (publ)|Lars Save|17/12/2026|acquisition|23452": 1797630502.106529,
+  "Nodebis Applications AB (publ)|Lars Save|16/12/2026|dividend received|3221": 1797630505.031159
  },
  "buys": [
-  {
-   "issuer": "Nodebis Applications AB (publ)",
-   "person": "Lars Save",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Nodebis Applications",
-   "value_sek": 607887.0599999999,
-   "t": 1796420149.326897
-  },
   {
    "issuer": "Nodebis Applications AB (publ)",
    "person": "Lars Save",
@@ -2383,6 +2378,22 @@
    "instrument": "Boho Group AB",
    "value_sek": 19500.0,
    "t": 1797615084.5096865
+  },
+  {
+   "issuer": "Sleep Cycle AB (publ)",
+   "person": "Steven Savoca",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Sleep Cycle AB",
+   "value_sek": 98000.0,
+   "t": 1797630502.1065254
+  },
+  {
+   "issuer": "Nodebis Applications AB (publ)",
+   "person": "Lars Save",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nodebis Applications",
+   "value_sek": 571697.58,
+   "t": 1797630502.1065316
   }
  ],
  "clusters": {
