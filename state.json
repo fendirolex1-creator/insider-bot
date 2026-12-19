@@ -432,14 +432,6 @@
  "buys": [
   {
    "issuer": "Qlife Holding AB",
-   "person": "Thomas Warthoe",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Qlife Holding AB",
-   "value_sek": 386349.9,
-   "t": 1796476960.8171625
-  },
-  {
-   "issuer": "Qlife Holding AB",
    "person": "Peter Warthoe",
    "position": "Other member of the company's administrative, management or supervisory body",
    "instrument": "Aktie",
@@ -2400,7 +2392,6 @@
   }
  ],
  "clusters": {
-  "Qlife Holding AB": 1796476964.4022884,
   "Nordisk Bergteknik AB (publ)": 1796657059.895064,
   "Arbona AB": 1796852392.8529973,
   "Systemair Aktiebolag": 1796901568.7601075,
