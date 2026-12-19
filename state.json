@@ -424,7 +424,8 @@
   "Boho Group AB|Jörgen Cederholm|15/12/2026|disposal|12036": 1797615084.5096898,
   "Sleep Cycle AB (publ)|Steven Savoca|15/12/2026|acquisition|4000": 1797630502.106517,
   "Nodebis Applications AB (publ)|Lars Save|17/12/2026|acquisition|23452": 1797630502.106529,
-  "Nodebis Applications AB (publ)|Lars Save|16/12/2026|dividend received|3221": 1797630505.031159
+  "Nodebis Applications AB (publ)|Lars Save|16/12/2026|dividend received|3221": 1797630505.031159,
+  "PPI Public Property Invest publ AB|Lennart Sten|17/12/2026|acquisition|681748": 1797639449.8116531
  },
  "buys": [
   {
@@ -2386,6 +2387,14 @@
    "instrument": "Nodebis Applications",
    "value_sek": 571697.58,
    "t": 1797630502.1065316
+  },
+  {
+   "issuer": "PPI Public Property Invest publ AB",
+   "person": "Lennart Sten",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "PPI Public Property Invest publ AB",
+   "value_sek": 12966846.959999999,
+   "t": 1797639449.8116617
   }
  ],
  "clusters": {
