@@ -431,14 +431,6 @@
  },
  "buys": [
   {
-   "issuer": "Qlife Holding AB",
-   "person": "Peter Warthoe",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Aktie",
-   "value_sek": 386349.9,
-   "t": 1796483722.6102536
-  },
-  {
    "issuer": "Sweden BuyersClub AB",
    "person": "Johan Rosenson",
    "position": "Other senior executive",
