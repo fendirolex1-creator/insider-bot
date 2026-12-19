@@ -429,14 +429,6 @@
  },
  "buys": [
   {
-   "issuer": "Micropos Medical AB (publ)",
-   "person": "Richard Birger Forsberg",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Micropos Medical / SE0002834507",
-   "value_sek": 29800.0,
-   "t": 1796431518.0190132
-  },
-  {
    "issuer": "Qlife Holding AB",
    "person": "Thomas Warthoe",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
