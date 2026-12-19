@@ -431,14 +431,6 @@
  },
  "buys": [
   {
-   "issuer": "Sweden BuyersClub AB",
-   "person": "Johan Rosenson",
-   "position": "Other senior executive",
-   "instrument": "Sweden BuyersClub AB",
-   "value_sek": 18319.5,
-   "t": 1796512466.885841
-  },
-  {
    "issuer": "SpectraCure AB (publ)",
    "person": "Masoud Khayyami",
    "position": "Member of the Board of Directors",
