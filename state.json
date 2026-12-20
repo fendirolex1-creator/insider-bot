@@ -434,22 +434,6 @@
  },
  "buys": [
   {
-   "issuer": "SpectraCure AB (publ)",
-   "person": "Masoud Khayyami",
-   "position": "Member of the Board of Directors",
-   "instrument": "SpectraCure AB",
-   "value_sek": 20960.0,
-   "t": 1796574040.9220746
-  },
-  {
-   "issuer": "SpectraCure AB (publ)",
-   "person": "Masoud Khayyami",
-   "position": "Member of the Board of Directors",
-   "instrument": "Cardeon",
-   "value_sek": 1499.996,
-   "t": 1796574040.9220853
-  },
-  {
    "issuer": "Volati AB",
    "person": "Björn Garat",
    "position": "Member of the Board of Directors",
