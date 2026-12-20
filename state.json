@@ -430,7 +430,10 @@
   "Sleep Cycle AB (publ)|Anna Bäck|16/12/2026|acquisition|10000": 1797677117.8828728,
   "Bankaktiebolaget Nordiska|Patrik Carlstedt|16/12/2026|disposal|200000": 1797756105.9352353,
   "Front Ventures AB (publ) (556935-4946)|Jonas Malmgren|18/12/2026|disposal|7443": 1797763545.0481315,
-  "BE Group AB (publ)|Christoffer Franzén|18/12/2026|acquisition|2600": 1797767981.6437097
+  "BE Group AB (publ)|Christoffer Franzén|18/12/2026|acquisition|2600": 1797767981.6437097,
+  "Cardeon AB (publ)|Masoud Khayyami|15/12/2026|acquisition|480768": 1797792378.6184,
+  "Cardeon AB (publ)|Masoud Khayyami|17/12/2026|acquisition|120000": 1797792378.618414,
+  "Cardeon AB (publ)|Masoud Khayyami|18/12/2026|acquisition|30000": 1797792378.6184208
  },
  "buys": [
   {
@@ -2368,6 +2371,30 @@
    "instrument": "BE Group AB",
    "value_sek": 66560.0,
    "t": 1797767981.6437194
+  },
+  {
+   "issuer": "Cardeon AB (publ)",
+   "person": "Masoud Khayyami",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Cardeon",
+   "value_sek": 24999.935999999998,
+   "t": 1797792378.6184096
+  },
+  {
+   "issuer": "Cardeon AB (publ)",
+   "person": "Masoud Khayyami",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Cardeon",
+   "value_sek": 6000.0,
+   "t": 1797792378.6184182
+  },
+  {
+   "issuer": "Cardeon AB (publ)",
+   "person": "Masoud Khayyami",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Cardeon",
+   "value_sek": 1470.0,
+   "t": 1797792378.6184237
   }
  ],
  "clusters": {
