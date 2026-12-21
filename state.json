@@ -433,7 +433,12 @@
   "BE Group AB (publ)|Christoffer Franzén|18/12/2026|acquisition|2600": 1797767981.6437097,
   "Cardeon AB (publ)|Masoud Khayyami|15/12/2026|acquisition|480768": 1797792378.6184,
   "Cardeon AB (publ)|Masoud Khayyami|17/12/2026|acquisition|120000": 1797792378.618414,
-  "Cardeon AB (publ)|Masoud Khayyami|18/12/2026|acquisition|30000": 1797792378.6184208
+  "Cardeon AB (publ)|Masoud Khayyami|18/12/2026|acquisition|30000": 1797792378.6184208,
+  "LUCARA DIAMOND CORP.|Adam Ian Lundin|17/12/2026|acquisition|1000000": 1797842308.5013068,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|17/12/2026|acquisition|28303": 1797842308.5013187,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|18/12/2026|acquisition|45608": 1797842308.501323,
+  "SAAB Aktiebolag|Lena Eliasson|18/12/2026|disposal|20000": 1797842308.501326,
+  "Paradox Interactive AB (publ)|Investment Aktiebolaget Spiltan|18/12/2026|acquisition|402719": 1797842311.516066
  },
  "buys": [
   {
@@ -2395,6 +2400,38 @@
    "instrument": "Cardeon",
    "value_sek": 1470.0,
    "t": 1797792378.6184237
+  },
+  {
+   "issuer": "LUCARA DIAMOND CORP.",
+   "person": "Adam Ian Lundin",
+   "position": "Member of the Board of Directors",
+   "instrument": "Lucara Diamond Corp",
+   "value_sek": 140000.0,
+   "t": 1797842308.501315
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 48681.159999999996,
+   "t": 1797842308.5013216
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 77077.52,
+   "t": 1797842308.5013251
+  },
+  {
+   "issuer": "Paradox Interactive AB (publ)",
+   "person": "Investment Aktiebolaget Spiltan",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Paradox Interactive AB",
+   "value_sek": 51870207.2,
+   "t": 1797842311.5160747
   }
  ],
  "clusters": {
