@@ -453,49 +453,12 @@
   "Fastighetsbolaget Emilshus AB|Johan Ericsson|21/12/2026|disposal|30000": 1797855560.1133506,
   "Real Fastigheter AB (publ)|EHF Invest AB|18/12/2026|acquisition|600000": 1797855560.1133533,
   "Gentoo Media Inc|Jonas Warrer|18/12/2026|acquisition|50000": 1797860232.0869231,
-  "Lyckegård Group AB|Anders Gösta Holm|17/12/2026|acquisition|12000": 1797863523.1032095
+  "Lyckegård Group AB|Anders Gösta Holm|17/12/2026|acquisition|12000": 1797863523.1032095,
+  "Sweden BuyersClub AB|Emil Henriksson|15/12/2026|acquisition|1100": 1797866973.2293365,
+  "Sweden BuyersClub AB|Emil Henriksson|18/12/2026|acquisition|1500": 1797866973.2293496,
+  "EQL Pharma AB|Christer fåhraeus|21/12/2026|acquisition|60000": 1797866973.229354
  },
  "buys": [
-  {
-   "issuer": "InCoax Networks AB",
-   "person": "Lars Anders Nilsson",
-   "position": "Member of the Board of Directors",
-   "instrument": "InCoax Networks AB BTA",
-   "value_sek": 227734.80000000002,
-   "t": 1796657050.9337566
-  },
-  {
-   "issuer": "Nordisk Bergteknik AB (publ)",
-   "person": "Oscar Rolfsson",
-   "position": "Member of the Board of Directors",
-   "instrument": "Nordisk Bergteknik AB ser. B",
-   "value_sek": 75800.0,
-   "t": 1796657050.9337633
-  },
-  {
-   "issuer": "Nordisk Bergteknik AB (publ)",
-   "person": "Göran Näsholm",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Nordisk Bergteknik AB ser. B",
-   "value_sek": 114000.0,
-   "t": 1796657050.9337764
-  },
-  {
-   "issuer": "Clas Ohlson Aktiebolag",
-   "person": "Kenneth Bengtsson",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Clas Ohlson AB ser. B",
-   "value_sek": 2168000.0,
-   "t": 1796657050.933782
-  },
-  {
-   "issuer": "Profoto Holding AB (publ)",
-   "person": "Vegard Søraunet",
-   "position": "Member of the Board of Directors",
-   "instrument": "Aktie",
-   "value_sek": 6275000.0,
-   "t": 1796657053.9006884
-  },
   {
    "issuer": "Svevik Industri AB",
    "person": "Fredrik Grevelius",
@@ -2407,10 +2370,33 @@
    "instrument": "Lyckegård Group AB",
    "value_sek": 28680.0,
    "t": 1797863523.1032188
+  },
+  {
+   "issuer": "Sweden BuyersClub AB",
+   "person": "Emil Henriksson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Sweden BuyersClub AB",
+   "value_sek": 7304.0,
+   "t": 1797866973.2293463
+  },
+  {
+   "issuer": "Sweden BuyersClub AB",
+   "person": "Emil Henriksson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Sweden BuyersClub AB",
+   "value_sek": 10290.0,
+   "t": 1797866973.2293522
+  },
+  {
+   "issuer": "EQL Pharma AB",
+   "person": "Christer fåhraeus",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "EQL Pharma",
+   "value_sek": 1431000.0,
+   "t": 1797866973.2293556
   }
  ],
  "clusters": {
-  "Nordisk Bergteknik AB (publ)": 1796657059.895064,
   "Arbona AB": 1796852392.8529973,
   "Systemair Aktiebolag": 1796901568.7601075,
   "Investor Aktiebolag": 1796907993.8931568,
