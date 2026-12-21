@@ -447,7 +447,11 @@
   "Transferator AB (publ)|Fredrik Vojbacke|16/12/2026|acquisition|1049": 1797849332.0854702,
   "Crunchfish AB|Joachim Samuelsson|18/12/2026|inheritance received|51454": 1797852588.856271,
   "Apotea AB (publ)|Stefan Eriksson|21/12/2026|disposal|1091": 1797852588.8562782,
-  "BE Group AB (publ)|Magnus Nils Oscar Thulin|18/12/2026|acquisition|1044": 1797852588.8562853
+  "BE Group AB (publ)|Magnus Nils Oscar Thulin|18/12/2026|acquisition|1044": 1797852588.8562853,
+  "SEHED Byggmästargruppen AB|Kent Isaksson|17/12/2026|disposal|4040": 1797855560.1133358,
+  "Moberg Pharma AB (publ)|Per Fredrik Blom|21/12/2026|acquisition|20000": 1797855560.113346,
+  "Fastighetsbolaget Emilshus AB|Johan Ericsson|21/12/2026|disposal|30000": 1797855560.1133506,
+  "Real Fastigheter AB (publ)|EHF Invest AB|18/12/2026|acquisition|600000": 1797855560.1133533
  },
  "buys": [
   {
@@ -2409,6 +2413,22 @@
    "instrument": "BE Group AB",
    "value_sek": 26935.2,
    "t": 1797852588.8562872
+  },
+  {
+   "issuer": "Moberg Pharma AB (publ)",
+   "person": "Per Fredrik Blom",
+   "position": "Member of the Board of Directors",
+   "instrument": "Moberg Pharma AB",
+   "value_sek": 173600.0,
+   "t": 1797855560.113349
+  },
+  {
+   "issuer": "Real Fastigheter AB (publ)",
+   "person": "EHF Invest AB",
+   "position": "Member of the Board of Directors",
+   "instrument": "Real Fastigheter, Ser. B",
+   "value_sek": 5838000.0,
+   "t": 1797855560.1133547
   }
  ],
  "clusters": {
@@ -2432,6 +2452,7 @@
   "Absolent Air Care Group AB": 1797582688.6594625,
   "Sleep Cycle AB (publ)": 1797586118.908503,
   "Nodebis Applications AB (publ)": 1797597944.4983125,
-  "Trelleborg AB": 1797607137.964997
+  "Trelleborg AB": 1797607137.964997,
+  "Moberg Pharma AB (publ)": 1797855565.994524
  }
 }
