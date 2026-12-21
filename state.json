@@ -457,17 +457,12 @@
   "Sweden BuyersClub AB|Emil Henriksson|15/12/2026|acquisition|1100": 1797866973.2293365,
   "Sweden BuyersClub AB|Emil Henriksson|18/12/2026|acquisition|1500": 1797866973.2293496,
   "EQL Pharma AB|Christer fåhraeus|21/12/2026|acquisition|60000": 1797866973.229354,
-  "AQ Group AB|Anna Christina Ingegerd Hegg|18/12/2026|disposal|5000": 1797875920.6683927
+  "AQ Group AB|Anna Christina Ingegerd Hegg|18/12/2026|disposal|5000": 1797875920.6683927,
+  "northern capsek ventures|Lennart Bergström|18/12/2026|acquisition|5000": 1797878850.17385,
+  "northern capsek ventures|Lennart Bergström|18/12/2026|disposal|4216": 1797878850.1738648,
+  "northern capsek ventures|Lennart Bergström|21/12/2026|acquisition|5000": 1797878850.1738706
  },
  "buys": [
-  {
-   "issuer": "NCAB Group AB (publ)",
-   "person": "Ann Juviken",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "NCAB Group AB",
-   "value_sek": 49637.9,
-   "t": 1796669204.3557186
-  },
   {
    "issuer": "Gentoo Media Inc",
    "person": "Jonas Warrer",
@@ -2371,6 +2366,22 @@
    "instrument": "EQL Pharma",
    "value_sek": 1431000.0,
    "t": 1797866973.2293556
+  },
+  {
+   "issuer": "northern capsek ventures",
+   "person": "Lennart Bergström",
+   "position": "Member of the Board of Directors",
+   "instrument": "Northern CapSek Ventures",
+   "value_sek": 19500.0,
+   "t": 1797878850.1738605
+  },
+  {
+   "issuer": "northern capsek ventures",
+   "person": "Lennart Bergström",
+   "position": "Member of the Board of Directors",
+   "instrument": "Northern CapSek Ventures",
+   "value_sek": 19500.0,
+   "t": 1797878850.1738734
   }
  ],
  "clusters": {
