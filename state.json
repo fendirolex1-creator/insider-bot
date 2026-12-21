@@ -438,33 +438,12 @@
   "Micropos Medical AB (publ)|Richard Birger Forsberg|17/12/2026|acquisition|28303": 1797842308.5013187,
   "Micropos Medical AB (publ)|Richard Birger Forsberg|18/12/2026|acquisition|45608": 1797842308.501323,
   "SAAB Aktiebolag|Lena Eliasson|18/12/2026|disposal|20000": 1797842308.501326,
-  "Paradox Interactive AB (publ)|Investment Aktiebolaget Spiltan|18/12/2026|acquisition|402719": 1797842311.516066
+  "Paradox Interactive AB (publ)|Investment Aktiebolaget Spiltan|18/12/2026|acquisition|402719": 1797842311.516066,
+  "Swedencare AB (publ)|Laszlo Janos Varga|21/12/2026|acquisition|2500": 1797845965.3152442,
+  "H100 Group AB|Eirik Grøttum|21/12/2026|acquisition|200000": 1797845965.3152559,
+  "Nodebis Applications AB (publ)|Peter Ågren|16/12/2026|dividend received|47000": 1797845965.31526
  },
  "buys": [
-  {
-   "issuer": "Volati AB",
-   "person": "Björn Garat",
-   "position": "Member of the Board of Directors",
-   "instrument": "Volati AB",
-   "value_sek": 464172.7195,
-   "t": 1796633232.1035702
-  },
-  {
-   "issuer": "Volati AB",
-   "person": "Björn Garat",
-   "position": "Member of the Board of Directors",
-   "instrument": "Volati AB",
-   "value_sek": 7038411.3,
-   "t": 1796633234.284788
-  },
-  {
-   "issuer": "AGES Industri AB",
-   "person": "Vibeke Gyllenram",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "AGES Industri AB ser. B",
-   "value_sek": 24607.8,
-   "t": 1796633234.7012942
-  },
   {
    "issuer": "MOMENT GROUP AB",
    "person": "Leif West",
@@ -2432,6 +2411,22 @@
    "instrument": "Paradox Interactive AB",
    "value_sek": 51870207.2,
    "t": 1797842311.5160747
+  },
+  {
+   "issuer": "Swedencare AB (publ)",
+   "person": "Laszlo Janos Varga",
+   "position": "Other senior executive",
+   "instrument": "Swedencare AB",
+   "value_sek": 44275.0,
+   "t": 1797845965.3152525
+  },
+  {
+   "issuer": "H100 Group AB",
+   "person": "Eirik Grøttum",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "H100 shares",
+   "value_sek": 216800.00000000003,
+   "t": 1797845965.3152583
   }
  ],
  "clusters": {
