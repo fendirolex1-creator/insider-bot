@@ -452,7 +452,8 @@
   "Moberg Pharma AB (publ)|Per Fredrik Blom|21/12/2026|acquisition|20000": 1797855560.113346,
   "Fastighetsbolaget Emilshus AB|Johan Ericsson|21/12/2026|disposal|30000": 1797855560.1133506,
   "Real Fastigheter AB (publ)|EHF Invest AB|18/12/2026|acquisition|600000": 1797855560.1133533,
-  "Gentoo Media Inc|Jonas Warrer|18/12/2026|acquisition|50000": 1797860232.0869231
+  "Gentoo Media Inc|Jonas Warrer|18/12/2026|acquisition|50000": 1797860232.0869231,
+  "Lyckegård Group AB|Anders Gösta Holm|17/12/2026|acquisition|12000": 1797863523.1032095
  },
  "buys": [
   {
@@ -2398,6 +2399,14 @@
    "instrument": "Gentoo Media Inc",
    "value_sek": 224739.99999999997,
    "t": 1797860232.0869327
+  },
+  {
+   "issuer": "Lyckegård Group AB",
+   "person": "Anders Gösta Holm",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Lyckegård Group AB",
+   "value_sek": 28680.0,
+   "t": 1797863523.1032188
   }
  ],
  "clusters": {
@@ -2422,6 +2431,7 @@
   "Sleep Cycle AB (publ)": 1797586118.908503,
   "Nodebis Applications AB (publ)": 1797597944.4983125,
   "Trelleborg AB": 1797607137.964997,
-  "Moberg Pharma AB (publ)": 1797855565.994524
+  "Moberg Pharma AB (publ)": 1797855565.994524,
+  "Lyckegård Group AB": 1797863525.9690897
  }
 }
