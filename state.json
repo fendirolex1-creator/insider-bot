@@ -451,49 +451,10 @@
   "SEHED Byggmästargruppen AB|Kent Isaksson|17/12/2026|disposal|4040": 1797855560.1133358,
   "Moberg Pharma AB (publ)|Per Fredrik Blom|21/12/2026|acquisition|20000": 1797855560.113346,
   "Fastighetsbolaget Emilshus AB|Johan Ericsson|21/12/2026|disposal|30000": 1797855560.1133506,
-  "Real Fastigheter AB (publ)|EHF Invest AB|18/12/2026|acquisition|600000": 1797855560.1133533
+  "Real Fastigheter AB (publ)|EHF Invest AB|18/12/2026|acquisition|600000": 1797855560.1133533,
+  "Gentoo Media Inc|Jonas Warrer|18/12/2026|acquisition|50000": 1797860232.0869231
  },
  "buys": [
-  {
-   "issuer": "EQL Pharma AB",
-   "person": "Christer fåhraeus",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "EQL Pharma",
-   "value_sek": 458026.75,
-   "t": 1796646833.4278975
-  },
-  {
-   "issuer": "EQL Pharma AB",
-   "person": "Christer fåhraeus",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "EQL Pharma",
-   "value_sek": 125716.82999999999,
-   "t": 1796646836.8504272
-  },
-  {
-   "issuer": "EQL Pharma AB",
-   "person": "Christer fåhraeus",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "EQL Pharma",
-   "value_sek": 62065.8,
-   "t": 1796646836.8504333
-  },
-  {
-   "issuer": "Sustainable Energy Solutions Sweden Holding AB",
-   "person": "Hans Andréasson",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Sustainable Energy Solutions Sweden Holding",
-   "value_sek": 100000.0,
-   "t": 1796646836.8504372
-  },
-  {
-   "issuer": "Qlife Holding AB",
-   "person": "Peter Warthoe",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Aktie",
-   "value_sek": 388384.74000000005,
-   "t": 1796646836.850441
-  },
   {
    "issuer": "InCoax Networks AB",
    "person": "Lars Anders Nilsson",
@@ -2429,6 +2390,14 @@
    "instrument": "Real Fastigheter, Ser. B",
    "value_sek": 5838000.0,
    "t": 1797855560.1133547
+  },
+  {
+   "issuer": "Gentoo Media Inc",
+   "person": "Jonas Warrer",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Gentoo Media Inc",
+   "value_sek": 224739.99999999997,
+   "t": 1797860232.0869327
   }
  ],
  "clusters": {
