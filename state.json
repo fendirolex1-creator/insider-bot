@@ -444,33 +444,12 @@
   "Nodebis Applications AB (publ)|Peter Ågren|16/12/2026|dividend received|47000": 1797845965.31526,
   "Transferator AB (publ)|Fredrik Vojbacke|14/12/2026|acquisition|3333": 1797849332.0854547,
   "Transferator AB (publ)|Fredrik Vojbacke|14/12/2026|acquisition|976": 1797849332.0854666,
-  "Transferator AB (publ)|Fredrik Vojbacke|16/12/2026|acquisition|1049": 1797849332.0854702
+  "Transferator AB (publ)|Fredrik Vojbacke|16/12/2026|acquisition|1049": 1797849332.0854702,
+  "Crunchfish AB|Joachim Samuelsson|18/12/2026|inheritance received|51454": 1797852588.856271,
+  "Apotea AB (publ)|Stefan Eriksson|21/12/2026|disposal|1091": 1797852588.8562782,
+  "BE Group AB (publ)|Magnus Nils Oscar Thulin|18/12/2026|acquisition|1044": 1797852588.8562853
  },
  "buys": [
-  {
-   "issuer": "Sweden BuyersClub AB",
-   "person": "Emil Henriksson",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Sweden BuyersClub AB",
-   "value_sek": 15548.0,
-   "t": 1796642833.5092628
-  },
-  {
-   "issuer": "Sweden BuyersClub AB",
-   "person": "Emil Henriksson",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Sweden BuyersClub AB",
-   "value_sek": 9450.0,
-   "t": 1796642833.509269
-  },
-  {
-   "issuer": "Gentoo Media Inc.",
-   "person": "Mateusz Juroszek",
-   "position": "Member of the Board of Directors",
-   "instrument": "Gentoo Media Inc.",
-   "value_sek": 135023.31,
-   "t": 1796642833.509275
-  },
   {
    "issuer": "EQL Pharma AB",
    "person": "Christer fåhraeus",
@@ -2422,6 +2401,14 @@
    "instrument": "Transferator B",
    "value_sek": 1374.19,
    "t": 1797849332.0854716
+  },
+  {
+   "issuer": "BE Group AB (publ)",
+   "person": "Magnus Nils Oscar Thulin",
+   "position": "Other senior executive",
+   "instrument": "BE Group AB",
+   "value_sek": 26935.2,
+   "t": 1797852588.8562872
   }
  ],
  "clusters": {
