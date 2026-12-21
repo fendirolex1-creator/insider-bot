@@ -441,41 +441,12 @@
   "Paradox Interactive AB (publ)|Investment Aktiebolaget Spiltan|18/12/2026|acquisition|402719": 1797842311.516066,
   "Swedencare AB (publ)|Laszlo Janos Varga|21/12/2026|acquisition|2500": 1797845965.3152442,
   "H100 Group AB|Eirik Grøttum|21/12/2026|acquisition|200000": 1797845965.3152559,
-  "Nodebis Applications AB (publ)|Peter Ågren|16/12/2026|dividend received|47000": 1797845965.31526
+  "Nodebis Applications AB (publ)|Peter Ågren|16/12/2026|dividend received|47000": 1797845965.31526,
+  "Transferator AB (publ)|Fredrik Vojbacke|14/12/2026|acquisition|3333": 1797849332.0854547,
+  "Transferator AB (publ)|Fredrik Vojbacke|14/12/2026|acquisition|976": 1797849332.0854666,
+  "Transferator AB (publ)|Fredrik Vojbacke|16/12/2026|acquisition|1049": 1797849332.0854702
  },
  "buys": [
-  {
-   "issuer": "MOMENT GROUP AB",
-   "person": "Leif West",
-   "position": "Member of the Board of Directors",
-   "instrument": "Moment Group AB",
-   "value_sek": 19315.6197,
-   "t": 1796638452.8095953
-  },
-  {
-   "issuer": "Micropos Medical AB (publ)",
-   "person": "Richard Birger Forsberg",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Micropos Medical / SE0002834507",
-   "value_sek": 20256.4,
-   "t": 1796638452.8096027
-  },
-  {
-   "issuer": "Amido AB (publ)",
-   "person": "David Wästberg",
-   "position": "Member of the Board of Directors",
-   "instrument": "Amido",
-   "value_sek": 82800.0,
-   "t": 1796638452.8096063
-  },
-  {
-   "issuer": "Amido AB (publ)",
-   "person": "David Wästberg",
-   "position": "Member of the Board of Directors",
-   "instrument": "Amido",
-   "value_sek": 121500.0,
-   "t": 1796638452.809609
-  },
   {
    "issuer": "Sweden BuyersClub AB",
    "person": "Emil Henriksson",
@@ -2427,6 +2398,30 @@
    "instrument": "H100 shares",
    "value_sek": 216800.00000000003,
    "t": 1797845965.3152583
+  },
+  {
+   "issuer": "Transferator AB (publ)",
+   "person": "Fredrik Vojbacke",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Transferator A",
+   "value_sek": 4499.55,
+   "t": 1797849332.085463
+  },
+  {
+   "issuer": "Transferator AB (publ)",
+   "person": "Fredrik Vojbacke",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Transferator B",
+   "value_sek": 1288.3200000000002,
+   "t": 1797849332.0854688
+  },
+  {
+   "issuer": "Transferator AB (publ)",
+   "person": "Fredrik Vojbacke",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Transferator B",
+   "value_sek": 1374.19,
+   "t": 1797849332.0854716
   }
  ],
  "clusters": {
