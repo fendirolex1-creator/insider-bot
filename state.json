@@ -465,14 +465,6 @@
  },
  "buys": [
   {
-   "issuer": "Latvian Forest Company AB",
-   "person": "Fredrik Brandhorst-Satzkorn",
-   "position": "Member of the Board of Directors",
-   "instrument": "Latvian Forest B",
-   "value_sek": 127680.0,
-   "t": 1796679283.5035198
-  },
-  {
    "issuer": "Sensys Gatso Group AB",
    "person": "Mark Talbot",
    "position": "Member of the Board of Directors",
