@@ -465,38 +465,6 @@
  },
  "buys": [
   {
-   "issuer": "Gentoo Media Inc",
-   "person": "Jonas Warrer",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Gentoo Media Inc",
-   "value_sek": 735092.8690000001,
-   "t": 1796675378.877902
-  },
-  {
-   "issuer": "Gentoo Media Inc",
-   "person": "Jonas Warrer",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Gentoo Media Inc",
-   "value_sek": 450600.0,
-   "t": 1796675381.9167867
-  },
-  {
-   "issuer": "Careium AB (publ)",
-   "person": "Tove Christiansson",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Careium AB",
-   "value_sek": 206500.0,
-   "t": 1796675382.3793025
-  },
-  {
-   "issuer": "Brinova Fastigheter AB (publ)",
-   "person": "Jacob Karlsson",
-   "position": "Member of the Board of Directors",
-   "instrument": "Brinova Fastigheter AB ser. B",
-   "value_sek": 1665000.0,
-   "t": 1796675382.379308
-  },
-  {
    "issuer": "Latvian Forest Company AB",
    "person": "Fredrik Brandhorst-Satzkorn",
    "position": "Member of the Board of Directors",
