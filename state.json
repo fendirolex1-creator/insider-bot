@@ -456,25 +456,10 @@
   "Lyckegård Group AB|Anders Gösta Holm|17/12/2026|acquisition|12000": 1797863523.1032095,
   "Sweden BuyersClub AB|Emil Henriksson|15/12/2026|acquisition|1100": 1797866973.2293365,
   "Sweden BuyersClub AB|Emil Henriksson|18/12/2026|acquisition|1500": 1797866973.2293496,
-  "EQL Pharma AB|Christer fåhraeus|21/12/2026|acquisition|60000": 1797866973.229354
+  "EQL Pharma AB|Christer fåhraeus|21/12/2026|acquisition|60000": 1797866973.229354,
+  "AQ Group AB|Anna Christina Ingegerd Hegg|18/12/2026|disposal|5000": 1797875920.6683927
  },
  "buys": [
-  {
-   "issuer": "Avanza Bank AB",
-   "person": "Mikael Kubista",
-   "position": "Member of the Board of Directors",
-   "instrument": "LEVBIO",
-   "value_sek": 219369.04,
-   "t": 1796665459.8299012
-  },
-  {
-   "issuer": "Moberg Pharma AB (publ)",
-   "person": "Richard Ding",
-   "position": "Member of the Board of Directors",
-   "instrument": "Moberg Pharma AB",
-   "value_sek": 4625.0,
-   "t": 1796665459.8299077
-  },
   {
    "issuer": "NCAB Group AB (publ)",
    "person": "Ann Juviken",
