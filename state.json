@@ -460,14 +460,6 @@
  },
  "buys": [
   {
-   "issuer": "Svevik Industri AB",
-   "person": "Fredrik Grevelius",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Svevik Industri",
-   "value_sek": 111083.0,
-   "t": 1796661266.4579601
-  },
-  {
    "issuer": "Avanza Bank AB",
    "person": "Mikael Kubista",
    "position": "Member of the Board of Directors",
