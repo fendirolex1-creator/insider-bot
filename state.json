@@ -465,7 +465,10 @@
   "Skolon AB|Per-Anders Johansson|21/12/2026|acquisition|6110": 1797920282.8274198,
   "AcuCort AB|Jan Poulsen|18/12/2026|acquisition|100000": 1797925347.9443195,
   "Lundin Mining Corporation|Adam Lundin|18/12/2026|acquisition|1000000": 1797928625.4477658,
-  "Hansa Biopharma AB|Peter Nicklin|21/12/2026|acquisition|24834": 1797928629.259496
+  "Hansa Biopharma AB|Peter Nicklin|21/12/2026|acquisition|24834": 1797928629.259496,
+  "W5 Solutions AB (publ)|Olof Rudbeck|21/12/2026|acquisition|55000": 1797931971.5091283,
+  "Prostatype Genomics AB|Anders Koch|18/12/2026|exercise increase|1250000": 1797931974.427332,
+  "Mendus AB|Sijmen de Vries|22/12/2026|acquisition|24768": 1797931974.427341
  },
  "buys": [
   {
@@ -2355,6 +2358,22 @@
    "instrument": "Hansa Biopharma AB",
    "value_sek": 747503.4,
    "t": 1797928629.2595062
+  },
+  {
+   "issuer": "W5 Solutions AB (publ)",
+   "person": "Olof Rudbeck",
+   "position": "Member of the Board of Directors",
+   "instrument": "W5 Solutions AB",
+   "value_sek": 1563650.0,
+   "t": 1797931971.5091367
+  },
+  {
+   "issuer": "Mendus AB",
+   "person": "Sijmen de Vries",
+   "position": "Member of the Board of Directors",
+   "instrument": "Mendus AB BTU",
+   "value_sek": 104624.9856,
+   "t": 1797931974.4273474
   }
  ],
  "clusters": {
@@ -2379,6 +2398,7 @@
   "Nodebis Applications AB (publ)": 1797597944.4983125,
   "Trelleborg AB": 1797607137.964997,
   "Moberg Pharma AB (publ)": 1797855565.994524,
-  "Lyckegård Group AB": 1797863525.9690897
+  "Lyckegård Group AB": 1797863525.9690897,
+  "Mendus AB": 1797931977.35691
  }
 }
