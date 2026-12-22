@@ -468,17 +468,10 @@
   "Hansa Biopharma AB|Peter Nicklin|21/12/2026|acquisition|24834": 1797928629.259496,
   "W5 Solutions AB (publ)|Olof Rudbeck|21/12/2026|acquisition|55000": 1797931971.5091283,
   "Prostatype Genomics AB|Anders Koch|18/12/2026|exercise increase|1250000": 1797931974.427332,
-  "Mendus AB|Sijmen de Vries|22/12/2026|acquisition|24768": 1797931974.427341
+  "Mendus AB|Sijmen de Vries|22/12/2026|acquisition|24768": 1797931974.427341,
+  "SkiStar AB|Erik Mathias Lindström|22/12/2026|acquisition|2213": 1797935427.3395836
  },
  "buys": [
-  {
-   "issuer": "RugVista Group AB (publ)",
-   "person": "Martin Benckert",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "RugVista Group AB",
-   "value_sek": 5100000.0,
-   "t": 1796723210.474668
-  },
   {
    "issuer": "Moberg Pharma AB (publ)",
    "person": "Richard Ding",
@@ -2374,6 +2367,14 @@
    "instrument": "Mendus AB BTU",
    "value_sek": 104624.9856,
    "t": 1797931974.4273474
+  },
+  {
+   "issuer": "SkiStar AB",
+   "person": "Erik Mathias Lindström",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "SkiStar AB ser. B",
+   "value_sek": 429985.9,
+   "t": 1797935427.339593
   }
  ],
  "clusters": {
