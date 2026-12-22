@@ -474,33 +474,10 @@
   "Kinda Brave Entertainment Group AB|Hans Gunnar Henning Isoz|22/12/2026|subscription|1017094": 1797945674.7339985,
   "Prostatype Genomics AB|Håkan Englund|21/12/2026|exercise increase|11403936": 1797949401.3103807,
   "Prostatype Genomics AB|Jörgen Dahlström|21/12/2026|exercise increase|1336000": 1797952706.6044486,
-  "Biovica International AB|Martin Moeller|22/12/2026|acquisition|148777": 1797956429.51364
+  "Biovica International AB|Martin Moeller|22/12/2026|acquisition|148777": 1797956429.51364,
+  "Wihlborgs Fastigheter AB|Björn Anders Pontus Bodelsson|22/12/2026|acquisition|3000": 1797959837.225475
  },
  "buys": [
-  {
-   "issuer": "Synexo Group",
-   "person": "Haavard Traa",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Synexo Group AB",
-   "value_sek": 68250.0,
-   "t": 1796749901.2739396
-  },
-  {
-   "issuer": "Synexo Group",
-   "person": "Haavard Traa",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Synexo Group AB",
-   "value_sek": 45500.0,
-   "t": 1796749901.2739463
-  },
-  {
-   "issuer": "Synexo Group",
-   "person": "Haavard Traa",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Synexo Group AB",
-   "value_sek": 18690.25,
-   "t": 1796749901.2739499
-  },
   {
    "issuer": "IDL Diagnostics AB",
    "person": "Gustav Sten",
@@ -2380,6 +2357,14 @@
    "instrument": "Biovica International AB B",
    "value_sek": 51231.90149828,
    "t": 1797956429.5136487
+  },
+  {
+   "issuer": "Wihlborgs Fastigheter AB",
+   "person": "Björn Anders Pontus Bodelsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Wihlborgs Fastigheter AB",
+   "value_sek": 252330.0,
+   "t": 1797959837.2254863
   }
  ],
  "clusters": {
