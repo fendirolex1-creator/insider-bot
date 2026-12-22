@@ -463,33 +463,11 @@
   "northern capsek ventures|Lennart Bergström|21/12/2026|acquisition|5000": 1797878850.1738706,
   "SEHED Byggmästargruppen AB (publ.)|SEHED Invest AB|21/12/2026|disposal|2000000": 1797882021.1358562,
   "Skolon AB|Per-Anders Johansson|21/12/2026|acquisition|6110": 1797920282.8274198,
-  "AcuCort AB|Jan Poulsen|18/12/2026|acquisition|100000": 1797925347.9443195
+  "AcuCort AB|Jan Poulsen|18/12/2026|acquisition|100000": 1797925347.9443195,
+  "Lundin Mining Corporation|Adam Lundin|18/12/2026|acquisition|1000000": 1797928625.4477658,
+  "Hansa Biopharma AB|Peter Nicklin|21/12/2026|acquisition|24834": 1797928629.259496
  },
  "buys": [
-  {
-   "issuer": "Sensys Gatso Group AB",
-   "person": "Mark Talbot",
-   "position": "Member of the Board of Directors",
-   "instrument": "Shares",
-   "value_sek": 37275.0,
-   "t": 1796718590.05671
-  },
-  {
-   "issuer": "Studentbostäder i Norden AB (publ)",
-   "person": "Leiv Synnes",
-   "position": "Member of the Board of Directors",
-   "instrument": "Aktie",
-   "value_sek": 72320.74119999999,
-   "t": 1796718590.0567164
-  },
-  {
-   "issuer": "Studentbostäder i Norden AB (publ)",
-   "person": "Leiv Synnes",
-   "position": "Member of the Board of Directors",
-   "instrument": "Aktie",
-   "value_sek": 33874.6176,
-   "t": 1796718590.05672
-  },
   {
    "issuer": "RugVista Group AB (publ)",
    "person": "Martin Benckert",
@@ -2361,6 +2339,22 @@
    "instrument": "AcuCort",
    "value_sek": 23140.0,
    "t": 1797925347.9443278
+  },
+  {
+   "issuer": "Lundin Mining Corporation",
+   "person": "Adam Lundin",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Lundin Mining Corporation",
+   "value_sek": 26160000.0,
+   "t": 1797928625.447774
+  },
+  {
+   "issuer": "Hansa Biopharma AB",
+   "person": "Peter Nicklin",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Hansa Biopharma AB",
+   "value_sek": 747503.4,
+   "t": 1797928629.2595062
   }
  ],
  "clusters": {
