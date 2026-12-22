@@ -473,7 +473,8 @@
   "Prostatype Genomics AB|Anders Liljeblad|21/12/2026|exercise increase|2875000": 1797938241.1518137,
   "Kinda Brave Entertainment Group AB|Hans Gunnar Henning Isoz|22/12/2026|subscription|1017094": 1797945674.7339985,
   "Prostatype Genomics AB|Håkan Englund|21/12/2026|exercise increase|11403936": 1797949401.3103807,
-  "Prostatype Genomics AB|Jörgen Dahlström|21/12/2026|exercise increase|1336000": 1797952706.6044486
+  "Prostatype Genomics AB|Jörgen Dahlström|21/12/2026|exercise increase|1336000": 1797952706.6044486,
+  "Biovica International AB|Martin Moeller|22/12/2026|acquisition|148777": 1797956429.51364
  },
  "buys": [
   {
@@ -2371,6 +2372,14 @@
    "instrument": "Kinda Brave",
    "value_sek": 2746153.8000000003,
    "t": 1797945674.7340076
+  },
+  {
+   "issuer": "Biovica International AB",
+   "person": "Martin Moeller",
+   "position": "Member of the Board of Directors",
+   "instrument": "Biovica International AB B",
+   "value_sek": 51231.90149828,
+   "t": 1797956429.5136487
   }
  ],
  "clusters": {
