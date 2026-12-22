@@ -479,7 +479,10 @@
   "Skolon AB|Per-Anders Johansson|22/12/2026|acquisition|1750": 1797963038.03435,
   "Svolder Aktiebolag|Pontus Ejderhamn|18/12/2026|disposal|959": 1797969511.8332195,
   "Svolder Aktiebolag|Pontus Ejderhamn|21/12/2026|disposal|6012": 1797969511.833233,
-  "Svolder Aktiebolag|Pontus Ejderhamn|22/12/2026|disposal|2000": 1797969511.8332565
+  "Svolder Aktiebolag|Pontus Ejderhamn|22/12/2026|disposal|2000": 1797969511.8332565,
+  "Corem Property Group AB|Rutger Arnhult|18/12/2026|acquisition|375000": 1797979803.0591981,
+  "Corem Property Group AB|Rutger Arnhult|21/12/2026|acquisition|430536": 1797979806.082148,
+  "Corem Property Group AB|Rutger Arnhult|22/12/2026|acquisition|238123": 1797979806.6321874
  },
  "buys": [
   {
@@ -2361,6 +2364,30 @@
    "instrument": "Skolon AB",
    "value_sek": 43750.0,
    "t": 1797963038.034359
+  },
+  {
+   "issuer": "Corem Property Group AB",
+   "person": "Rutger Arnhult",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Corem Property Group AB ser. B",
+   "value_sek": 943537.4999999999,
+   "t": 1797979803.0592067
+  },
+  {
+   "issuer": "Corem Property Group AB",
+   "person": "Rutger Arnhult",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Corem Property Group AB ser. B",
+   "value_sek": 1059161.6136,
+   "t": 1797979806.0821588
+  },
+  {
+   "issuer": "Corem Property Group AB",
+   "person": "Rutger Arnhult",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Corem Property Group AB ser. B",
+   "value_sek": 593188.2052999999,
+   "t": 1797979806.6321979
   }
  ],
  "clusters": {
