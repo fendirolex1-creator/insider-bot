@@ -471,25 +471,10 @@
   "Mendus AB|Sijmen de Vries|22/12/2026|acquisition|24768": 1797931974.427341,
   "SkiStar AB|Erik Mathias Lindström|22/12/2026|acquisition|2213": 1797935427.3395836,
   "Prostatype Genomics AB|Anders Liljeblad|21/12/2026|exercise increase|2875000": 1797938241.1518137,
-  "Kinda Brave Entertainment Group AB|Hans Gunnar Henning Isoz|22/12/2026|subscription|1017094": 1797945674.7339985
+  "Kinda Brave Entertainment Group AB|Hans Gunnar Henning Isoz|22/12/2026|subscription|1017094": 1797945674.7339985,
+  "Prostatype Genomics AB|Håkan Englund|21/12/2026|exercise increase|11403936": 1797949401.3103807
  },
  "buys": [
-  {
-   "issuer": "Moberg Pharma AB (publ)",
-   "person": "Richard Ding",
-   "position": "Member of the Board of Directors",
-   "instrument": "Moberg Pharma AB (publ)",
-   "value_sek": 9200.0,
-   "t": 1796736981.8973875
-  },
-  {
-   "issuer": "Gentoo Media Inc.",
-   "person": "Mateusz Juroszek",
-   "position": "Member of the Board of Directors",
-   "instrument": "Gentoo Media Inc.",
-   "value_sek": 156085.38816,
-   "t": 1796736981.8973935
-  },
   {
    "issuer": "Synexo Group",
    "person": "Haavard Traa",
