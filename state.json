@@ -470,7 +470,8 @@
   "Prostatype Genomics AB|Anders Koch|18/12/2026|exercise increase|1250000": 1797931974.427332,
   "Mendus AB|Sijmen de Vries|22/12/2026|acquisition|24768": 1797931974.427341,
   "SkiStar AB|Erik Mathias Lindström|22/12/2026|acquisition|2213": 1797935427.3395836,
-  "Prostatype Genomics AB|Anders Liljeblad|21/12/2026|exercise increase|2875000": 1797938241.1518137
+  "Prostatype Genomics AB|Anders Liljeblad|21/12/2026|exercise increase|2875000": 1797938241.1518137,
+  "Kinda Brave Entertainment Group AB|Hans Gunnar Henning Isoz|22/12/2026|subscription|1017094": 1797945674.7339985
  },
  "buys": [
   {
@@ -2376,6 +2377,14 @@
    "instrument": "SkiStar AB ser. B",
    "value_sek": 429985.9,
    "t": 1797935427.339593
+  },
+  {
+   "issuer": "Kinda Brave Entertainment Group AB",
+   "person": "Hans Gunnar Henning Isoz",
+   "position": "Member of the Board of Directors, Chief Financial Officer (CFO)",
+   "instrument": "Kinda Brave",
+   "value_sek": 2746153.8000000003,
+   "t": 1797945674.7340076
   }
  ],
  "clusters": {
