@@ -461,7 +461,8 @@
   "northern capsek ventures|Lennart Bergström|18/12/2026|acquisition|5000": 1797878850.17385,
   "northern capsek ventures|Lennart Bergström|18/12/2026|disposal|4216": 1797878850.1738648,
   "northern capsek ventures|Lennart Bergström|21/12/2026|acquisition|5000": 1797878850.1738706,
-  "SEHED Byggmästargruppen AB (publ.)|SEHED Invest AB|21/12/2026|disposal|2000000": 1797882021.1358562
+  "SEHED Byggmästargruppen AB (publ.)|SEHED Invest AB|21/12/2026|disposal|2000000": 1797882021.1358562,
+  "Skolon AB|Per-Anders Johansson|21/12/2026|acquisition|6110": 1797920282.8274198
  },
  "buys": [
   {
@@ -2343,6 +2344,14 @@
    "instrument": "Northern CapSek Ventures",
    "value_sek": 19500.0,
    "t": 1797878850.1738734
+  },
+  {
+   "issuer": "Skolon AB",
+   "person": "Per-Anders Johansson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Skolon AB",
+   "value_sek": 130448.50000000001,
+   "t": 1797920282.8274279
   }
  ],
  "clusters": {
