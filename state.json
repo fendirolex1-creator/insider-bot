@@ -499,49 +499,19 @@
   "TagMaster AB|Margaretha Narström|22/12/2026|acquisition|20000": 1798028075.243455,
   "Gentoo Media Inc.|Mateusz Juroszek|18/12/2026|subscription|45964331": 1798028078.1854858,
   "Vimian Group AB (publ)|Michael Thunell|21/12/2026|disposal|250000": 1798032322.3849528,
-  "Vimian Group AB (publ)|Gabriel Fitzgerald|21/12/2026|acquisition|250000": 1798032325.2090073
+  "Vimian Group AB (publ)|Gabriel Fitzgerald|21/12/2026|acquisition|250000": 1798032325.2090073,
+  "KABE Group AB|Ingegerd Anita Svensson|22/12/2026|disposal|996753": 1798039214.3145318,
+  "Gruvaktiebolaget Viscaria|Markus Petäjäniemi|23/12/2026|acquisition|5000": 1798039217.2588112,
+  "Stillfront Group AB (publ)|Marcus Jacobs|22/12/2026|acquisition|100000": 1798039217.2588267,
+  "Bergs Securities AB|Gert Sviberg|23/12/2026|acquisition|410173": 1798039220.136107,
+  "IMHO Intermedia House AB (publ)|Lars Joachim Rambe|16/12/2026|disposal|250000": 1798039222.9937053,
+  "IMHO Intermedia House AB (publ)|Lars Joachim Rambe|17/12/2026|disposal|200000": 1798039222.993717,
+  "IMHO Intermedia House AB (publ)|Lars Joachim Rambe|17/12/2026|acquisition|125000": 1798039222.9937198,
+  "IMHO Intermedia House AB (publ)|Lars Joachim Rambe|21/12/2026|acquisition|100000": 1798039222.993724,
+  "IMHO Intermedia House AB (publ)|Lars Joachim Rambe|22/12/2026|acquisition|25000": 1798039222.993727,
+  "IMHO Intermedia House AB (publ)|Lars Joachim Rambe|23/12/2026|acquisition|75000": 1798039222.9937296
  },
  "buys": [
-  {
-   "issuer": "Sensys Gatso Group AB",
-   "person": "Claes Ödman",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Aktie",
-   "value_sek": 197597.6,
-   "t": 1796826895.4555886
-  },
-  {
-   "issuer": "SARSYS-ASFT AB",
-   "person": "Mikael Larsson",
-   "position": "Member of the Board of Directors",
-   "instrument": "SARSYS-ASFT",
-   "value_sek": 10580.0,
-   "t": 1796826895.4555967
-  },
-  {
-   "issuer": "SARSYS-ASFT AB",
-   "person": "Mikael Larsson",
-   "position": "Member of the Board of Directors",
-   "instrument": "SARSYS-ASFT",
-   "value_sek": 8070.000000000001,
-   "t": 1796826895.455601
-  },
-  {
-   "issuer": "SARSYS-ASFT AB",
-   "person": "Mikael Larsson",
-   "position": "Member of the Board of Directors",
-   "instrument": "SARSYS-ASFT",
-   "value_sek": 9796.52,
-   "t": 1796826895.455604
-  },
-  {
-   "issuer": "engcon AB",
-   "person": "Stig Engström",
-   "position": "Member of the Board of Directors",
-   "instrument": "engcon AB ser. B",
-   "value_sek": 66500.0,
-   "t": 1796826895.4556074
-  },
   {
    "issuer": "NFABG",
    "person": "Ola Carlsson",
@@ -2445,6 +2415,62 @@
    "instrument": "Vimian Group AB stamaktie",
    "value_sek": 10962500.0,
    "t": 1798032325.209017
+  },
+  {
+   "issuer": "Gruvaktiebolaget Viscaria",
+   "person": "Markus Petäjäniemi",
+   "position": "Member of the Board of Directors",
+   "instrument": "Viscaria stamaktie",
+   "value_sek": 81096.2,
+   "t": 1798039217.2588224
+  },
+  {
+   "issuer": "Stillfront Group AB (publ)",
+   "person": "Marcus Jacobs",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Stillfront Group AB",
+   "value_sek": 637000.0,
+   "t": 1798039217.2588289
+  },
+  {
+   "issuer": "Bergs Securities AB",
+   "person": "Gert Sviberg",
+   "position": "Member of the Board of Directors",
+   "instrument": "TagMaster AB ser. B",
+   "value_sek": 10254325.0,
+   "t": 1798039220.1361165
+  },
+  {
+   "issuer": "IMHO Intermedia House AB (publ)",
+   "person": "Lars Joachim Rambe",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Hoi Publishing B",
+   "value_sek": 3500.0,
+   "t": 1798039222.993722
+  },
+  {
+   "issuer": "IMHO Intermedia House AB (publ)",
+   "person": "Lars Joachim Rambe",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Hoi Publishing B",
+   "value_sek": 1900.0,
+   "t": 1798039222.9937253
+  },
+  {
+   "issuer": "IMHO Intermedia House AB (publ)",
+   "person": "Lars Joachim Rambe",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Hoi Publishing B",
+   "value_sek": 449.99999999999994,
+   "t": 1798039222.993728
+  },
+  {
+   "issuer": "IMHO Intermedia House AB (publ)",
+   "person": "Lars Joachim Rambe",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Hoi Publishing B",
+   "value_sek": 1350.0,
+   "t": 1798039222.9937305
   }
  ],
  "clusters": {
@@ -2472,6 +2498,7 @@
   "Lyckegård Group AB": 1797863525.9690897,
   "Mendus AB": 1797931977.35691,
   "Nanologica AB (publ)": 1798019213.8985894,
-  "TagMaster AB": 1798028081.2941978
+  "TagMaster AB": 1798028081.2941978,
+  "Gruvaktiebolaget Viscaria": 1798039225.9179926
  }
 }
