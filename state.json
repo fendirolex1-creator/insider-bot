@@ -529,14 +529,6 @@
  },
  "buys": [
   {
-   "issuer": "Arbona AB",
-   "person": "Fredrik Isberg",
-   "position": "Member of the Board of Directors",
-   "instrument": "Arbona A",
-   "value_sek": 18650.0,
-   "t": 1796852389.795359
-  },
-  {
    "issuer": "Corem Property Group AB",
    "person": "Rutger Arnhult",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
@@ -2514,7 +2506,6 @@
   }
  ],
  "clusters": {
-  "Arbona AB": 1796852392.8529973,
   "Systemair Aktiebolag": 1796901568.7601075,
   "Investor Aktiebolag": 1796907993.8931568,
   "Amido AB (publ)": 1796927080.8626852,
