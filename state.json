@@ -523,7 +523,9 @@
   "Egetis Therapeutics AB (publ)|Yilmaz Mahshid|21/12/2026|disposal|308447": 1798052862.7355285,
   "Egetis Therapeutics AB (publ)|Gunilla Osswald|21/12/2026|disposal|40000": 1798055724.3733985,
   "Nodebis Applications AB (publ)|Lars Save|21/12/2026|disposal|14000": 1798058128.7244296,
-  "Nodebis Applications AB (publ)|Lars Save|22/12/2026|acquisition|1087": 1798058128.724443
+  "Nodebis Applications AB (publ)|Lars Save|22/12/2026|acquisition|1087": 1798058128.724443,
+  "Nodebis Applications AB (publ)|Lars Save|22/12/2026|acquisition|1611": 1798060774.4259157,
+  "Nodebis Applications AB (publ)|Lars Save|23/12/2026|dividend received|3221": 1798060774.4259276
  },
  "buys": [
   {
@@ -2501,6 +2503,14 @@
    "instrument": "Nodebis Applications",
    "value_sek": 26120.61,
    "t": 1798058128.724447
+  },
+  {
+   "issuer": "Nodebis Applications AB (publ)",
+   "person": "Lars Save",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nodebis Applications",
+   "value_sek": 38728.05,
+   "t": 1798060774.4259245
   }
  ],
  "clusters": {
