@@ -518,41 +518,10 @@
   "KEO Capital AB|Carlos Eduardo Gomez Lackington|22/12/2026|disposal|221377": 1798042822.561008,
   "Sweden BuyersClub AB|Johan Rosenson|23/12/2026|acquisition|140": 1798042822.5610113,
   "TagMaster AB|Stig Kenneth Jonas Svensson|22/12/2026|acquisition|15000": 1798042822.5610144,
-  "Surgical Science Sweden AB|Gisli Hennermark|21/12/2026|disposal|25200": 1798046353.4885259
+  "Surgical Science Sweden AB|Gisli Hennermark|21/12/2026|disposal|25200": 1798046353.4885259,
+  "Egetis Therapeutics AB|Mats Blom|21/12/2026|disposal|3499762": 1798049442.8089037
  },
  "buys": [
-  {
-   "issuer": "Trelleborg AB",
-   "person": "Juergen Bosch",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Trelleborg AB ser. B",
-   "value_sek": 11955.0,
-   "t": 1796839082.98892
-  },
-  {
-   "issuer": "ProfilGruppen AB",
-   "person": "Per-Ola Holmström",
-   "position": "Member of the Board of Directors",
-   "instrument": "ProfilGruppen AB ser. B",
-   "value_sek": 27875.0,
-   "t": 1796839082.9889276
-  },
-  {
-   "issuer": "IMHO Intermedia House AB",
-   "person": "Lars Joachim Rambe",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Hoi Publishing B",
-   "value_sek": 4800.0,
-   "t": 1796839082.9889414
-  },
-  {
-   "issuer": "IMHO Intermedia House AB",
-   "person": "Lars Joachim Rambe",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Hoi Publishing B",
-   "value_sek": 5600.0,
-   "t": 1796839082.9889443
-  },
   {
    "issuer": "Arbona AB",
    "person": "Fredrik Isberg",
