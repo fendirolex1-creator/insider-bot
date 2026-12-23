@@ -487,7 +487,11 @@
   "Freemelt Holding AB (publ)|Mikael Wahlsten|21/12/2026|exchange increase|119000": 1798015811.019766,
   "SVEVIK INDUSTRI|ROT-US INVEST AB Närstående Bolag|22/12/2026|acquisition|10000": 1798015811.0197766,
   "Nanologica AB (publ)|Jeremie Trochu|22/12/2026|subscription|4761900": 1798019210.897803,
-  "TagMaster AB|Johan Franzén|22/12/2026|acquisition|3300": 1798019213.5927594
+  "TagMaster AB|Johan Franzén|22/12/2026|acquisition|3300": 1798019213.5927594,
+  "SARSYS-ASFT AB|Mikael Larsson|21/12/2026|acquisition|13301": 1798022726.7538931,
+  "SARSYS-ASFT AB|Mikael Larsson|23/12/2026|acquisition|8335": 1798022726.7539082,
+  "Fram Skandinavien AB (publ)|Christopher Brinkeborn Beselin|21/12/2026|acquisition|18200": 1798022726.7539146,
+  "Fram Skandinavien AB (publ)|Christopher Brinkeborn Beselin|23/12/2026|acquisition|6800": 1798022726.753919
  },
  "buys": [
   {
@@ -2401,6 +2405,38 @@
    "instrument": "TagMaster B",
    "value_sek": 82500.0,
    "t": 1798019213.5927696
+  },
+  {
+   "issuer": "SARSYS-ASFT AB",
+   "person": "Mikael Larsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "SARSYS-ASFT",
+   "value_sek": 7049.530000000001,
+   "t": 1798022726.753904
+  },
+  {
+   "issuer": "SARSYS-ASFT AB",
+   "person": "Mikael Larsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "SARSYS-ASFT",
+   "value_sek": 4334.2,
+   "t": 1798022726.753912
+  },
+  {
+   "issuer": "Fram Skandinavien AB (publ)",
+   "person": "Christopher Brinkeborn Beselin",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Fram Skandinavien AB ser. B",
+   "value_sek": 33443.0,
+   "t": 1798022726.7539172
+  },
+  {
+   "issuer": "Fram Skandinavien AB (publ)",
+   "person": "Christopher Brinkeborn Beselin",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Fram Skandinavien AB ser. B",
+   "value_sek": 13056.0,
+   "t": 1798022726.753921
   }
  ],
  "clusters": {
