@@ -482,7 +482,10 @@
   "Svolder Aktiebolag|Pontus Ejderhamn|22/12/2026|disposal|2000": 1797969511.8332565,
   "Corem Property Group AB|Rutger Arnhult|18/12/2026|acquisition|375000": 1797979803.0591981,
   "Corem Property Group AB|Rutger Arnhult|21/12/2026|acquisition|430536": 1797979806.082148,
-  "Corem Property Group AB|Rutger Arnhult|22/12/2026|acquisition|238123": 1797979806.6321874
+  "Corem Property Group AB|Rutger Arnhult|22/12/2026|acquisition|238123": 1797979806.6321874,
+  "SEHED Byggmästargruppen AB (publ.)|SEHED Holding AB|21/12/2026|acquisition|2000000": 1798015808.124865,
+  "Freemelt Holding AB (publ)|Mikael Wahlsten|21/12/2026|exchange increase|119000": 1798015811.019766,
+  "SVEVIK INDUSTRI|ROT-US INVEST AB Närstående Bolag|22/12/2026|acquisition|10000": 1798015811.0197766
  },
  "buys": [
   {
@@ -2388,6 +2391,22 @@
    "instrument": "Corem Property Group AB ser. B",
    "value_sek": 593188.2052999999,
    "t": 1797979806.6321979
+  },
+  {
+   "issuer": "SEHED Byggmästargruppen AB (publ.)",
+   "person": "SEHED Holding AB",
+   "position": "Member of the Board of Directors",
+   "instrument": "SEHED B",
+   "value_sek": 51200000.0,
+   "t": 1798015808.124873
+  },
+  {
+   "issuer": "SVEVIK INDUSTRI",
+   "person": "ROT-US INVEST AB Närstående Bolag",
+   "position": "Member of the Board of Directors",
+   "instrument": "SVEVIK",
+   "value_sek": 499787.00000000006,
+   "t": 1798015811.019782
   }
  ],
  "clusters": {
