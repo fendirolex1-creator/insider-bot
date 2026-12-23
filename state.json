@@ -525,25 +525,10 @@
   "Nodebis Applications AB (publ)|Lars Save|21/12/2026|disposal|14000": 1798058128.7244296,
   "Nodebis Applications AB (publ)|Lars Save|22/12/2026|acquisition|1087": 1798058128.724443,
   "Nodebis Applications AB (publ)|Lars Save|22/12/2026|acquisition|1611": 1798060774.4259157,
-  "Nodebis Applications AB (publ)|Lars Save|23/12/2026|dividend received|3221": 1798060774.4259276
+  "Nodebis Applications AB (publ)|Lars Save|23/12/2026|dividend received|3221": 1798060774.4259276,
+  "Advenica AB (publ)|Ove Linde|18/12/2026|disposal|17939": 1798066375.402387
  },
  "buys": [
-  {
-   "issuer": "Corem Property Group AB",
-   "person": "Rutger Arnhult",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Corem Property Group AB ser. B",
-   "value_sek": 178500.0,
-   "t": 1796856584.025707
-  },
-  {
-   "issuer": "Corem Property Group AB",
-   "person": "Rutger Arnhult",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Corem Property Group AB ser. B",
-   "value_sek": 59250.0,
-   "t": 1796856584.0257108
-  },
   {
    "issuer": "Logistea AB (publ)",
    "person": "Mia Arnhult",
