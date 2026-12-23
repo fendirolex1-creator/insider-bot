@@ -491,17 +491,12 @@
   "SARSYS-ASFT AB|Mikael Larsson|21/12/2026|acquisition|13301": 1798022726.7538931,
   "SARSYS-ASFT AB|Mikael Larsson|23/12/2026|acquisition|8335": 1798022726.7539082,
   "Fram Skandinavien AB (publ)|Christopher Brinkeborn Beselin|21/12/2026|acquisition|18200": 1798022726.7539146,
-  "Fram Skandinavien AB (publ)|Christopher Brinkeborn Beselin|23/12/2026|acquisition|6800": 1798022726.753919
+  "Fram Skandinavien AB (publ)|Christopher Brinkeborn Beselin|23/12/2026|acquisition|6800": 1798022726.753919,
+  "Safe at Sea AB|Mattias Ekström|22/12/2026|disposal|177966": 1798025286.6038847,
+  "Safe at Sea AB|Mattias Ekström|22/12/2026|acquisition|177966": 1798025286.6038978,
+  "Gruvaktiebolaget Viscaria|Per Colleen|23/12/2026|acquisition|200000": 1798025286.603905
  },
  "buys": [
-  {
-   "issuer": "NOTE AB (publ)",
-   "person": "Johan Hagberg",
-   "position": "Member of the Board of Directors",
-   "instrument": "NOTE AB",
-   "value_sek": 96769.8,
-   "t": 1796814023.8236291
-  },
   {
    "issuer": "Orexo AB",
    "person": "Friedrich von Bohlen",
@@ -2437,6 +2432,22 @@
    "instrument": "Fram Skandinavien AB ser. B",
    "value_sek": 13056.0,
    "t": 1798022726.753921
+  },
+  {
+   "issuer": "Safe at Sea AB",
+   "person": "Mattias Ekström",
+   "position": "Member of the Board of Directors",
+   "instrument": "Safe at Sea",
+   "value_sek": 247372.74,
+   "t": 1798025286.603902
+  },
+  {
+   "issuer": "Gruvaktiebolaget Viscaria",
+   "person": "Per Colleen",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Viscaria stamaktie",
+   "value_sek": 3224819.9999999995,
+   "t": 1798025286.6039078
   }
  ],
  "clusters": {
