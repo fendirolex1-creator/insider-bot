@@ -494,7 +494,10 @@
   "Fram Skandinavien AB (publ)|Christopher Brinkeborn Beselin|23/12/2026|acquisition|6800": 1798022726.753919,
   "Safe at Sea AB|Mattias Ekström|22/12/2026|disposal|177966": 1798025286.6038847,
   "Safe at Sea AB|Mattias Ekström|22/12/2026|acquisition|177966": 1798025286.6038978,
-  "Gruvaktiebolaget Viscaria|Per Colleen|23/12/2026|acquisition|200000": 1798025286.603905
+  "Gruvaktiebolaget Viscaria|Per Colleen|23/12/2026|acquisition|200000": 1798025286.603905,
+  "Investor Aktiebolag|Magdalena Gerger|22/12/2026|disposal|900": 1798028075.2434409,
+  "TagMaster AB|Margaretha Narström|22/12/2026|acquisition|20000": 1798028075.243455,
+  "Gentoo Media Inc.|Mateusz Juroszek|18/12/2026|subscription|45964331": 1798028078.1854858
  },
  "buys": [
   {
@@ -2448,6 +2451,22 @@
    "instrument": "Viscaria stamaktie",
    "value_sek": 3224819.9999999995,
    "t": 1798025286.6039078
+  },
+  {
+   "issuer": "TagMaster AB",
+   "person": "Margaretha Narström",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "TagMaster AB ser. B",
+   "value_sek": 500000.0,
+   "t": 1798028075.243459
+  },
+  {
+   "issuer": "Gentoo Media Inc.",
+   "person": "Mateusz Juroszek",
+   "position": "Member of the Board of Directors",
+   "instrument": "Gentoo Media Inc.",
+   "value_sek": 287499995.75535005,
+   "t": 1798028078.1854963
   }
  ],
  "clusters": {
@@ -2474,6 +2493,7 @@
   "Moberg Pharma AB (publ)": 1797855565.994524,
   "Lyckegård Group AB": 1797863525.9690897,
   "Mendus AB": 1797931977.35691,
-  "Nanologica AB (publ)": 1798019213.8985894
+  "Nanologica AB (publ)": 1798019213.8985894,
+  "TagMaster AB": 1798028081.2941978
  }
 }
