@@ -485,33 +485,11 @@
   "Corem Property Group AB|Rutger Arnhult|22/12/2026|acquisition|238123": 1797979806.6321874,
   "SEHED Byggmästargruppen AB (publ.)|SEHED Holding AB|21/12/2026|acquisition|2000000": 1798015808.124865,
   "Freemelt Holding AB (publ)|Mikael Wahlsten|21/12/2026|exchange increase|119000": 1798015811.019766,
-  "SVEVIK INDUSTRI|ROT-US INVEST AB Närstående Bolag|22/12/2026|acquisition|10000": 1798015811.0197766
+  "SVEVIK INDUSTRI|ROT-US INVEST AB Närstående Bolag|22/12/2026|acquisition|10000": 1798015811.0197766,
+  "Nanologica AB (publ)|Jeremie Trochu|22/12/2026|subscription|4761900": 1798019210.897803,
+  "TagMaster AB|Johan Franzén|22/12/2026|acquisition|3300": 1798019213.5927594
  },
  "buys": [
-  {
-   "issuer": "Micropos Medical AB (publ)",
-   "person": "Richard Birger Forsberg",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Micropos Medical / SE0002834507",
-   "value_sek": 7068.14,
-   "t": 1796807000.7013936
-  },
-  {
-   "issuer": "Micropos Medical AB (publ)",
-   "person": "Richard Birger Forsberg",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Micropos Medical / SE0002834507",
-   "value_sek": 43497.72,
-   "t": 1796807000.7013996
-  },
-  {
-   "issuer": "Gentoo Media Inc.",
-   "person": "Mateusz Juroszek",
-   "position": "Member of the Board of Directors",
-   "instrument": "Gentoo Media Inc.",
-   "value_sek": 119141.04999999999,
-   "t": 1796807000.7014024
-  },
   {
    "issuer": "NOTE AB (publ)",
    "person": "Johan Hagberg",
@@ -2407,6 +2385,22 @@
    "instrument": "SVEVIK",
    "value_sek": 499787.00000000006,
    "t": 1798015811.019782
+  },
+  {
+   "issuer": "Nanologica AB (publ)",
+   "person": "Jeremie Trochu",
+   "position": "Member of the Board of Directors",
+   "instrument": "Nanologica AB",
+   "value_sek": 799999.2000000001,
+   "t": 1798019210.8978121
+  },
+  {
+   "issuer": "TagMaster AB",
+   "person": "Johan Franzén",
+   "position": "Other senior executive",
+   "instrument": "TagMaster B",
+   "value_sek": 82500.0,
+   "t": 1798019213.5927696
   }
  ],
  "clusters": {
@@ -2432,6 +2426,7 @@
   "Trelleborg AB": 1797607137.964997,
   "Moberg Pharma AB (publ)": 1797855565.994524,
   "Lyckegård Group AB": 1797863525.9690897,
-  "Mendus AB": 1797931977.35691
+  "Mendus AB": 1797931977.35691,
+  "Nanologica AB (publ)": 1798019213.8985894
  }
 }
