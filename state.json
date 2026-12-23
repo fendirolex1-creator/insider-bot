@@ -509,7 +509,15 @@
   "IMHO Intermedia House AB (publ)|Lars Joachim Rambe|17/12/2026|acquisition|125000": 1798039222.9937198,
   "IMHO Intermedia House AB (publ)|Lars Joachim Rambe|21/12/2026|acquisition|100000": 1798039222.993724,
   "IMHO Intermedia House AB (publ)|Lars Joachim Rambe|22/12/2026|acquisition|25000": 1798039222.993727,
-  "IMHO Intermedia House AB (publ)|Lars Joachim Rambe|23/12/2026|acquisition|75000": 1798039222.9937296
+  "IMHO Intermedia House AB (publ)|Lars Joachim Rambe|23/12/2026|acquisition|75000": 1798039222.9937296,
+  "SinterCast AB|Daphne Uhmeier|23/12/2026|acquisition|2500": 1798042819.2564068,
+  "ABAS Protect AB|Roger Axelsson|23/12/2026|acquisition|1063": 1798042822.560981,
+  "Vidhance AB|Stefan Brodin|22/12/2026|acquisition|4500": 1798042822.5609946,
+  "Vidhance AB|Stefan Brodin|23/12/2026|acquisition|8438": 1798042822.5609994,
+  "KEO Capital AB|Carlos Eduardo Gomez Lackington|21/12/2026|disposal|82075": 1798042822.5610032,
+  "KEO Capital AB|Carlos Eduardo Gomez Lackington|22/12/2026|disposal|221377": 1798042822.561008,
+  "Sweden BuyersClub AB|Johan Rosenson|23/12/2026|acquisition|140": 1798042822.5610113,
+  "TagMaster AB|Stig Kenneth Jonas Svensson|22/12/2026|acquisition|15000": 1798042822.5610144
  },
  "buys": [
   {
@@ -2471,6 +2479,54 @@
    "instrument": "Hoi Publishing B",
    "value_sek": 1350.0,
    "t": 1798039222.9937305
+  },
+  {
+   "issuer": "SinterCast AB",
+   "person": "Daphne Uhmeier",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "SinterCast AB",
+   "value_sek": 317500.0,
+   "t": 1798042819.2564158
+  },
+  {
+   "issuer": "ABAS Protect AB",
+   "person": "Roger Axelsson",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "ABAS Protect",
+   "value_sek": 9992.2,
+   "t": 1798042822.5609908
+  },
+  {
+   "issuer": "Vidhance AB",
+   "person": "Stefan Brodin",
+   "position": "Member of the Board of Directors",
+   "instrument": "VIDH",
+   "value_sek": 27225.0,
+   "t": 1798042822.5609975
+  },
+  {
+   "issuer": "Vidhance AB",
+   "person": "Stefan Brodin",
+   "position": "Member of the Board of Directors",
+   "instrument": "VIDH",
+   "value_sek": 52568.740000000005,
+   "t": 1798042822.5610013
+  },
+  {
+   "issuer": "Sweden BuyersClub AB",
+   "person": "Johan Rosenson",
+   "position": "Other senior executive",
+   "instrument": "Sweden BuyersClub AB",
+   "value_sek": 980.0,
+   "t": 1798042822.5610127
+  },
+  {
+   "issuer": "TagMaster AB",
+   "person": "Stig Kenneth Jonas Svensson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "TagMaster AB ser. B",
+   "value_sek": 375000.0,
+   "t": 1798042822.5610158
   }
  ],
  "clusters": {
