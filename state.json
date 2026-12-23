@@ -517,17 +517,10 @@
   "KEO Capital AB|Carlos Eduardo Gomez Lackington|21/12/2026|disposal|82075": 1798042822.5610032,
   "KEO Capital AB|Carlos Eduardo Gomez Lackington|22/12/2026|disposal|221377": 1798042822.561008,
   "Sweden BuyersClub AB|Johan Rosenson|23/12/2026|acquisition|140": 1798042822.5610113,
-  "TagMaster AB|Stig Kenneth Jonas Svensson|22/12/2026|acquisition|15000": 1798042822.5610144
+  "TagMaster AB|Stig Kenneth Jonas Svensson|22/12/2026|acquisition|15000": 1798042822.5610144,
+  "Surgical Science Sweden AB|Gisli Hennermark|21/12/2026|disposal|25200": 1798046353.4885259
  },
  "buys": [
-  {
-   "issuer": "NFABG",
-   "person": "Ola Carlsson",
-   "position": "Member of the Board of Directors",
-   "instrument": "Nordic Flanges Group AB",
-   "value_sek": 15012.0,
-   "t": 1796833387.9002953
-  },
   {
    "issuer": "Trelleborg AB",
    "person": "Juergen Bosch",
