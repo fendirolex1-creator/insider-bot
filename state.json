@@ -534,7 +534,9 @@
   "Skolon AB|Per-Anders Johansson|23/12/2026|acquisition|500": 1798119356.5471675,
   "Micropos Medical AB (publ)|Richard Birger Forsberg|21/12/2026|acquisition|11408": 1798140617.80991,
   "Micropos Medical AB (publ)|Richard Birger Forsberg|22/12/2026|acquisition|27821": 1798140617.8099205,
-  "Micropos Medical AB (publ)|Richard Birger Forsberg|23/12/2026|acquisition|25500": 1798140617.8099253
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|23/12/2026|acquisition|25500": 1798140617.8099253,
+  "Boho Group AB|Jörgen Cederholm|22/12/2026|acquisition|3368": 1798146610.5678747,
+  "Boho Group AB|Jörgen Cederholm|22/12/2026|disposal|12500": 1798146610.5678892
  },
  "buys": [
   {
@@ -2408,6 +2410,14 @@
    "instrument": "Micropos Medical / SE0002834507",
    "value_sek": 38122.5,
    "t": 1798140617.8099275
+  },
+  {
+   "issuer": "Boho Group AB",
+   "person": "Jörgen Cederholm",
+   "position": "Member of the Board of Directors",
+   "instrument": "Boho Group AB",
+   "value_sek": 21954.924,
+   "t": 1798146610.5678852
   }
  ],
  "clusters": {
