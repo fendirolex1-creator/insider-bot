@@ -530,17 +530,10 @@
   "Egetis Therapeutics AB (publ)|Nicklas Westerholm|21/12/2026|disposal|501511": 1798079531.7927809,
   "Arlandastad Group AB (publ)|Per Taube|23/12/2026|acquisition|5777": 1798102300.377828,
   "MOMENT GROUP AB|Leif West|23/12/2026|acquisition|1644": 1798102300.3778386,
-  "Tele2 AB|Stefan Trampus|23/12/2026|disposal|2845": 1798109372.9769871
+  "Tele2 AB|Stefan Trampus|23/12/2026|disposal|2845": 1798109372.9769871,
+  "Skolon AB|Per-Anders Johansson|23/12/2026|acquisition|500": 1798119356.5471675
  },
  "buys": [
-  {
-   "issuer": "Investor Aktiebolag",
-   "person": "Daniel Nodhäll",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Investor AB ser. A",
-   "value_sek": 799840.0,
-   "t": 1796907991.5969398
-  },
   {
    "issuer": "Lundin Mining Corporation",
    "person": "Adam Ian Lundin",
@@ -2428,10 +2421,17 @@
    "instrument": "Moment Group AB",
    "value_sek": 8613.738,
    "t": 1798102300.3778417
+  },
+  {
+   "issuer": "Skolon AB",
+   "person": "Per-Anders Johansson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Skolon AB",
+   "value_sek": 13100.0,
+   "t": 1798119356.5471776
   }
  ],
  "clusters": {
-  "Investor Aktiebolag": 1796907993.8931568,
   "Amido AB (publ)": 1796927080.8626852,
   "Flerie AB": 1796991743.620585,
   "Micropos Medical AB (publ)": 1797167441.9539483,
