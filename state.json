@@ -530,22 +530,6 @@
  },
  "buys": [
   {
-   "issuer": "Logistea AB (publ)",
-   "person": "Mia Arnhult",
-   "position": "Member of the Board of Directors",
-   "instrument": "Logistea AB ser. B",
-   "value_sek": 197166.19999999998,
-   "t": 1796866624.2666738
-  },
-  {
-   "issuer": "Logistea AB (publ)",
-   "person": "Mia Arnhult",
-   "position": "Member of the Board of Directors",
-   "instrument": "Logistea AB ser. B",
-   "value_sek": 1454833.8,
-   "t": 1796866624.2666807
-  },
-  {
    "issuer": "Systemair Aktiebolag",
    "person": "Robert Larsson",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
