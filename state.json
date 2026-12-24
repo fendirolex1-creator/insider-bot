@@ -536,7 +536,8 @@
   "Micropos Medical AB (publ)|Richard Birger Forsberg|22/12/2026|acquisition|27821": 1798140617.8099205,
   "Micropos Medical AB (publ)|Richard Birger Forsberg|23/12/2026|acquisition|25500": 1798140617.8099253,
   "Boho Group AB|Jörgen Cederholm|22/12/2026|acquisition|3368": 1798146610.5678747,
-  "Boho Group AB|Jörgen Cederholm|22/12/2026|disposal|12500": 1798146610.5678892
+  "Boho Group AB|Jörgen Cederholm|22/12/2026|disposal|12500": 1798146610.5678892,
+  "AcuCort AB|Ebba Cecilia Fåhraeus|22/12/2026|acquisition|210084": 1798149043.0098944
  },
  "buys": [
   {
@@ -2418,6 +2419,14 @@
    "instrument": "Boho Group AB",
    "value_sek": 21954.924,
    "t": 1798146610.5678852
+  },
+  {
+   "issuer": "AcuCort AB",
+   "person": "Ebba Cecilia Fåhraeus",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "AcuCort aktie",
+   "value_sek": 50420.159999999996,
+   "t": 1798149043.009904
   }
  ],
  "clusters": {
