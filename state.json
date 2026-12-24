@@ -531,7 +531,10 @@
   "Arlandastad Group AB (publ)|Per Taube|23/12/2026|acquisition|5777": 1798102300.377828,
   "MOMENT GROUP AB|Leif West|23/12/2026|acquisition|1644": 1798102300.3778386,
   "Tele2 AB|Stefan Trampus|23/12/2026|disposal|2845": 1798109372.9769871,
-  "Skolon AB|Per-Anders Johansson|23/12/2026|acquisition|500": 1798119356.5471675
+  "Skolon AB|Per-Anders Johansson|23/12/2026|acquisition|500": 1798119356.5471675,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|21/12/2026|acquisition|11408": 1798140617.80991,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|22/12/2026|acquisition|27821": 1798140617.8099205,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|23/12/2026|acquisition|25500": 1798140617.8099253
  },
  "buys": [
   {
@@ -2381,6 +2384,30 @@
    "instrument": "Skolon AB",
    "value_sek": 13100.0,
    "t": 1798119356.5471776
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 19165.44,
+   "t": 1798140617.8099177
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 41314.185000000005,
+   "t": 1798140617.8099236
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 38122.5,
+   "t": 1798140617.8099275
   }
  ],
  "clusters": {
