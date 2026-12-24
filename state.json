@@ -535,46 +535,6 @@
  },
  "buys": [
   {
-   "issuer": "Sweden BuyersClub AB",
-   "person": "Emil Henriksson",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Sweden BuyersClub AB",
-   "value_sek": 11424.0,
-   "t": 1796927072.053975
-  },
-  {
-   "issuer": "Sweden BuyersClub AB",
-   "person": "Emil Henriksson",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Sweden BuyersClub AB",
-   "value_sek": 31770.0,
-   "t": 1796927072.0539784
-  },
-  {
-   "issuer": "Clavister AB",
-   "person": "John Vestberg",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Clavister",
-   "value_sek": 1062711.3,
-   "t": 1796927072.0539832
-  },
-  {
-   "issuer": "Amido AB (publ)",
-   "person": "David Wästberg",
-   "position": "Member of the Board of Directors",
-   "instrument": "Amido",
-   "value_sek": 247650.0,
-   "t": 1796927075.0424645
-  },
-  {
-   "issuer": "Investor Aktiebolag",
-   "person": "Christian Cederholm",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Investor AB ser. A",
-   "value_sek": 1900875.0,
-   "t": 1796927075.0424707
-  },
-  {
    "issuer": "ADDvise Group AB (publ)",
    "person": "Rikard Akhtarzand",
    "position": "Chairman of the Board of Directors",
@@ -2424,7 +2384,6 @@
   }
  ],
  "clusters": {
-  "Amido AB (publ)": 1796927080.8626852,
   "Flerie AB": 1796991743.620585,
   "Micropos Medical AB (publ)": 1797167441.9539483,
   "Clas Ohlson Aktiebolag": 1797257375.48943,
