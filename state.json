@@ -535,14 +535,6 @@
  },
  "buys": [
   {
-   "issuer": "Lundin Mining Corporation",
-   "person": "Adam Ian Lundin",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Lundin Mining Corporation",
-   "value_sek": 13485000.0,
-   "t": 1796921511.7581065
-  },
-  {
    "issuer": "Sweden BuyersClub AB",
    "person": "Emil Henriksson",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
