@@ -527,7 +527,9 @@
   "Nodebis Applications AB (publ)|Lars Save|22/12/2026|acquisition|1611": 1798060774.4259157,
   "Nodebis Applications AB (publ)|Lars Save|23/12/2026|dividend received|3221": 1798060774.4259276,
   "Advenica AB (publ)|Ove Linde|18/12/2026|disposal|17939": 1798066375.402387,
-  "Egetis Therapeutics AB (publ)|Nicklas Westerholm|21/12/2026|disposal|501511": 1798079531.7927809
+  "Egetis Therapeutics AB (publ)|Nicklas Westerholm|21/12/2026|disposal|501511": 1798079531.7927809,
+  "Arlandastad Group AB (publ)|Per Taube|23/12/2026|acquisition|5777": 1798102300.377828,
+  "MOMENT GROUP AB|Leif West|23/12/2026|acquisition|1644": 1798102300.3778386
  },
  "buys": [
   {
@@ -2473,6 +2475,22 @@
    "instrument": "Nodebis Applications",
    "value_sek": 38728.05,
    "t": 1798060774.4259245
+  },
+  {
+   "issuer": "Arlandastad Group AB (publ)",
+   "person": "Per Taube",
+   "position": "Member of the Board of Directors",
+   "instrument": "Arlandastad Group AB",
+   "value_sek": 199768.0823,
+   "t": 1798102300.3778353
+  },
+  {
+   "issuer": "MOMENT GROUP AB",
+   "person": "Leif West",
+   "position": "Member of the Board of Directors",
+   "instrument": "Moment Group AB",
+   "value_sek": 8613.738,
+   "t": 1798102300.3778417
   }
  ],
  "clusters": {
