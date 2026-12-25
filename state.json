@@ -541,14 +541,6 @@
  },
  "buys": [
   {
-   "issuer": "ADDvise Group AB (publ)",
-   "person": "Rikard Akhtarzand",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Amido",
-   "value_sek": 232050.0,
-   "t": 1796973016.3147109
-  },
-  {
    "issuer": "Precio Fishbone AB",
    "person": "John Andersson Löfström",
    "position": "Member of the Board of Directors",
