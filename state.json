@@ -540,7 +540,8 @@
   "AcuCort AB|Ebba Cecilia Fåhraeus|22/12/2026|acquisition|210084": 1798149043.0098944,
   "Avanza Bank Holding AB|Jesper Bonnivier|21/12/2026|disposal|400": 1798194107.2451835,
   "Egetis Therapeutics AB (publ)|Henrik Krook|21/12/2026|disposal|459593": 1798209015.594662,
-  "Qliro AB|Patrik Enblad|23/12/2026|disposal|500000": 1798212435.1326075
+  "Qliro AB|Patrik Enblad|23/12/2026|disposal|500000": 1798212435.1326075,
+  "Amido AB (publ)|Rikard Akhtarzand|23/12/2026|acquisition|10604": 1798215202.870477
  },
  "buys": [
   {
@@ -2302,6 +2303,14 @@
    "instrument": "AcuCort aktie",
    "value_sek": 50420.159999999996,
    "t": 1798149043.009904
+  },
+  {
+   "issuer": "Amido AB (publ)",
+   "person": "Rikard Akhtarzand",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Amido",
+   "value_sek": 41991.84,
+   "t": 1798215202.8704853
   }
  ],
  "clusters": {
