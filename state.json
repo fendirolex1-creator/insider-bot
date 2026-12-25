@@ -542,22 +542,6 @@
  },
  "buys": [
   {
-   "issuer": "NFGAB",
-   "person": "Ola Carlsson",
-   "position": "Member of the Board of Directors",
-   "instrument": "Nordic Flanges Group AB",
-   "value_sek": 18198.0,
-   "t": 1796986500.998274
-  },
-  {
-   "issuer": "Mendus AB",
-   "person": "Sijmen de Vries",
-   "position": "Member of the Board of Directors",
-   "instrument": "Mendus AB shares",
-   "value_sek": 104623.65550000001,
-   "t": 1796986500.9982796
-  },
-  {
    "issuer": "Flerie AB",
    "person": "Ted Fjällman",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
