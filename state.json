@@ -542,46 +542,6 @@
  },
  "buys": [
   {
-   "issuer": "Flerie AB",
-   "person": "Ted Fjällman",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Flerie AB",
-   "value_sek": 993984.0,
-   "t": 1796991736.787925
-  },
-  {
-   "issuer": "Tången Industrikapital AB (publ)",
-   "person": "Nina Bergman",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "TANGEN B",
-   "value_sek": 465450.0,
-   "t": 1796991740.2932675
-  },
-  {
-   "issuer": "Flerie AB",
-   "person": "Mark Quick",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Flerie AB",
-   "value_sek": 99991.2,
-   "t": 1796991743.2298126
-  },
-  {
-   "issuer": "Flerie AB",
-   "person": "Cecilia Stureborg von Schéele",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Aktie",
-   "value_sek": 199994.59999999998,
-   "t": 1796991743.229819
-  },
-  {
-   "issuer": "Flerie AB",
-   "person": "Holger Kissel",
-   "position": "Member of the Board of Directors",
-   "instrument": "Share",
-   "value_sek": 149999.0,
-   "t": 1796991743.2298226
-  },
-  {
    "issuer": "Acuvi AB",
    "person": "Nils Sjöholm",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
@@ -2359,7 +2319,6 @@
   }
  ],
  "clusters": {
-  "Flerie AB": 1796991743.620585,
   "Micropos Medical AB (publ)": 1797167441.9539483,
   "Clas Ohlson Aktiebolag": 1797257375.48943,
   "Tången Industrikapital AB (publ)": 1797257375.8057766,
