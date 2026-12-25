@@ -541,54 +541,6 @@
  },
  "buys": [
   {
-   "issuer": "Precio Fishbone AB",
-   "person": "John Andersson Löfström",
-   "position": "Member of the Board of Directors",
-   "instrument": "Precio Fishbone AB ser. B",
-   "value_sek": 763.2,
-   "t": 1796980135.9452477
-  },
-  {
-   "issuer": "Precio Fishbone",
-   "person": "John Andersson Löfström",
-   "position": "Member of the Board of Directors",
-   "instrument": "Precio Fishbone AB ser. B",
-   "value_sek": 49959.48,
-   "t": 1796980135.9452538
-  },
-  {
-   "issuer": "Micropos Medical AB (publ)",
-   "person": "Richard Birger Forsberg",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Micropos Medical / SE0002834507",
-   "value_sek": 30893.0,
-   "t": 1796980135.9452572
-  },
-  {
-   "issuer": "Micropos Medical AB (publ)",
-   "person": "Richard Birger Forsberg",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Micropos Medical / SE0002834507",
-   "value_sek": 20900.0,
-   "t": 1796980135.94526
-  },
-  {
-   "issuer": "Investor Aktiebolag",
-   "person": "Jacob Lund",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Investor AB ser. A",
-   "value_sek": 396860.0,
-   "t": 1796980135.9452624
-  },
-  {
-   "issuer": "Systemair Aktiebolag",
-   "person": "Patrik Nolåker",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Systemair AB",
-   "value_sek": 395000.0,
-   "t": 1796980139.1085734
-  },
-  {
    "issuer": "NFGAB",
    "person": "Ola Carlsson",
    "position": "Member of the Board of Directors",
