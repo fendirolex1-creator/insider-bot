@@ -538,25 +538,10 @@
   "Boho Group AB|Jörgen Cederholm|22/12/2026|acquisition|3368": 1798146610.5678747,
   "Boho Group AB|Jörgen Cederholm|22/12/2026|disposal|12500": 1798146610.5678892,
   "AcuCort AB|Ebba Cecilia Fåhraeus|22/12/2026|acquisition|210084": 1798149043.0098944,
-  "Avanza Bank Holding AB|Jesper Bonnivier|21/12/2026|disposal|400": 1798194107.2451835
+  "Avanza Bank Holding AB|Jesper Bonnivier|21/12/2026|disposal|400": 1798194107.2451835,
+  "Egetis Therapeutics AB (publ)|Henrik Krook|21/12/2026|disposal|459593": 1798209015.594662
  },
  "buys": [
-  {
-   "issuer": "Acuvi AB",
-   "person": "Nils Sjöholm",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Acuvi AB",
-   "value_sek": 97477.23999999999,
-   "t": 1796998592.790312
-  },
-  {
-   "issuer": "Flerie AB",
-   "person": "Eva Jenni Louise Nordborg",
-   "position": "Member of the Board of Directors",
-   "instrument": "Flerie AB",
-   "value_sek": 99998.40000000001,
-   "t": 1796998592.7903192
-  },
   {
    "issuer": "Powercell Sweden AB (publ)",
    "person": "Katarina Åkerlind Bonde",
