@@ -545,54 +545,6 @@
  },
  "buys": [
   {
-   "issuer": "Powercell Sweden AB (publ)",
-   "person": "Katarina Åkerlind Bonde",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Powercell Sweden AB",
-   "value_sek": 188000.0,
-   "t": 1797010326.5732143
-  },
-  {
-   "issuer": "Karnell Group AB",
-   "person": "Lars-Ola Lundkvist",
-   "position": "Member of the Board of Directors",
-   "instrument": "Karnell Group B",
-   "value_sek": 41400.0,
-   "t": 1797010326.5732217
-  },
-  {
-   "issuer": "Nordic Flanges Group AB (publ)",
-   "person": "Robert Svedberg",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Nordic Flanges Group AB",
-   "value_sek": 70609.799865,
-   "t": 1797010326.57323
-  },
-  {
-   "issuer": "Nordic Flanges Group AB (publ)",
-   "person": "Robert Svedberg",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Nordic Flanges Group AB",
-   "value_sek": 32400.0,
-   "t": 1797010326.5732334
-  },
-  {
-   "issuer": "Gentoo Media Inc",
-   "person": "Jonas Warrer",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Gentoo Media Inc",
-   "value_sek": 488980.0,
-   "t": 1797010326.5732362
-  },
-  {
-   "issuer": "Gentoo Media Inc",
-   "person": "Jonas Warrer",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Gentoo Media Inc",
-   "value_sek": 455080.0,
-   "t": 1797010328.461167
-  },
-  {
    "issuer": "BioInvent International AB",
    "person": "Kate Hermans",
    "position": "Member of the Board of Directors",
