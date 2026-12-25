@@ -545,14 +545,6 @@
  },
  "buys": [
   {
-   "issuer": "BioInvent International AB",
-   "person": "Kate Hermans",
-   "position": "Member of the Board of Directors",
-   "instrument": "BioInvent International AB / SE0015244520",
-   "value_sek": 500029.86,
-   "t": 1797015256.5464396
-  },
-  {
    "issuer": "Bure Equity AB",
    "person": "Sarah Mc Phee",
    "position": "Member of the Board of Directors",
