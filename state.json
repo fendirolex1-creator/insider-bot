@@ -552,14 +552,6 @@
  },
  "buys": [
   {
-   "issuer": "Transferator AB (publ)",
-   "person": "Fredrik Vojbacke",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Transferator B",
-   "value_sek": 5500.0,
-   "t": 1797082694.1941476
-  },
-  {
    "issuer": "Micropos Medical AB (publ)",
    "person": "Näset Rådmansö AB",
    "position": "Member of the Board of Directors",
