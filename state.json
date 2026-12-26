@@ -545,7 +545,10 @@
   "XMReality AB (publ)|Björn Persson|21/12/2026|disposal|1112755": 1798231863.1318433,
   "XMReality AB (publ)|Björn Persson|21/12/2026|acquisition|1112755": 1798231863.1318526,
   "Boho Group AB|Jörgen Cederholm|22/12/2026|disposal|25194": 1798237239.0852325,
-  "Vimian Group AB (publ)|Gabriel Fitzgerald|22/12/2026|acquisition|2191595": 1798258657.247597
+  "Vimian Group AB (publ)|Gabriel Fitzgerald|22/12/2026|acquisition|2191595": 1798258657.247597,
+  "Nyab AB|Daniel Wallström|23/12/2026|acquisition|6400": 1798271388.9467402,
+  "Freja eID Group AB|Pär-Ola Gustavsson|23/12/2026|acquisition|15000": 1798271388.9467504,
+  "Freja eID Group AB|Pär-Ola Gustavsson|23/12/2026|acquisition|2229": 1798271392.1414206
  },
  "buys": [
   {
@@ -2275,6 +2278,30 @@
    "instrument": "Vimian Group AB stamaktie",
    "value_sek": 96063526.15650001,
    "t": 1798258657.2476041
+  },
+  {
+   "issuer": "Nyab AB",
+   "person": "Daniel Wallström",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "NYAB AB",
+   "value_sek": 50176.0,
+   "t": 1798271388.9467475
+  },
+  {
+   "issuer": "Freja eID Group AB",
+   "person": "Pär-Ola Gustavsson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Freja eID Group AB",
+   "value_sek": 341850.0,
+   "t": 1798271388.9467533
+  },
+  {
+   "issuer": "Freja eID Group AB",
+   "person": "Pär-Ola Gustavsson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Freja eID Group AB",
+   "value_sek": 51267.0,
+   "t": 1798271392.1414297
   }
  ],
  "clusters": {
