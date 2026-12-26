@@ -552,14 +552,6 @@
  },
  "buys": [
   {
-   "issuer": "Bure Equity AB",
-   "person": "Sarah Mc Phee",
-   "position": "Member of the Board of Directors",
-   "instrument": "Bure Equity AB",
-   "value_sek": 613543.6,
-   "t": 1797063432.8111737
-  },
-  {
    "issuer": "Transferator AB (publ)",
    "person": "Fredrik Vojbacke",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
