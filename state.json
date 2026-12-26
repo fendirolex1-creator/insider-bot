@@ -544,7 +544,8 @@
   "Amido AB (publ)|Rikard Akhtarzand|23/12/2026|acquisition|10604": 1798215202.870477,
   "XMReality AB (publ)|Björn Persson|21/12/2026|disposal|1112755": 1798231863.1318433,
   "XMReality AB (publ)|Björn Persson|21/12/2026|acquisition|1112755": 1798231863.1318526,
-  "Boho Group AB|Jörgen Cederholm|22/12/2026|disposal|25194": 1798237239.0852325
+  "Boho Group AB|Jörgen Cederholm|22/12/2026|disposal|25194": 1798237239.0852325,
+  "Vimian Group AB (publ)|Gabriel Fitzgerald|22/12/2026|acquisition|2191595": 1798258657.247597
  },
  "buys": [
   {
@@ -2266,6 +2267,14 @@
    "instrument": "XMReality AB",
    "value_sek": 24258.059,
    "t": 1798231863.131856
+  },
+  {
+   "issuer": "Vimian Group AB (publ)",
+   "person": "Gabriel Fitzgerald",
+   "position": "Member of the Board of Directors",
+   "instrument": "Vimian Group AB stamaktie",
+   "value_sek": 96063526.15650001,
+   "t": 1798258657.2476041
   }
  ],
  "clusters": {
