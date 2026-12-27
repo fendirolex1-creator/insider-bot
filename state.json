@@ -553,14 +553,6 @@
  },
  "buys": [
   {
-   "issuer": "Micropos Medical AB (publ)",
-   "person": "Näset Rådmansö AB",
-   "position": "Member of the Board of Directors",
-   "instrument": "Micropos Medical",
-   "value_sek": 72753692.075,
-   "t": 1797167438.5841956
-  },
-  {
    "issuer": "Nordheim Capital AB (publ)",
    "person": "Lena Strauss",
    "position": "Chief Financial Officer (CFO)",
@@ -2290,7 +2282,6 @@
   }
  ],
  "clusters": {
-  "Micropos Medical AB (publ)": 1797167441.9539483,
   "Clas Ohlson Aktiebolag": 1797257375.48943,
   "Tången Industrikapital AB (publ)": 1797257375.8057766,
   "Nordheim Capital AB (publ)": 1797257376.109714,
