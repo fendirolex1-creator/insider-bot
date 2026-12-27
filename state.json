@@ -549,7 +549,8 @@
   "Nyab AB|Daniel Wallström|23/12/2026|acquisition|6400": 1798271388.9467402,
   "Freja eID Group AB|Pär-Ola Gustavsson|23/12/2026|acquisition|15000": 1798271388.9467504,
   "Freja eID Group AB|Pär-Ola Gustavsson|23/12/2026|acquisition|2229": 1798271392.1414206,
-  "Boho Group AB|Jörgen Cederholm|22/12/2026|disposal|12694": 1798330502.1487453
+  "Boho Group AB|Jörgen Cederholm|22/12/2026|disposal|12694": 1798330502.1487453,
+  "Mendus AB|Helen Tuvesson Andersson|25/12/2026|acquisition|15757": 1798391667.1988192
  },
  "buys": [
   {
@@ -2279,6 +2280,14 @@
    "instrument": "Freja eID Group AB",
    "value_sek": 51267.0,
    "t": 1798271392.1414297
+  },
+  {
+   "issuer": "Mendus AB",
+   "person": "Helen Tuvesson Andersson",
+   "position": "Member of the Board of Directors",
+   "instrument": "aktie",
+   "value_sek": 66560.7194,
+   "t": 1798391667.1988277
   }
  ],
  "clusters": {
