@@ -567,78 +567,6 @@
  },
  "buys": [
   {
-   "issuer": "Sonetel AB (publ)",
-   "person": "Tomas André",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Sonetel AB",
-   "value_sek": 45719.7966,
-   "t": 1797257363.7132697
-  },
-  {
-   "issuer": "Sonetel AB (publ)",
-   "person": "Tomas André",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Sonetel AB",
-   "value_sek": 6048.0,
-   "t": 1797257363.7132769
-  },
-  {
-   "issuer": "Clas Ohlson Aktiebolag",
-   "person": "Stefan Sjöstrand",
-   "position": "Member of the Board of Directors",
-   "instrument": "Clas Ohlson AB ser. B",
-   "value_sek": 199810.0,
-   "t": 1797257363.7132814
-  },
-  {
-   "issuer": "Tingsvalvet Fastighets AB (publ)",
-   "person": "Håkan Karlsson",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Tingsvalvet B",
-   "value_sek": 9550.0,
-   "t": 1797257363.7132843
-  },
-  {
-   "issuer": "Nordheim Capital AB (publ)",
-   "person": "Fredric Forsman",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Aktie, Nordheim Capital AB (publ)",
-   "value_sek": 430002.75,
-   "t": 1797257363.7132876
-  },
-  {
-   "issuer": "Lammhults Design Group AB",
-   "person": "Stina Nilimaa Wickström",
-   "position": "Member of the Board of Directors",
-   "instrument": "Lammhults Design Group AB ser. B",
-   "value_sek": 24795.0,
-   "t": 1797257366.5606215
-  },
-  {
-   "issuer": "Tången Industrikapital AB (publ)",
-   "person": "Per Skånberg",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "TANGEN B",
-   "value_sek": 499957.64999999997,
-   "t": 1797257366.560628
-  },
-  {
-   "issuer": "Avarda Bank AB (publ)",
-   "person": "Mikael Meomuttel",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Avarda Bank AB",
-   "value_sek": 944856.0,
-   "t": 1797257369.4350154
-  },
-  {
-   "issuer": "Avarda Bank AB (publ)",
-   "person": "Mikael Meomuttel",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Avarda Bank AB",
-   "value_sek": 452000.0,
-   "t": 1797257372.336905
-  },
-  {
    "issuer": "Aktiebolaget Electrolux",
    "person": "Karin Overbeck",
    "position": "Member of the Board of Directors",
@@ -2320,9 +2248,6 @@
   }
  ],
  "clusters": {
-  "Clas Ohlson Aktiebolag": 1797257375.48943,
-  "Tången Industrikapital AB (publ)": 1797257375.8057766,
-  "Nordheim Capital AB (publ)": 1797257376.109714,
   "Lagercrantz Group AB": 1797270569.4749732,
   "Lundin Mining Corporation": 1797285479.2206469,
   "BioInvent International AB": 1797353566.6673367,
