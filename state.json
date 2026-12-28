@@ -561,25 +561,10 @@
   "Attendo AB (publ)|Catarina Fagerholm|28/12/2026|disposal|5000": 1798455100.4024403,
   "Mangold AB|Per-Anders Tammerlöv|23/12/2026|acquisition|54": 1798455100.4024527,
   "NYAB AB|Johan Larsson|28/12/2026|acquisition|12000": 1798458260.7541938,
-  "Prostatype Genomics AB|Anders Lundberg|24/12/2026|exercise increase|2000000": 1798458260.7542067
+  "Prostatype Genomics AB|Anders Lundberg|24/12/2026|exercise increase|2000000": 1798458260.7542067,
+  "Mysafety Group AB|Christian Fricke|28/12/2026|acquisition|4000": 1798461270.943635
  },
  "buys": [
-  {
-   "issuer": "Image Systems AB",
-   "person": "Jörgen Hermansson",
-   "position": "Member of the Board of Directors",
-   "instrument": "Image Systems AB",
-   "value_sek": 47055.0,
-   "t": 1797249887.921362
-  },
-  {
-   "issuer": "EQT AB",
-   "person": "Marcus Wallenberg",
-   "position": "Member of the Board of Directors",
-   "instrument": "EQT AB",
-   "value_sek": 115247404.24,
-   "t": 1797249887.9213676
-  },
   {
    "issuer": "Sonetel AB (publ)",
    "person": "Tomas André",
@@ -2315,6 +2300,14 @@
    "instrument": "NYAB",
    "value_sek": 95520.0,
    "t": 1798458260.7542021
+  },
+  {
+   "issuer": "Mysafety Group AB",
+   "person": "Christian Fricke",
+   "position": "Other member of the company's administrative, management or supervisory body",
+   "instrument": "Safety B",
+   "value_sek": 74800.0,
+   "t": 1798461270.943643
   }
  ],
  "clusters": {
