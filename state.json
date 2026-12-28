@@ -557,57 +557,11 @@
   "Transferator AB (publ)|Fredrik Vojbacke|21/12/2026|acquisition|5000": 1798451807.3537936,
   "Transferator AB (publ)|Fredrik Vojbacke|23/12/2026|acquisition|67": 1798451807.3538146,
   "Transferator AB (publ)|Fredrik Vojbacke|23/12/2026|acquisition|7937": 1798451807.3538225,
-  "Paradox Interactive AB (publ)|Mattias Lilja|22/12/2026|acquisition|7517": 1798451807.3538299
+  "Paradox Interactive AB (publ)|Mattias Lilja|22/12/2026|acquisition|7517": 1798451807.3538299,
+  "Attendo AB (publ)|Catarina Fagerholm|28/12/2026|disposal|5000": 1798455100.4024403,
+  "Mangold AB|Per-Anders Tammerlöv|23/12/2026|acquisition|54": 1798455100.4024527
  },
  "buys": [
-  {
-   "issuer": "Investor Aktiebolag",
-   "person": "Jenny Ashman Haquinius",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Investor AB ser. A",
-   "value_sek": 999500.0,
-   "t": 1797242964.4643345
-  },
-  {
-   "issuer": "Bravida Holding AB",
-   "person": "Andreas Alsén",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Bravida Holding AB",
-   "value_sek": 956799.9999999999,
-   "t": 1797242966.4613807
-  },
-  {
-   "issuer": "Sveafastigheter AB",
-   "person": "Christer Nerlich",
-   "position": "Member of the Board of Directors",
-   "instrument": "B-aktie (SVEAF B)",
-   "value_sek": 369799.99999999994,
-   "t": 1797242969.2849467
-  },
-  {
-   "issuer": "Micropos Medical AB (publ)",
-   "person": "Richard Birger Forsberg",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Micropos Medical / SE0002834507",
-   "value_sek": 63304.34,
-   "t": 1797242972.0649083
-  },
-  {
-   "issuer": "MOMENT GROUP AB",
-   "person": "Leif West",
-   "position": "Member of the Board of Directors",
-   "instrument": "Moment Group AB",
-   "value_sek": 47037.1626,
-   "t": 1797242972.0649145
-  },
-  {
-   "issuer": "Safestate Group AB",
-   "person": "Mattias Kaneteg",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Safestate Group AB",
-   "value_sek": 34450830.0,
-   "t": 1797242972.064918
-  },
   {
    "issuer": "Image Systems AB",
    "person": "Jörgen Hermansson",
@@ -2343,6 +2297,14 @@
    "instrument": "Paradox Interactive AB",
    "value_sek": 999761.0,
    "t": 1798451807.3538334
+  },
+  {
+   "issuer": "Mangold AB",
+   "person": "Per-Anders Tammerlöv",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Mangold AB",
+   "value_sek": 61776.0,
+   "t": 1798455100.4024577
   }
  ],
  "clusters": {
