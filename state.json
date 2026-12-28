@@ -552,7 +552,12 @@
   "Boho Group AB|Jörgen Cederholm|22/12/2026|disposal|12694": 1798330502.1487453,
   "Mendus AB|Helen Tuvesson Andersson|25/12/2026|acquisition|15757": 1798391667.1988192,
   "Kinda Brave Entertainment Group AB|Alexander Benitez|22/12/2026|subscription|169515": 1798444082.6784546,
-  "Mendus AB|Dharminder Chahal|23/12/2026|acquisition|16423": 1798448219.295507
+  "Mendus AB|Dharminder Chahal|23/12/2026|acquisition|16423": 1798448219.295507,
+  "RVRC Group AB|Anders Wallstedt|23/12/2026|acquisition|8000": 1798451802.2634654,
+  "Transferator AB (publ)|Fredrik Vojbacke|21/12/2026|acquisition|5000": 1798451807.3537936,
+  "Transferator AB (publ)|Fredrik Vojbacke|23/12/2026|acquisition|67": 1798451807.3538146,
+  "Transferator AB (publ)|Fredrik Vojbacke|23/12/2026|acquisition|7937": 1798451807.3538225,
+  "Paradox Interactive AB (publ)|Mattias Lilja|22/12/2026|acquisition|7517": 1798451807.3538299
  },
  "buys": [
   {
@@ -2298,6 +2303,46 @@
    "instrument": "Mendus AB BTU",
    "value_sek": 69374.03659999999,
    "t": 1798448219.295515
+  },
+  {
+   "issuer": "RVRC Group AB",
+   "person": "Anders Wallstedt",
+   "position": "Other senior executive",
+   "instrument": "RVRC Holding AB",
+   "value_sek": 480000.0,
+   "t": 1798451802.2634757
+  },
+  {
+   "issuer": "Transferator AB (publ)",
+   "person": "Fredrik Vojbacke",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Transferator A",
+   "value_sek": 6550.0,
+   "t": 1798451807.3538084
+  },
+  {
+   "issuer": "Transferator AB (publ)",
+   "person": "Fredrik Vojbacke",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Transferator B",
+   "value_sek": 85.09,
+   "t": 1798451807.3538194
+  },
+  {
+   "issuer": "Transferator AB (publ)",
+   "person": "Fredrik Vojbacke",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Transferator A",
+   "value_sek": 10318.1,
+   "t": 1798451807.3538263
+  },
+  {
+   "issuer": "Paradox Interactive AB (publ)",
+   "person": "Mattias Lilja",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Paradox Interactive AB",
+   "value_sek": 999761.0,
+   "t": 1798451807.3538334
   }
  ],
  "clusters": {
@@ -2322,6 +2367,7 @@
   "TagMaster AB": 1798028081.2941978,
   "Gruvaktiebolaget Viscaria": 1798039225.9179926,
   "Investor Aktiebolag": 1798125836.4890058,
-  "Kinda Brave Entertainment Group AB": 1798444086.105331
+  "Kinda Brave Entertainment Group AB": 1798444086.105331,
+  "Paradox Interactive AB (publ)": 1798451810.910558
  }
 }
