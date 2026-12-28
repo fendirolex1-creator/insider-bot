@@ -551,7 +551,8 @@
   "Freja eID Group AB|Pär-Ola Gustavsson|23/12/2026|acquisition|2229": 1798271392.1414206,
   "Boho Group AB|Jörgen Cederholm|22/12/2026|disposal|12694": 1798330502.1487453,
   "Mendus AB|Helen Tuvesson Andersson|25/12/2026|acquisition|15757": 1798391667.1988192,
-  "Kinda Brave Entertainment Group AB|Alexander Benitez|22/12/2026|subscription|169515": 1798444082.6784546
+  "Kinda Brave Entertainment Group AB|Alexander Benitez|22/12/2026|subscription|169515": 1798444082.6784546,
+  "Mendus AB|Dharminder Chahal|23/12/2026|acquisition|16423": 1798448219.295507
  },
  "buys": [
   {
@@ -2289,6 +2290,14 @@
    "instrument": "BRAVE",
    "value_sek": 457690.50000000006,
    "t": 1798444082.6784635
+  },
+  {
+   "issuer": "Mendus AB",
+   "person": "Dharminder Chahal",
+   "position": "Member of the Board of Directors",
+   "instrument": "Mendus AB BTU",
+   "value_sek": 69374.03659999999,
+   "t": 1798448219.295515
   }
  ],
  "clusters": {
