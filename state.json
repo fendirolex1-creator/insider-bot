@@ -568,14 +568,6 @@
  },
  "buys": [
   {
-   "issuer": "Lundin Mining Corporation",
-   "person": "Adam Lundin",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Lundin Mining Corporation",
-   "value_sek": 18216361.828,
-   "t": 1797285475.9868743
-  },
-  {
    "issuer": "Bergman & Beving Aktiebolag",
    "person": "Magnus Söderlind",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
@@ -2145,7 +2137,6 @@
   }
  ],
  "clusters": {
-  "Lundin Mining Corporation": 1797285479.2206469,
   "BioInvent International AB": 1797353566.6673367,
   "Bergman & Beving Aktiebolag": 1797353569.6309888,
   "Skanska AB": 1797411118.1098495,
