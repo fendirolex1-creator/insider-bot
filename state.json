@@ -569,62 +569,6 @@
  "buys": [
   {
    "issuer": "Lagercrantz Group AB",
-   "person": "Patrik Klerck",
-   "position": "Other senior executive",
-   "instrument": "Lagercrantz Group AB ser A",
-   "value_sek": 1139073.5,
-   "t": 1797270564.2468286
-  },
-  {
-   "issuer": "Lagercrantz Group AB",
-   "person": "Nils Martin Sirvell",
-   "position": "Other senior executive",
-   "instrument": "Lagercrantz Group AB ser A",
-   "value_sek": 1139073.5,
-   "t": 1797270567.4734058
-  },
-  {
-   "issuer": "Saniona AB",
-   "person": "Carrie Cook",
-   "position": "Other senior executive",
-   "instrument": "Saniona AB",
-   "value_sek": 108403.59999999999,
-   "t": 1797270567.7984774
-  },
-  {
-   "issuer": "Lagercrantz Group AB",
-   "person": "Lars Andreas Heder",
-   "position": "Other senior executive",
-   "instrument": "Lagercrantz Group AB ser A",
-   "value_sek": 2278147.0,
-   "t": 1797270567.7984817
-  },
-  {
-   "issuer": "Lagercrantz Group AB",
-   "person": "Daniel Andersson",
-   "position": "Other senior executive",
-   "instrument": "Lagercrantz Group AB ser A",
-   "value_sek": 1139073.5,
-   "t": 1797270568.1090777
-  },
-  {
-   "issuer": "Lagercrantz Group AB",
-   "person": "Magnus Nilsson",
-   "position": "Other senior executive",
-   "instrument": "Aktie",
-   "value_sek": 2278147.0,
-   "t": 1797270568.4242814
-  },
-  {
-   "issuer": "Lagercrantz Group AB",
-   "person": "Jörgen Wigh",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Lagercrantz Group AB ser A",
-   "value_sek": 9112588.0,
-   "t": 1797270568.8089802
-  },
-  {
-   "issuer": "Lagercrantz Group AB",
    "person": "Karin Mellegård Djärf",
    "position": "Chief Financial Officer (CFO)",
    "instrument": "Lagercrantz Group AB ser A",
@@ -2225,7 +2169,6 @@
   }
  ],
  "clusters": {
-  "Lagercrantz Group AB": 1797270569.4749732,
   "Lundin Mining Corporation": 1797285479.2206469,
   "BioInvent International AB": 1797353566.6673367,
   "Bergman & Beving Aktiebolag": 1797353569.6309888,
