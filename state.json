@@ -567,30 +567,6 @@
  },
  "buys": [
   {
-   "issuer": "Aktiebolaget Electrolux",
-   "person": "Karin Overbeck",
-   "position": "Member of the Board of Directors",
-   "instrument": "Electrolux, AB ser. B",
-   "value_sek": 403307.30000000005,
-   "t": 1797264183.877478
-  },
-  {
-   "issuer": "Fragbite Group AB (publ)",
-   "person": "Daniel Pereaux",
-   "position": "Other senior executive",
-   "instrument": "Fragbite Group AB",
-   "value_sek": 127.30999999999999,
-   "t": 1797264186.6865094
-  },
-  {
-   "issuer": "VAXXA AB",
-   "person": "Per Örtenholm Hägerö",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Vaxxa",
-   "value_sek": 24200.0,
-   "t": 1797264186.6865146
-  },
-  {
    "issuer": "Lagercrantz Group AB",
    "person": "Patrik Klerck",
    "position": "Other senior executive",
