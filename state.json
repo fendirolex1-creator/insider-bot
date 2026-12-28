@@ -550,17 +550,10 @@
   "Freja eID Group AB|Pär-Ola Gustavsson|23/12/2026|acquisition|15000": 1798271388.9467504,
   "Freja eID Group AB|Pär-Ola Gustavsson|23/12/2026|acquisition|2229": 1798271392.1414206,
   "Boho Group AB|Jörgen Cederholm|22/12/2026|disposal|12694": 1798330502.1487453,
-  "Mendus AB|Helen Tuvesson Andersson|25/12/2026|acquisition|15757": 1798391667.1988192
+  "Mendus AB|Helen Tuvesson Andersson|25/12/2026|acquisition|15757": 1798391667.1988192,
+  "Kinda Brave Entertainment Group AB|Alexander Benitez|22/12/2026|subscription|169515": 1798444082.6784546
  },
  "buys": [
-  {
-   "issuer": "Nordheim Capital AB (publ)",
-   "person": "Lena Strauss",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Nordheim Capital AB (publ)",
-   "value_sek": 430002.75,
-   "t": 1797234098.5435348
-  },
   {
    "issuer": "Investor Aktiebolag",
    "person": "Jenny Ashman Haquinius",
@@ -2288,6 +2281,14 @@
    "instrument": "aktie",
    "value_sek": 66560.7194,
    "t": 1798391667.1988277
+  },
+  {
+   "issuer": "Kinda Brave Entertainment Group AB",
+   "person": "Alexander Benitez",
+   "position": "Other senior executive",
+   "instrument": "BRAVE",
+   "value_sek": 457690.50000000006,
+   "t": 1798444082.6784635
   }
  ],
  "clusters": {
@@ -2311,6 +2312,7 @@
   "Nanologica AB (publ)": 1798019213.8985894,
   "TagMaster AB": 1798028081.2941978,
   "Gruvaktiebolaget Viscaria": 1798039225.9179926,
-  "Investor Aktiebolag": 1798125836.4890058
+  "Investor Aktiebolag": 1798125836.4890058,
+  "Kinda Brave Entertainment Group AB": 1798444086.105331
  }
 }
