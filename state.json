@@ -568,30 +568,6 @@
  },
  "buys": [
   {
-   "issuer": "Lagercrantz Group AB",
-   "person": "Karin Mellegård Djärf",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Lagercrantz Group AB ser A",
-   "value_sek": 1139073.5,
-   "t": 1797276048.7276921
-  },
-  {
-   "issuer": "Webrock Ventures AB",
-   "person": "Christian Manhusen",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Webrock Ventures AB aktie",
-   "value_sek": 750000.0,
-   "t": 1797276051.251387
-  },
-  {
-   "issuer": "Lagercrantz Group AB",
-   "person": "Jonas Ahlberg",
-   "position": "Deputy CEO/Deputy Managing Director",
-   "instrument": "Lagercrantz Group AB ser A",
-   "value_sek": 5695367.5,
-   "t": 1797276054.2883127
-  },
-  {
    "issuer": "Lundin Mining Corporation",
    "person": "Adam Lundin",
    "position": "Chairman of the Board of Directors",
