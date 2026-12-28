@@ -559,7 +559,9 @@
   "Transferator AB (publ)|Fredrik Vojbacke|23/12/2026|acquisition|7937": 1798451807.3538225,
   "Paradox Interactive AB (publ)|Mattias Lilja|22/12/2026|acquisition|7517": 1798451807.3538299,
   "Attendo AB (publ)|Catarina Fagerholm|28/12/2026|disposal|5000": 1798455100.4024403,
-  "Mangold AB|Per-Anders Tammerlöv|23/12/2026|acquisition|54": 1798455100.4024527
+  "Mangold AB|Per-Anders Tammerlöv|23/12/2026|acquisition|54": 1798455100.4024527,
+  "NYAB AB|Johan Larsson|28/12/2026|acquisition|12000": 1798458260.7541938,
+  "Prostatype Genomics AB|Anders Lundberg|24/12/2026|exercise increase|2000000": 1798458260.7542067
  },
  "buys": [
   {
@@ -2305,6 +2307,14 @@
    "instrument": "Mangold AB",
    "value_sek": 61776.0,
    "t": 1798455100.4024577
+  },
+  {
+   "issuer": "NYAB AB",
+   "person": "Johan Larsson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "NYAB",
+   "value_sek": 95520.0,
+   "t": 1798458260.7542021
   }
  ],
  "clusters": {
