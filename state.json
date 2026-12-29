@@ -575,46 +575,6 @@
  },
  "buys": [
   {
-   "issuer": "Hanza AB",
-   "person": "Georg Weber",
-   "position": "Member of the Board of Directors",
-   "instrument": "HANZA",
-   "value_sek": 237470.4,
-   "t": 1797334655.8313866
-  },
-  {
-   "issuer": "Nordisk Bergteknik AB (publ)",
-   "person": "Göran Näsholm",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Nordisk Bergteknik AB ser. B",
-   "value_sek": 87511.1,
-   "t": 1797334655.8313925
-  },
-  {
-   "issuer": "Orexo AB",
-   "person": "Friedrich von Bohlen",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Orexo AB",
-   "value_sek": 201000.0,
-   "t": 1797334655.8313954
-  },
-  {
-   "issuer": "Nordheim Capital AB (publ)",
-   "person": "Björn Germer",
-   "position": "Member of the Board of Directors",
-   "instrument": "Nordheim Capital AB (publ)",
-   "value_sek": 130517.85,
-   "t": 1797334655.831399
-  },
-  {
-   "issuer": "Heba Fastighets AB",
-   "person": "Johan Vogel",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Heba Fastighets AB Serie B",
-   "value_sek": 13732476.2586,
-   "t": 1797334655.8314006
-  },
-  {
    "issuer": "Corem Property Group AB",
    "person": "Rutger Arnhult",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
