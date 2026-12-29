@@ -567,7 +567,9 @@
   "Medicover AB|Fredrik Rågmark|22/12/2026|disposal|170000": 1798478956.55078,
   "Sweden BuyersClub AB|Emil Henriksson|28/12/2026|acquisition|4000": 1798534320.2444277,
   "TagMaster AB|Gert Sviberg|23/12/2026|acquisition|410173": 1798534320.2444394,
-  "Cynca Nordic AB|Anders Rosenqvist|28/12/2026|acquisition|30000": 1798534322.6012437
+  "Cynca Nordic AB|Anders Rosenqvist|28/12/2026|acquisition|30000": 1798534322.6012437,
+  "Done.ai Group AB|Philip Gunnarsson|29/12/2026|internal transaction – disposal|35000": 1798537704.8022318,
+  "Done.ai Group AB|Philip Gunnarsson|29/12/2026|internal transaction – acquisition|35000": 1798537704.8022432
  },
  "buys": [
   {
@@ -2145,6 +2147,14 @@
    "instrument": "Vestum AB",
    "value_sek": 1159146.0,
    "t": 1798534322.601254
+  },
+  {
+   "issuer": "Done.ai Group AB",
+   "person": "Philip Gunnarsson",
+   "position": "Chief Financial Officer (CFO)",
+   "instrument": "Done.ai Group AB",
+   "value_sek": 178500.0,
+   "t": 1798537704.8022466
   }
  ],
  "clusters": {
