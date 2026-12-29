@@ -571,7 +571,8 @@
   "Done.ai Group AB|Philip Gunnarsson|29/12/2026|internal transaction – disposal|35000": 1798537704.8022318,
   "Done.ai Group AB|Philip Gunnarsson|29/12/2026|internal transaction – acquisition|35000": 1798537704.8022432,
   "Skolon AB|Per-Anders Johansson|28/12/2026|acquisition|2750": 1798541178.41261,
-  "Egetis Therapeutics AB (publ)|Karl Hård af Segerstad|21/12/2026|disposal|297073": 1798541178.412627
+  "Egetis Therapeutics AB (publ)|Karl Hård af Segerstad|21/12/2026|disposal|297073": 1798541178.412627,
+  "NYAB AB|Johan Larsson|29/12/2026|acquisition|11000": 1798551905.4261446
  },
  "buys": [
   {
@@ -2101,6 +2102,14 @@
    "instrument": "Skolon AB",
    "value_sek": 71225.0,
    "t": 1798541178.412621
+  },
+  {
+   "issuer": "NYAB AB",
+   "person": "Johan Larsson",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "NYAB",
+   "value_sek": 89210.0,
+   "t": 1798551905.426152
   }
  ],
  "clusters": {
