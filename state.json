@@ -582,7 +582,9 @@
   "Fagerhult Group AB|Jan Svensson|28/12/2026|acquisition|10321": 1798565330.0566494,
   "Alpcot Holding AB ser. B|Björn Bringes|29/12/2026|acquisition|3833714": 1798568040.3278694,
   "Vimian Group AB (publ)|Gabriel Fitzgerald|22/12/2026|disposal|54755959": 1798575322.5622354,
-  "Lyckegård Group AB|Dan Åsberg|29/12/2026|acquisition|40000": 1798575325.5400872
+  "Lyckegård Group AB|Dan Åsberg|29/12/2026|acquisition|40000": 1798575325.5400872,
+  "Nodebis Applications AB (publ)|Lars Save|29/12/2026|acquisition|28685": 1798578874.1467028,
+  "Nodebis Applications AB (publ)|Lars Save|29/12/2026|disposal|28685": 1798578877.119565
  },
  "buys": [
   {
@@ -2056,6 +2058,14 @@
    "instrument": "Lyckegård Group AB",
    "value_sek": 101199.99999999999,
    "t": 1798575325.5400977
+  },
+  {
+   "issuer": "Nodebis Applications AB (publ)",
+   "person": "Lars Save",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nodebis Applications",
+   "value_sek": 688440.0,
+   "t": 1798578874.1467109
   }
  ],
  "clusters": {
