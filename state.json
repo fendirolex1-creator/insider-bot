@@ -577,89 +577,11 @@
   "Alpcot Holding AB ser. B|Björn Bringes|29/12/2026|disposal|3833714": 1798558309.35542,
   "Vimian Group AB (publ)|Gabriel Fitzgerald|22/12/2026|acquisition|54755959": 1798558311.4650967,
   "NYAB|Johan Nilsson|29/12/2026|acquisition|13282": 1798561835.4775386,
-  "Zoomability Int AB (publ)|Mathias Lewén|29/12/2026|acquisition|20000": 1798561835.4775507
+  "Zoomability Int AB (publ)|Mathias Lewén|29/12/2026|acquisition|20000": 1798561835.4775507,
+  "Vaccinium Holding ApS|Karl Kristian Bergman Jensen|28/12/2026|disposal|5282": 1798565330.056638,
+  "Fagerhult Group AB|Jan Svensson|28/12/2026|acquisition|10321": 1798565330.0566494
  },
  "buys": [
-  {
-   "issuer": "Arbona AB",
-   "person": "Håkan Blomdahl",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Arbona A",
-   "value_sek": 28166.985,
-   "t": 1797353554.0834358
-  },
-  {
-   "issuer": "BioInvent International AB",
-   "person": "Bernd Seizinger",
-   "position": "Member of the Board of Directors",
-   "instrument": "BioInvent International AB",
-   "value_sek": 67200.0,
-   "t": 1797353554.0834422
-  },
-  {
-   "issuer": "Gentoo Media Inc",
-   "person": "Jonas Warrer",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Gentoo Media Inc",
-   "value_sek": 438150.0,
-   "t": 1797353554.083446
-  },
-  {
-   "issuer": "Lagercrantz Group AB",
-   "person": "Fredrik Börjesson",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Lagercrantz Group AB ser B",
-   "value_sek": 35325.0,
-   "t": 1797353557.1186385
-  },
-  {
-   "issuer": "Addtech AB",
-   "person": "Fredrik Börjesson",
-   "position": "Member of the Board of Directors",
-   "instrument": "Addtech AB ser. B",
-   "value_sek": 33770.0,
-   "t": 1797353557.1186445
-  },
-  {
-   "issuer": "Lundin Mining Corporation",
-   "person": "Adam Lundin",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Lundin Mining Corporation",
-   "value_sek": 21553593.48125,
-   "t": 1797353557.118648
-  },
-  {
-   "issuer": "Saniona AB",
-   "person": "Carrie Cook",
-   "position": "Other senior executive",
-   "instrument": "Saniona AB",
-   "value_sek": 68080.0,
-   "t": 1797353560.109982
-  },
-  {
-   "issuer": "Bergman & Beving Aktiebolag",
-   "person": "Fredrik Börjesson",
-   "position": "Member of the Board of Directors",
-   "instrument": "Bergman & Beving AB ser. B",
-   "value_sek": 34931.0,
-   "t": 1797353560.1099877
-  },
-  {
-   "issuer": "keo capital ab",
-   "person": "Halvard Idland",
-   "position": "Member of the Board of Directors",
-   "instrument": "Maha Energy AB",
-   "value_sek": 48626513.19,
-   "t": 1797353560.1099932
-  },
-  {
-   "issuer": "keo capital ab",
-   "person": "Halvard Idland",
-   "position": "Member of the Board of Directors",
-   "instrument": "Maha Energy AB",
-   "value_sek": 441000.0,
-   "t": 1797353563.0395327
-  },
   {
    "issuer": "Coegin Pharma AB",
    "person": "Lars Rasmussen",
@@ -2115,11 +2037,17 @@
    "instrument": "Zoomability",
    "value_sek": 22799.999999999996,
    "t": 1798561835.4775531
+  },
+  {
+   "issuer": "Fagerhult Group AB",
+   "person": "Jan Svensson",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Fagerhult ser B",
+   "value_sek": 113324.58,
+   "t": 1798565330.056652
   }
  ],
  "clusters": {
-  "BioInvent International AB": 1797353566.6673367,
-  "Bergman & Beving Aktiebolag": 1797353569.6309888,
   "Skanska AB": 1797411118.1098495,
   "Mofast AB (Publ)": 1797458119.4459636,
   "Careium AB (publ)": 1797515585.4825535,
