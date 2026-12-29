@@ -572,7 +572,8 @@
   "Done.ai Group AB|Philip Gunnarsson|29/12/2026|internal transaction – acquisition|35000": 1798537704.8022432,
   "Skolon AB|Per-Anders Johansson|28/12/2026|acquisition|2750": 1798541178.41261,
   "Egetis Therapeutics AB (publ)|Karl Hård af Segerstad|21/12/2026|disposal|297073": 1798541178.412627,
-  "NYAB AB|Johan Larsson|29/12/2026|acquisition|11000": 1798551905.4261446
+  "NYAB AB|Johan Larsson|29/12/2026|acquisition|11000": 1798551905.4261446,
+  "SinterCast AB|Ian Kershaw|28/12/2026|acquisition|2000": 1798554702.698125
  },
  "buys": [
   {
@@ -2110,6 +2111,14 @@
    "instrument": "NYAB",
    "value_sek": 89210.0,
    "t": 1798551905.426152
+  },
+  {
+   "issuer": "SinterCast AB",
+   "person": "Ian Kershaw",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "SinterCast AB",
+   "value_sek": 19344.0,
+   "t": 1798554702.698136
   }
  ],
  "clusters": {
