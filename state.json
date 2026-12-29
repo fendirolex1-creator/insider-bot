@@ -573,41 +573,11 @@
   "Skolon AB|Per-Anders Johansson|28/12/2026|acquisition|2750": 1798541178.41261,
   "Egetis Therapeutics AB (publ)|Karl Hård af Segerstad|21/12/2026|disposal|297073": 1798541178.412627,
   "NYAB AB|Johan Larsson|29/12/2026|acquisition|11000": 1798551905.4261446,
-  "SinterCast AB|Ian Kershaw|28/12/2026|acquisition|2000": 1798554702.698125
+  "SinterCast AB|Ian Kershaw|28/12/2026|acquisition|2000": 1798554702.698125,
+  "Alpcot Holding AB ser. B|Björn Bringes|29/12/2026|disposal|3833714": 1798558309.35542,
+  "Vimian Group AB (publ)|Gabriel Fitzgerald|22/12/2026|acquisition|54755959": 1798558311.4650967
  },
  "buys": [
-  {
-   "issuer": "Corem Property Group AB",
-   "person": "Rutger Arnhult",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Corem Property Group AB ser. B",
-   "value_sek": 13147015.2508,
-   "t": 1797346956.9531653
-  },
-  {
-   "issuer": "Moberg Pharma AB (publ)",
-   "person": "Lars Johansson",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Moberg Pharma AB",
-   "value_sek": 88500.0,
-   "t": 1797346959.9271526
-  },
-  {
-   "issuer": "Corem Property Group AB",
-   "person": "Rutger Arnhult",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Corem Property Group AB ser. B",
-   "value_sek": 58609.984,
-   "t": 1797346959.9271584
-  },
-  {
-   "issuer": "Keo Capital AB",
-   "person": "Halvard Idland",
-   "position": "Member of the Board of Directors",
-   "instrument": "Maha Energy AB",
-   "value_sek": 9729072.99,
-   "t": 1797346960.359999
-  },
   {
    "issuer": "Arbona AB",
    "person": "Håkan Blomdahl",
@@ -2119,6 +2089,14 @@
    "instrument": "SinterCast AB",
    "value_sek": 19344.0,
    "t": 1798554702.698136
+  },
+  {
+   "issuer": "Vimian Group AB (publ)",
+   "person": "Gabriel Fitzgerald",
+   "position": "Member of the Board of Directors",
+   "instrument": "Vimian Group AB stamaktie",
+   "value_sek": 2401048802.15,
+   "t": 1798558311.4651082
   }
  ],
  "clusters": {
@@ -2140,6 +2118,7 @@
   "Investor Aktiebolag": 1798125836.4890058,
   "Kinda Brave Entertainment Group AB": 1798444086.105331,
   "Paradox Interactive AB (publ)": 1798451810.910558,
-  "Lagercrantz Group AB": 1798485243.4946039
+  "Lagercrantz Group AB": 1798485243.4946039,
+  "SinterCast AB": 1798558317.2546456
  }
 }
