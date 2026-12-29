@@ -575,7 +575,9 @@
   "NYAB AB|Johan Larsson|29/12/2026|acquisition|11000": 1798551905.4261446,
   "SinterCast AB|Ian Kershaw|28/12/2026|acquisition|2000": 1798554702.698125,
   "Alpcot Holding AB ser. B|Björn Bringes|29/12/2026|disposal|3833714": 1798558309.35542,
-  "Vimian Group AB (publ)|Gabriel Fitzgerald|22/12/2026|acquisition|54755959": 1798558311.4650967
+  "Vimian Group AB (publ)|Gabriel Fitzgerald|22/12/2026|acquisition|54755959": 1798558311.4650967,
+  "NYAB|Johan Nilsson|29/12/2026|acquisition|13282": 1798561835.4775386,
+  "Zoomability Int AB (publ)|Mathias Lewén|29/12/2026|acquisition|20000": 1798561835.4775507
  },
  "buys": [
   {
@@ -2097,6 +2099,22 @@
    "instrument": "Vimian Group AB stamaktie",
    "value_sek": 2401048802.15,
    "t": 1798558311.4651082
+  },
+  {
+   "issuer": "NYAB",
+   "person": "Johan Nilsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "NYAB",
+   "value_sek": 108115.48000000001,
+   "t": 1798561835.4775472
+  },
+  {
+   "issuer": "Zoomability Int AB (publ)",
+   "person": "Mathias Lewén",
+   "position": "Member of the Board of Directors",
+   "instrument": "Zoomability",
+   "value_sek": 22799.999999999996,
+   "t": 1798561835.4775531
   }
  ],
  "clusters": {
