@@ -579,7 +579,8 @@
   "NYAB|Johan Nilsson|29/12/2026|acquisition|13282": 1798561835.4775386,
   "Zoomability Int AB (publ)|Mathias Lewén|29/12/2026|acquisition|20000": 1798561835.4775507,
   "Vaccinium Holding ApS|Karl Kristian Bergman Jensen|28/12/2026|disposal|5282": 1798565330.056638,
-  "Fagerhult Group AB|Jan Svensson|28/12/2026|acquisition|10321": 1798565330.0566494
+  "Fagerhult Group AB|Jan Svensson|28/12/2026|acquisition|10321": 1798565330.0566494,
+  "Alpcot Holding AB ser. B|Björn Bringes|29/12/2026|acquisition|3833714": 1798568040.3278694
  },
  "buys": [
   {
@@ -2045,6 +2046,14 @@
    "instrument": "Fagerhult ser B",
    "value_sek": 113324.58,
    "t": 1798565330.056652
+  },
+  {
+   "issuer": "Alpcot Holding AB ser. B",
+   "person": "Björn Bringes",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Alpcot Holding AB ser. B",
+   "value_sek": 5367199.6,
+   "t": 1798568040.327877
   }
  ],
  "clusters": {
@@ -2065,6 +2074,7 @@
   "Kinda Brave Entertainment Group AB": 1798444086.105331,
   "Paradox Interactive AB (publ)": 1798451810.910558,
   "Lagercrantz Group AB": 1798485243.4946039,
-  "SinterCast AB": 1798558317.2546456
+  "SinterCast AB": 1798558317.2546456,
+  "BioInvent International AB": 1798568045.974207
  }
 }
