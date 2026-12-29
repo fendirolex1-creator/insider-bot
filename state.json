@@ -569,33 +569,11 @@
   "TagMaster AB|Gert Sviberg|23/12/2026|acquisition|410173": 1798534320.2444394,
   "Cynca Nordic AB|Anders Rosenqvist|28/12/2026|acquisition|30000": 1798534322.6012437,
   "Done.ai Group AB|Philip Gunnarsson|29/12/2026|internal transaction – disposal|35000": 1798537704.8022318,
-  "Done.ai Group AB|Philip Gunnarsson|29/12/2026|internal transaction – acquisition|35000": 1798537704.8022432
+  "Done.ai Group AB|Philip Gunnarsson|29/12/2026|internal transaction – acquisition|35000": 1798537704.8022432,
+  "Skolon AB|Per-Anders Johansson|28/12/2026|acquisition|2750": 1798541178.41261,
+  "Egetis Therapeutics AB (publ)|Karl Hård af Segerstad|21/12/2026|disposal|297073": 1798541178.412627
  },
  "buys": [
-  {
-   "issuer": "Gentoo Media Inc",
-   "person": "Jonas Warrer",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Gentoo Media Inc",
-   "value_sek": 164799.0,
-   "t": 1797328559.7259634
-  },
-  {
-   "issuer": "Gentoo Media Inc",
-   "person": "Jonas Warrer",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Gentoo Media Inc",
-   "value_sek": 292110.0,
-   "t": 1797328559.7259703
-  },
-  {
-   "issuer": "Lundin Mining Corporation",
-   "person": "Adam Lundin",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Lundin Mining Corporation",
-   "value_sek": 3651623.4025,
-   "t": 1797328562.7582042
-  },
   {
    "issuer": "Hanza AB",
    "person": "Georg Weber",
@@ -2155,6 +2133,14 @@
    "instrument": "Done.ai Group AB",
    "value_sek": 178500.0,
    "t": 1798537704.8022466
+  },
+  {
+   "issuer": "Skolon AB",
+   "person": "Per-Anders Johansson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Skolon AB",
+   "value_sek": 71225.0,
+   "t": 1798541178.412621
   }
  ],
  "clusters": {
