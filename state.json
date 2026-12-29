@@ -580,17 +580,11 @@
   "Zoomability Int AB (publ)|Mathias Lewén|29/12/2026|acquisition|20000": 1798561835.4775507,
   "Vaccinium Holding ApS|Karl Kristian Bergman Jensen|28/12/2026|disposal|5282": 1798565330.056638,
   "Fagerhult Group AB|Jan Svensson|28/12/2026|acquisition|10321": 1798565330.0566494,
-  "Alpcot Holding AB ser. B|Björn Bringes|29/12/2026|acquisition|3833714": 1798568040.3278694
+  "Alpcot Holding AB ser. B|Björn Bringes|29/12/2026|acquisition|3833714": 1798568040.3278694,
+  "Vimian Group AB (publ)|Gabriel Fitzgerald|22/12/2026|disposal|54755959": 1798575322.5622354,
+  "Lyckegård Group AB|Dan Åsberg|29/12/2026|acquisition|40000": 1798575325.5400872
  },
  "buys": [
-  {
-   "issuer": "Coegin Pharma AB",
-   "person": "Lars Rasmussen",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Coegin Pharma AB share",
-   "value_sek": 17929.13,
-   "t": 1797364609.5218918
-  },
   {
    "issuer": "Investor Aktiebolag",
    "person": "Thomas Kidane",
@@ -2054,6 +2048,14 @@
    "instrument": "Alpcot Holding AB ser. B",
    "value_sek": 5367199.6,
    "t": 1798568040.327877
+  },
+  {
+   "issuer": "Lyckegård Group AB",
+   "person": "Dan Åsberg",
+   "position": "Member of the Board of Directors",
+   "instrument": "Lyckegård Group AB",
+   "value_sek": 101199.99999999999,
+   "t": 1798575325.5400977
   }
  ],
  "clusters": {
