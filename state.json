@@ -593,22 +593,6 @@
  },
  "buys": [
   {
-   "issuer": "CANTARGIA AB",
-   "person": "Patrik Renblad",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Cantargia AB",
-   "value_sek": 61640.201,
-   "t": 1797414474.7064645
-  },
-  {
-   "issuer": "Enity Holding AB (Publ)",
-   "person": "Björn Lander",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Enity Holding AB (Publ)",
-   "value_sek": 879564.7,
-   "t": 1797414474.7064788
-  },
-  {
    "issuer": "NCC AB",
    "person": "Johan Lindqvist",
    "position": "Other member of the company's administrative, management or supervisory body",
