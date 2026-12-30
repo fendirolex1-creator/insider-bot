@@ -588,17 +588,10 @@
   "Stillfront Group AB (publ)|Anders Tobias Joakim Julén|28/12/2026|acquisition|13122": 1798583702.7696564,
   "Northern CapSek Ventures AB|Lennart Bergström|23/12/2026|acquisition|3705": 1798593446.2750208,
   "Skolon AB|Per-Anders Johansson|29/12/2026|acquisition|1867": 1798616586.5250275,
-  "Scandi Standard AB (publ)|Sebastian Backlund|29/12/2026|acquisition|7252": 1798616586.5250392
+  "Scandi Standard AB (publ)|Sebastian Backlund|29/12/2026|acquisition|7252": 1798616586.5250392,
+  "EatGood Sweden AB|Företagsfinansiering Fyrstad Aktiebolag|29/12/2026|subscription|10201750": 1798619917.7296784
  },
  "buys": [
-  {
-   "issuer": "Nanologica AB (publ)",
-   "person": "Thomas Eldered",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Nanologica AB",
-   "value_sek": 3499999.4400000004,
-   "t": 1797407629.7892597
-  },
   {
    "issuer": "Skanska AB",
    "person": "Hans Reinholdsson",
@@ -2030,6 +2023,14 @@
    "instrument": "Scandi Standard AB",
    "value_sek": 1226121.4266000001,
    "t": 1798616586.525042
+  },
+  {
+   "issuer": "EatGood Sweden AB",
+   "person": "Företagsfinansiering Fyrstad Aktiebolag",
+   "position": "Member of the Board of Directors",
+   "instrument": "EatGood",
+   "value_sek": 1020175.0,
+   "t": 1798619917.7296872
   }
  ],
  "clusters": {
