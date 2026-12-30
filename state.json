@@ -602,30 +602,6 @@
  },
  "buys": [
   {
-   "issuer": "Prolight Diagnostics AB",
-   "person": "Tobias Volker",
-   "position": "Member of the Board of Directors",
-   "instrument": "Prolight Diagnostics",
-   "value_sek": 116830.00000000001,
-   "t": 1797434777.8234155
-  },
-  {
-   "issuer": "Sweden BuyersClub AB",
-   "person": "Emil Henriksson",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Sweden BuyersClub AB",
-   "value_sek": 23380.0,
-   "t": 1797434777.823424
-  },
-  {
-   "issuer": "Acuvi AB",
-   "person": "Jens Lagergren",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Acuvi AB",
-   "value_sek": 25750.0,
-   "t": 1797434777.8234286
-  },
-  {
    "issuer": "Emittentens LEI-kod",
    "person": "Lars-Ola Lundkvist",
    "position": "Member of the Board of Directors",
