@@ -599,17 +599,10 @@
   "Gullberg & Jansson AB (publ)|Fredrik Boo|28/12/2026|acquisition|9237": 1798639993.3360114,
   "Greater Than AB|Mathias Svensson|30/12/2026|acquisition|20000": 1798639993.3360167,
   "InCoax Networks AB|Tobias Lennér|30/12/2026|disposal|293368": 1798643165.233124,
-  "Ranplan Group AB|Per Lindberg|30/12/2026|acquisition|14601": 1798649261.3461032
+  "Ranplan Group AB|Per Lindberg|30/12/2026|acquisition|14601": 1798649261.3461032,
+  "Qlife AB|Flemming Pedersen|30/12/2026|subscription|537634": 1798652358.5730786
  },
  "buys": [
-  {
-   "issuer": "Tele2 AB",
-   "person": "Thomas Reynaud",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Tele2 AB ser. B",
-   "value_sek": 1220825627.208,
-   "t": 1797440095.2186072
-  },
   {
    "issuer": "Mofast AB (Publ)",
    "person": "Malcolm Lidbeck",
@@ -1921,6 +1914,14 @@
    "instrument": "Ranplan Group AB",
    "value_sek": 6570.45,
    "t": 1798649261.3461115
+  },
+  {
+   "issuer": "Qlife AB",
+   "person": "Flemming Pedersen",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Aktievikt Plus S",
+   "value_sek": 499999.62000000005,
+   "t": 1798652358.5730913
   }
  ],
  "clusters": {
