@@ -605,25 +605,16 @@
   "Nodebis Applications AB (publ)|Lars Save|29/12/2026|acquisition|29692": 1798658793.1890101,
   "Nodebis Applications AB (publ)|Lars Save|30/12/2026|acquisition|128": 1798658796.2655776,
   "Samhällsbyggnadsbolaget I Norden AB (publ)|Krister Karlsson|30/12/2026|acquisition|100000": 1798658796.26559,
-  "Samhällsbyggnadsbolaget I Norden AB (publ)|Krister Karlsson|29/12/2026|disposal|100000": 1798658796.2655938
+  "Samhällsbyggnadsbolaget I Norden AB (publ)|Krister Karlsson|29/12/2026|disposal|100000": 1798658796.2655938,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|28/12/2026|acquisition|37000": 1798665190.4758446,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|29/12/2026|acquisition|16000": 1798665190.4758568,
+  "Micropos Medical AB (publ)|Richard Birger Forsberg|30/12/2026|acquisition|4300": 1798665190.4758613,
+  "Boho Group AB|Fastighets Aktiebolag Bränneröd|28/12/2026|acquisition|638": 1798665190.4758637,
+  "Boho Group AB|Fastighets Aktiebolag Bränneröd|29/12/2026|acquisition|500": 1798665190.4758658,
+  "Boho Group AB|Fastighets Aktiebolag Bränneröd|30/12/2026|acquisition|4300": 1798665190.475868,
+  "OXE Marine AB|Gonzalo Alday|23/12/2026|acquisition|17500000": 1798665190.4758694
  },
  "buys": [
-  {
-   "issuer": "Nordisk Bergteknik AB (publ)",
-   "person": "Göran Näsholm",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Nordisk Bergteknik AB ser. B",
-   "value_sek": 65103.5,
-   "t": 1797452254.472414
-  },
-  {
-   "issuer": "AlzeCure Pharma AB",
-   "person": "Eggert Mörling",
-   "position": "Member of the Board of Directors",
-   "instrument": "AlzeCure Pharma AB",
-   "value_sek": 42386.72,
-   "t": 1797455533.215208
-  },
   {
    "issuer": "Mofast AB (Publ)",
    "person": "Magnus Malm",
@@ -1951,6 +1942,62 @@
    "instrument": "Samhällsbyggnadsbolaget i Norden AB, ser. B",
    "value_sek": 238000.0,
    "t": 1798658796.2655919
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 55130.0,
+   "t": 1798665190.4758532
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 23520.0,
+   "t": 1798665190.4758594
+  },
+  {
+   "issuer": "Micropos Medical AB (publ)",
+   "person": "Richard Birger Forsberg",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Micropos Medical / SE0002834507",
+   "value_sek": 6536.0,
+   "t": 1798665190.4758625
+  },
+  {
+   "issuer": "Boho Group AB",
+   "person": "Fastighets Aktiebolag Bränneröd",
+   "position": "Member of the Board of Directors",
+   "instrument": "Boho Group AB",
+   "value_sek": 4251.2492,
+   "t": 1798665190.475865
+  },
+  {
+   "issuer": "Boho Group AB",
+   "person": "Fastighets Aktiebolag Bränneröd",
+   "position": "Member of the Board of Directors",
+   "instrument": "Boho Group AB",
+   "value_sek": 3697.4,
+   "t": 1798665190.4758668
+  },
+  {
+   "issuer": "Boho Group AB",
+   "person": "Fastighets Aktiebolag Bränneröd",
+   "position": "Member of the Board of Directors",
+   "instrument": "Boho Group AB",
+   "value_sek": 30802.19,
+   "t": 1798665190.4758687
+  },
+  {
+   "issuer": "OXE Marine AB",
+   "person": "Gonzalo Alday",
+   "position": "Member of the Board of Directors",
+   "instrument": "OXE Marine AB",
+   "value_sek": 3500000.0,
+   "t": 1798665190.4758704
   }
  ],
  "clusters": {
