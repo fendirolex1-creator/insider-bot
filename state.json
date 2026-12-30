@@ -592,7 +592,9 @@
   "EatGood Sweden AB|Företagsfinansiering Fyrstad Aktiebolag|29/12/2026|subscription|10201750": 1798619917.7296784,
   "EatGood Sweden AB|Josef Ibrahim|29/12/2026|subscription|1800000": 1798632601.0690744,
   "SARSYS-ASFT AB|Mikael Larsson|29/12/2026|acquisition|14330": 1798632601.0690913,
-  "SARSYS-ASFT AB|Mikael Larsson|30/12/2026|acquisition|17800": 1798632601.0690975
+  "SARSYS-ASFT AB|Mikael Larsson|30/12/2026|acquisition|17800": 1798632601.0690975,
+  "Zenergy AB|Anders Kumlin|30/12/2026|acquisition|1500000": 1798636309.5689986,
+  "Sdiptech AB (publ)|Jakob Holm|23/12/2026|disposal|14600": 1798636309.5690107
  },
  "buys": [
   {
@@ -1938,6 +1940,14 @@
    "instrument": "SARSYS-ASFT",
    "value_sek": 9078.0,
    "t": 1798632601.0690997
+  },
+  {
+   "issuer": "Zenergy AB",
+   "person": "Anders Kumlin",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Zenergy B",
+   "value_sek": 49200.00000000001,
+   "t": 1798636309.569007
   }
  ],
  "clusters": {
