@@ -616,14 +616,6 @@
  },
  "buys": [
   {
-   "issuer": "Mofast AB (Publ)",
-   "person": "Magnus Malm",
-   "position": "Member of the Board of Directors",
-   "instrument": "Mofast",
-   "value_sek": 1280000.0,
-   "t": 1797458116.2954786
-  },
-  {
    "issuer": "Nodebis Applications AB (publ)",
    "person": "P Rehn Investment AB",
    "position": "Member of the Board of Directors",
@@ -2001,7 +1993,6 @@
   }
  ],
  "clusters": {
-  "Mofast AB (Publ)": 1797458119.4459636,
   "Careium AB (publ)": 1797515585.4825535,
   "Absolent Air Care Group AB": 1797582688.6594625,
   "Sleep Cycle AB (publ)": 1797586118.908503,
