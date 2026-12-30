@@ -597,25 +597,10 @@
   "Sdiptech AB (publ)|Jakob Holm|23/12/2026|disposal|14600": 1798636309.5690107,
   "549300G9NPD8LSJLMP91|Jan Svensson|30/12/2026|acquisition|19679": 1798639993.3359993,
   "Gullberg & Jansson AB (publ)|Fredrik Boo|28/12/2026|acquisition|9237": 1798639993.3360114,
-  "Greater Than AB|Mathias Svensson|30/12/2026|acquisition|20000": 1798639993.3360167
+  "Greater Than AB|Mathias Svensson|30/12/2026|acquisition|20000": 1798639993.3360167,
+  "InCoax Networks AB|Tobias Lennér|30/12/2026|disposal|293368": 1798643165.233124
  },
  "buys": [
-  {
-   "issuer": "Agtira AB",
-   "person": "Peter Sendelbach",
-   "position": "Member of the Board of Directors",
-   "instrument": "Agtira AB ser. B",
-   "value_sek": 33096.8,
-   "t": 1797431555.3981712
-  },
-  {
-   "issuer": "Agtira AB",
-   "person": "Peter Sendelbach",
-   "position": "Member of the Board of Directors",
-   "instrument": "Agtira AB ser. B",
-   "value_sek": 17360.0,
-   "t": 1797431555.3981798
-  },
   {
    "issuer": "Prolight Diagnostics AB",
    "person": "Tobias Volker",
