@@ -589,25 +589,12 @@
   "Northern CapSek Ventures AB|Lennart Bergström|23/12/2026|acquisition|3705": 1798593446.2750208,
   "Skolon AB|Per-Anders Johansson|29/12/2026|acquisition|1867": 1798616586.5250275,
   "Scandi Standard AB (publ)|Sebastian Backlund|29/12/2026|acquisition|7252": 1798616586.5250392,
-  "EatGood Sweden AB|Företagsfinansiering Fyrstad Aktiebolag|29/12/2026|subscription|10201750": 1798619917.7296784
+  "EatGood Sweden AB|Företagsfinansiering Fyrstad Aktiebolag|29/12/2026|subscription|10201750": 1798619917.7296784,
+  "EatGood Sweden AB|Josef Ibrahim|29/12/2026|subscription|1800000": 1798632601.0690744,
+  "SARSYS-ASFT AB|Mikael Larsson|29/12/2026|acquisition|14330": 1798632601.0690913,
+  "SARSYS-ASFT AB|Mikael Larsson|30/12/2026|acquisition|17800": 1798632601.0690975
  },
  "buys": [
-  {
-   "issuer": "Sweden BuyersClub AB",
-   "person": "Johan Rosenson",
-   "position": "Other senior executive",
-   "instrument": "Sweden BuyersClub AB",
-   "value_sek": 20700.0,
-   "t": 1797420628.4078665
-  },
-  {
-   "issuer": "Sweden BuyersClub AB",
-   "person": "Johan Rosenson",
-   "position": "Other senior executive",
-   "instrument": "Sweden BuyersClub AB",
-   "value_sek": 6800.0,
-   "t": 1797420628.4078705
-  },
   {
    "issuer": "Inission AB",
    "person": "Olle Hulteberg",
@@ -1927,6 +1914,30 @@
    "instrument": "EatGood",
    "value_sek": 1020175.0,
    "t": 1798619917.7296872
+  },
+  {
+   "issuer": "EatGood Sweden AB",
+   "person": "Josef Ibrahim",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "EatGood",
+   "value_sek": 180000.0,
+   "t": 1798632601.0690873
+  },
+  {
+   "issuer": "SARSYS-ASFT AB",
+   "person": "Mikael Larsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "SARSYS-ASFT",
+   "value_sek": 7222.32,
+   "t": 1798632601.0690947
+  },
+  {
+   "issuer": "SARSYS-ASFT AB",
+   "person": "Mikael Larsson",
+   "position": "Member of the Board of Directors",
+   "instrument": "SARSYS-ASFT",
+   "value_sek": 9078.0,
+   "t": 1798632601.0690997
   }
  ],
  "clusters": {
@@ -1948,6 +1959,7 @@
   "Lagercrantz Group AB": 1798485243.4946039,
   "SinterCast AB": 1798558317.2546456,
   "BioInvent International AB": 1798568045.974207,
-  "Stillfront Group AB (publ)": 1798583704.8982403
+  "Stillfront Group AB (publ)": 1798583704.8982403,
+  "EatGood Sweden AB": 1798632604.033655
  }
 }
