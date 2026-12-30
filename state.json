@@ -593,14 +593,6 @@
  },
  "buys": [
   {
-   "issuer": "NCC AB",
-   "person": "Johan Lindqvist",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "NCC B",
-   "value_sek": 284967.1005,
-   "t": 1797417913.0865483
-  },
-  {
    "issuer": "Sweden BuyersClub AB",
    "person": "Johan Rosenson",
    "position": "Other senior executive",
