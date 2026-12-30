@@ -590,22 +590,6 @@
  },
  "buys": [
   {
-   "issuer": "BioInvent International AB",
-   "person": "Scott Zinober",
-   "position": "Member of the Board of Directors",
-   "instrument": "BioInvent International AB SE0015244250",
-   "value_sek": 307999.7888,
-   "t": 1797398006.0432243
-  },
-  {
-   "issuer": "BioInvent International AB",
-   "person": "Scott Zinober",
-   "position": "Member of the Board of Directors",
-   "instrument": "BioInvent International AB SE0015244250",
-   "value_sek": 667218.0128,
-   "t": 1797398009.1925857
-  },
-  {
    "issuer": "IMHO Intermedia House AB",
    "person": "Lars Joachim Rambe",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
