@@ -593,86 +593,6 @@
  },
  "buys": [
   {
-   "issuer": "Skanska AB",
-   "person": "Hans Reinholdsson",
-   "position": "Employee Representative of the Board of Directors or deputy Employee Representative of the Board of Directors",
-   "instrument": "Skanska AB ser. B",
-   "value_sek": 2219.38612,
-   "t": 1797411114.8683197
-  },
-  {
-   "issuer": "Skanska AB",
-   "person": "Malte Fält",
-   "position": "Employee Representative of the Board of Directors or deputy Employee Representative of the Board of Directors",
-   "instrument": "Skanska AB ser. B",
-   "value_sek": 2536.44128,
-   "t": 1797411114.8683262
-  },
-  {
-   "issuer": "Skanska AB",
-   "person": "Fredrik Norrman",
-   "position": "Employee Representative of the Board of Directors or deputy Employee Representative of the Board of Directors",
-   "instrument": "Skanska AB ser. B",
-   "value_sek": 4438.77224,
-   "t": 1797411114.8683293
-  },
-  {
-   "issuer": "Skanska AB",
-   "person": "Lena Hök",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Skanska AB ser. B",
-   "value_sek": 34241.95728,
-   "t": 1797411114.8683317
-  },
-  {
-   "issuer": "Skanska AB",
-   "person": "Therese Tegner",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Skanska AB ser. B",
-   "value_sek": 36144.28824,
-   "t": 1797411114.868334
-  },
-  {
-   "issuer": "Skanska AB",
-   "person": "Åsa Widholm Thunman",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Skanska AB ser. B",
-   "value_sek": 42168.33628,
-   "t": 1797411114.8683364
-  },
-  {
-   "issuer": "Skanska AB",
-   "person": "Pontus Winqvist",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Skanska AB ser. B",
-   "value_sek": 47558.274,
-   "t": 1797411114.8683383
-  },
-  {
-   "issuer": "Skanska AB",
-   "person": "Claes Larsson",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Skanska AB ser. B",
-   "value_sek": 66581.5836,
-   "t": 1797411114.86834
-  },
-  {
-   "issuer": "Skanska AB",
-   "person": "Richard Kennedy",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Skanska AB ser. B",
-   "value_sek": 118895.685,
-   "t": 1797411114.8683417
-  },
-  {
-   "issuer": "Skanska AB",
-   "person": "Anders Danielsson",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Skanska AB ser. B",
-   "value_sek": 137601.93944,
-   "t": 1797411114.8683434
-  },
-  {
    "issuer": "CANTARGIA AB",
    "person": "Patrik Renblad",
    "position": "Chief Financial Officer (CFO)",
@@ -2034,7 +1954,6 @@
   }
  ],
  "clusters": {
-  "Skanska AB": 1797411118.1098495,
   "Mofast AB (Publ)": 1797458119.4459636,
   "Careium AB (publ)": 1797515585.4825535,
   "Absolent Air Care Group AB": 1797582688.6594625,
