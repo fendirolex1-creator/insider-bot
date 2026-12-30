@@ -585,7 +585,8 @@
   "Lyckegård Group AB|Dan Åsberg|29/12/2026|acquisition|40000": 1798575325.5400872,
   "Nodebis Applications AB (publ)|Lars Save|29/12/2026|acquisition|28685": 1798578874.1467028,
   "Nodebis Applications AB (publ)|Lars Save|29/12/2026|disposal|28685": 1798578877.119565,
-  "Stillfront Group AB (publ)|Anders Tobias Joakim Julén|28/12/2026|acquisition|13122": 1798583702.7696564
+  "Stillfront Group AB (publ)|Anders Tobias Joakim Julén|28/12/2026|acquisition|13122": 1798583702.7696564,
+  "Northern CapSek Ventures AB|Lennart Bergström|23/12/2026|acquisition|3705": 1798593446.2750208
  },
  "buys": [
   {
@@ -2035,6 +2036,14 @@
    "instrument": "Stillfront Group AB",
    "value_sek": 89993.30040000001,
    "t": 1798583702.7696645
+  },
+  {
+   "issuer": "Northern CapSek Ventures AB",
+   "person": "Lennart Bergström",
+   "position": "Member of the Board of Directors",
+   "instrument": "BTU",
+   "value_sek": 100035.0,
+   "t": 1798593446.2750282
   }
  ],
  "clusters": {
