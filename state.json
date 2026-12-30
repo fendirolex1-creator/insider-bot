@@ -600,17 +600,14 @@
   "Greater Than AB|Mathias Svensson|30/12/2026|acquisition|20000": 1798639993.3360167,
   "InCoax Networks AB|Tobias Lennér|30/12/2026|disposal|293368": 1798643165.233124,
   "Ranplan Group AB|Per Lindberg|30/12/2026|acquisition|14601": 1798649261.3461032,
-  "Qlife AB|Flemming Pedersen|30/12/2026|subscription|537634": 1798652358.5730786
+  "Qlife AB|Flemming Pedersen|30/12/2026|subscription|537634": 1798652358.5730786,
+  "Nodebis Applications AB (publ)|Lars Save|28/12/2026|acquisition|1197": 1798658793.1889987,
+  "Nodebis Applications AB (publ)|Lars Save|29/12/2026|acquisition|29692": 1798658793.1890101,
+  "Nodebis Applications AB (publ)|Lars Save|30/12/2026|acquisition|128": 1798658796.2655776,
+  "Samhällsbyggnadsbolaget I Norden AB (publ)|Krister Karlsson|30/12/2026|acquisition|100000": 1798658796.26559,
+  "Samhällsbyggnadsbolaget I Norden AB (publ)|Krister Karlsson|29/12/2026|disposal|100000": 1798658796.2655938
  },
  "buys": [
-  {
-   "issuer": "Mofast AB (Publ)",
-   "person": "Malcolm Lidbeck",
-   "position": "Member of the Board of Directors",
-   "instrument": "Mofast",
-   "value_sek": 129000.0,
-   "t": 1797447481.3817644
-  },
   {
    "issuer": "Nordisk Bergteknik AB (publ)",
    "person": "Göran Näsholm",
@@ -1922,6 +1919,38 @@
    "instrument": "Aktievikt Plus S",
    "value_sek": 499999.62000000005,
    "t": 1798652358.5730913
+  },
+  {
+   "issuer": "Nodebis Applications AB (publ)",
+   "person": "Lars Save",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nodebis Applications",
+   "value_sek": 29194.83,
+   "t": 1798658793.1890066
+  },
+  {
+   "issuer": "Nodebis Applications AB (publ)",
+   "person": "Lars Save",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nodebis Applications",
+   "value_sek": 712960.45,
+   "t": 1798658793.1890125
+  },
+  {
+   "issuer": "Nodebis Applications AB (publ)",
+   "person": "Lars Save",
+   "position": "Chairman of the Board of Directors",
+   "instrument": "Nodebis Applications",
+   "value_sek": 3132.16,
+   "t": 1798658796.2655857
+  },
+  {
+   "issuer": "Samhällsbyggnadsbolaget I Norden AB (publ)",
+   "person": "Krister Karlsson",
+   "position": "Deputy CEO/Deputy Managing Director",
+   "instrument": "Samhällsbyggnadsbolaget i Norden AB, ser. B",
+   "value_sek": 238000.0,
+   "t": 1798658796.2655919
   }
  ],
  "clusters": {
