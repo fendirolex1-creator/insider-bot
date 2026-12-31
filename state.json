@@ -616,25 +616,11 @@
   "Freja eID Group AB|Morgan Sellén|28/12/2026|disposal|6255": 1798670373.8665905,
   "IMHO Intermedia House AB|Lars Joachim Rambe|28/12/2026|acquisition|100000": 1798715691.5080068,
   "IMHO Intermedia House AB|Lars Joachim Rambe|29/12/2026|acquisition|100000": 1798715691.5080187,
-  "IMHO Intermedia House AB|Lars Joachim Rambe|30/12/2026|acquisition|700000": 1798715691.5080228
+  "IMHO Intermedia House AB|Lars Joachim Rambe|30/12/2026|acquisition|700000": 1798715691.5080228,
+  "Sdiptech AB|Jan Samuelson|29/12/2026|disposal|5000": 1798721574.2851071,
+  "Sdiptech AB|Jan Samuelson|30/12/2026|disposal|5000": 1798721574.2851171
  },
  "buys": [
-  {
-   "issuer": "BioInvent International AB",
-   "person": "Bernd Seizinger",
-   "position": "Member of the Board of Directors",
-   "instrument": "BioInvent International AB",
-   "value_sek": 48353.76,
-   "t": 1797511660.4877925
-  },
-  {
-   "issuer": "BioInvent International AB",
-   "person": "Bernd Seizinger",
-   "position": "Member of the Board of Directors",
-   "instrument": "BioInvent International AB",
-   "value_sek": 2760.7999999999997,
-   "t": 1797511660.4878
-  },
   {
    "issuer": "Zenergy AB",
    "person": "Anders Kumlin",
