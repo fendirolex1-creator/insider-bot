@@ -622,30 +622,6 @@
  },
  "buys": [
   {
-   "issuer": "NFGAB",
-   "person": "Ola Carlsson",
-   "position": "Member of the Board of Directors",
-   "instrument": "Nordic Flanges Group AB",
-   "value_sek": 15012.0,
-   "t": 1797518626.473239
-  },
-  {
-   "issuer": "NFGAB",
-   "person": "Ola Carlsson",
-   "position": "Member of the Board of Directors",
-   "instrument": "Nordic Flanges Group AB",
-   "value_sek": 15012.0,
-   "t": 1797518626.4732454
-  },
-  {
-   "issuer": "Rusta AB",
-   "person": "Anna Renée Cathrine Westerberg Wigzell",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Rusta AB",
-   "value_sek": 687442.68,
-   "t": 1797518626.4732494
-  },
-  {
    "issuer": "Securitas AB",
    "person": "Jorge Couto",
    "position": "Other member of the company's administrative, management or supervisory body, Other senior executive",
