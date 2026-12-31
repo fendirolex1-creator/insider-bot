@@ -618,7 +618,8 @@
   "IMHO Intermedia House AB|Lars Joachim Rambe|29/12/2026|acquisition|100000": 1798715691.5080187,
   "IMHO Intermedia House AB|Lars Joachim Rambe|30/12/2026|acquisition|700000": 1798715691.5080228,
   "Sdiptech AB|Jan Samuelson|29/12/2026|disposal|5000": 1798721574.2851071,
-  "Sdiptech AB|Jan Samuelson|30/12/2026|disposal|5000": 1798721574.2851171
+  "Sdiptech AB|Jan Samuelson|30/12/2026|disposal|5000": 1798721574.2851171,
+  "Fasadgruppen Group AB (publ)|Eva Torberger|30/12/2026|acquisition|13500": 1798749236.0935166
  },
  "buys": [
   {
@@ -1844,6 +1845,14 @@
    "instrument": "Hoi Publishing B",
    "value_sek": 11200.0,
    "t": 1798715691.508024
+  },
+  {
+   "issuer": "Fasadgruppen Group AB (publ)",
+   "person": "Eva Torberger",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Fasadgruppen Group AB",
+   "value_sek": 212220.0,
+   "t": 1798749236.0935261
   }
  ],
  "clusters": {
