@@ -613,7 +613,10 @@
   "Boho Group AB|Fastighets Aktiebolag Bränneröd|29/12/2026|acquisition|500": 1798665190.4758658,
   "Boho Group AB|Fastighets Aktiebolag Bränneröd|30/12/2026|acquisition|4300": 1798665190.475868,
   "OXE Marine AB|Gonzalo Alday|23/12/2026|acquisition|17500000": 1798665190.4758694,
-  "Freja eID Group AB|Morgan Sellén|28/12/2026|disposal|6255": 1798670373.8665905
+  "Freja eID Group AB|Morgan Sellén|28/12/2026|disposal|6255": 1798670373.8665905,
+  "IMHO Intermedia House AB|Lars Joachim Rambe|28/12/2026|acquisition|100000": 1798715691.5080068,
+  "IMHO Intermedia House AB|Lars Joachim Rambe|29/12/2026|acquisition|100000": 1798715691.5080187,
+  "IMHO Intermedia House AB|Lars Joachim Rambe|30/12/2026|acquisition|700000": 1798715691.5080228
  },
  "buys": [
   {
@@ -1911,6 +1914,30 @@
    "instrument": "OXE Marine AB",
    "value_sek": 3500000.0,
    "t": 1798665190.4758704
+  },
+  {
+   "issuer": "IMHO Intermedia House AB",
+   "person": "Lars Joachim Rambe",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Hoi Publishing B",
+   "value_sek": 1700.0000000000002,
+   "t": 1798715691.5080152
+  },
+  {
+   "issuer": "IMHO Intermedia House AB",
+   "person": "Lars Joachim Rambe",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Hoi Publishing B",
+   "value_sek": 1799.9999999999998,
+   "t": 1798715691.5080214
+  },
+  {
+   "issuer": "IMHO Intermedia House AB",
+   "person": "Lars Joachim Rambe",
+   "position": "Chief Executive Officer (CEO)/Managing Directory",
+   "instrument": "Hoi Publishing B",
+   "value_sek": 11200.0,
+   "t": 1798715691.508024
   }
  ],
  "clusters": {
