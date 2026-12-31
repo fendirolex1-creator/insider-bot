@@ -622,14 +622,6 @@
  },
  "buys": [
   {
-   "issuer": "Securitas AB",
-   "person": "Jorge Couto",
-   "position": "Other member of the company's administrative, management or supervisory body, Other senior executive",
-   "instrument": "Fills in automatically when you enter ISIN code",
-   "value_sek": 4527040.0,
-   "t": 1797528917.084694
-  },
-  {
    "issuer": "ONLINE BRANDS NORDIC AB",
    "person": "Fredrik Lindquist",
    "position": "Member of the Board of Directors",
