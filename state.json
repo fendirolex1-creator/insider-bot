@@ -620,38 +620,6 @@
  },
  "buys": [
   {
-   "issuer": "Transiro Holding AB",
-   "person": "Johan Eriksson",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Transiro Holding",
-   "value_sek": 80841.59999999999,
-   "t": 1797508609.519239
-  },
-  {
-   "issuer": "Ogunsen AB (publ)",
-   "person": "Niklas Pålsson",
-   "position": "Chief Executive Officer (CEO)/Managing Directory, Other senior executive",
-   "instrument": "Ogunsen AB ser. B",
-   "value_sek": 100530.87,
-   "t": 1797508609.5192454
-  },
-  {
-   "issuer": "EQL Pharma AB",
-   "person": "Christer fåhraeus",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "EQL Pharma",
-   "value_sek": 192480.0,
-   "t": 1797508609.5192492
-  },
-  {
-   "issuer": "EQL Pharma AB",
-   "person": "Christer fåhraeus",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "EQL Pharma",
-   "value_sek": 422405.28,
-   "t": 1797508609.5192523
-  },
-  {
    "issuer": "BioInvent International AB",
    "person": "Bernd Seizinger",
    "position": "Member of the Board of Directors",
