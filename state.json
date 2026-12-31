@@ -617,46 +617,6 @@
  },
  "buys": [
   {
-   "issuer": "Nodebis Applications AB (publ)",
-   "person": "P Rehn Investment AB",
-   "position": "Member of the Board of Directors",
-   "instrument": "Nodebis Applications",
-   "value_sek": 999900.0,
-   "t": 1797497233.9824238
-  },
-  {
-   "issuer": "Micropos Medical AB (publ)",
-   "person": "Richard Birger Forsberg",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Micropos Medical / SE0002834507",
-   "value_sek": 8300.0,
-   "t": 1797497236.7800698
-  },
-  {
-   "issuer": "Micropos Medical AB (publ)",
-   "person": "Richard Birger Forsberg",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Micropos Medical / SE0002834507",
-   "value_sek": 1440.96,
-   "t": 1797497236.7800746
-  },
-  {
-   "issuer": "Micropos Medical AB (publ)",
-   "person": "Richard Birger Forsberg",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Micropos Medical / SE0002834507",
-   "value_sek": 63070.416,
-   "t": 1797497236.7800772
-  },
-  {
-   "issuer": "INTERNATIONAL PETROLEUM CORPORATION",
-   "person": "William Axel Walter Lundin",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "International Petroleum Corporation",
-   "value_sek": 5439737.2,
-   "t": 1797497236.7800796
-  },
-  {
    "issuer": "Oneflow AB",
    "person": "Lars Appelstål",
    "position": "Chairman of the Board of Directors",
