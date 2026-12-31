@@ -617,46 +617,6 @@
  },
  "buys": [
   {
-   "issuer": "Oneflow AB",
-   "person": "Lars Appelstål",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Oneflow AB",
-   "value_sek": 1233081.95,
-   "t": 1797500637.5486476
-  },
-  {
-   "issuer": "MOMENT GROUP AB",
-   "person": "Leif West",
-   "position": "Member of the Board of Directors",
-   "instrument": "Moment Group AB",
-   "value_sek": 7915.4400000000005,
-   "t": 1797500640.2858906
-  },
-  {
-   "issuer": "Mofast AB (Publ)",
-   "person": "Samuel Eric Fischbein",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Mofast",
-   "value_sek": 457446.9,
-   "t": 1797500640.2858968
-  },
-  {
-   "issuer": "AlzeCure Pharma AB",
-   "person": "Eggert Mörling",
-   "position": "Member of the Board of Directors",
-   "instrument": "AlzeCure Pharma AB",
-   "value_sek": 92400.0,
-   "t": 1797500642.9946427
-  },
-  {
-   "issuer": "AlzeCure Pharma AB",
-   "person": "Eggert Mörling",
-   "position": "Member of the Board of Directors",
-   "instrument": "AlzeCure Pharma AB",
-   "value_sek": 105919.73999999999,
-   "t": 1797500642.994649
-  },
-  {
    "issuer": "Transiro Holding AB",
    "person": "Johan Eriksson",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
