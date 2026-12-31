@@ -623,14 +623,6 @@
  },
  "buys": [
   {
-   "issuer": "ONLINE BRANDS NORDIC AB",
-   "person": "Fredrik Lindquist",
-   "position": "Member of the Board of Directors",
-   "instrument": "Online Brands Nordic AB",
-   "value_sek": 57000.0,
-   "t": 1797540723.479807
-  },
-  {
    "issuer": "Absolent Air Care Group AB",
    "person": "Nils-Johan Andersson",
    "position": "Member of the Board of Directors",
