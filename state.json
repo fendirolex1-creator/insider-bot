@@ -624,22 +624,6 @@
  },
  "buys": [
   {
-   "issuer": "Sleep Cycle AB (publ)",
-   "person": "Steven Savoca",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Sleep Cycle AB",
-   "value_sek": 98000.0,
-   "t": 1797630502.1065254
-  },
-  {
-   "issuer": "Nodebis Applications AB (publ)",
-   "person": "Lars Save",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Nodebis Applications",
-   "value_sek": 571697.58,
-   "t": 1797630502.1065316
-  },
-  {
    "issuer": "PPI Public Property Invest publ AB",
    "person": "Lennart Sten",
    "position": "Chairman of the Board of Directors",
