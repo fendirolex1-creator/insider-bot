@@ -624,22 +624,6 @@
  },
  "buys": [
   {
-   "issuer": "Freemelt Holding AB (publ)",
-   "person": "Martin Granlund",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Freemelt Holding AB (publ)",
-   "value_sek": 23334.0,
-   "t": 1797586115.3092775
-  },
-  {
-   "issuer": "Sleep Cycle AB (publ)",
-   "person": "Gustav Forssell",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Sleep Cycle AB",
-   "value_sek": 3000000.5,
-   "t": 1797586115.3092852
-  },
-  {
    "issuer": "Balco Group AB",
    "person": "Karl Håkan Viktor Arvidsson",
    "position": "Chief Financial Officer (CFO)",
@@ -1825,7 +1809,6 @@
   }
  ],
  "clusters": {
-  "Sleep Cycle AB (publ)": 1797586118.908503,
   "Nodebis Applications AB (publ)": 1797597944.4983125,
   "Trelleborg AB": 1797607137.964997,
   "Moberg Pharma AB (publ)": 1797855565.994524,
