@@ -624,14 +624,6 @@
  },
  "buys": [
   {
-   "issuer": "Boho Group AB",
-   "person": "Jörgen Cederholm",
-   "position": "Member of the Board of Directors",
-   "instrument": "Boho Group AB",
-   "value_sek": 19500.0,
-   "t": 1797615084.5096865
-  },
-  {
    "issuer": "Sleep Cycle AB (publ)",
    "person": "Steven Savoca",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
