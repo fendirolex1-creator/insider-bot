@@ -624,14 +624,6 @@
  },
  "buys": [
   {
-   "issuer": "Trelleborg AB",
-   "person": "Peter Lennart Nilsson",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Trelleborg AB ser. B",
-   "value_sek": 396950.0,
-   "t": 1797607134.6642563
-  },
-  {
    "issuer": "Skolon AB",
    "person": "Per-Anders Johansson",
    "position": "Member of the Board of Directors",
@@ -1769,7 +1761,6 @@
   }
  ],
  "clusters": {
-  "Trelleborg AB": 1797607137.964997,
   "Moberg Pharma AB (publ)": 1797855565.994524,
   "Lyckegård Group AB": 1797863525.9690897,
   "Mendus AB": 1797931977.35691,
