@@ -624,14 +624,6 @@
  },
  "buys": [
   {
-   "issuer": "Balco Group AB",
-   "person": "Karl Håkan Viktor Arvidsson",
-   "position": "Chief Financial Officer (CFO)",
-   "instrument": "Balco Group AB",
-   "value_sek": 32625.0,
-   "t": 1797594792.0371215
-  },
-  {
    "issuer": "Lyckegård Group AB",
    "person": "Vegard Søraunet",
    "position": "Member of the Board of Directors",
