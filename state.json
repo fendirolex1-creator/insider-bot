@@ -624,38 +624,6 @@
  },
  "buys": [
   {
-   "issuer": "Absolent Air Care Group AB",
-   "person": "Nils-Johan Andersson",
-   "position": "Member of the Board of Directors",
-   "instrument": "Absolent Air Care Group AB",
-   "value_sek": 52335.0,
-   "t": 1797582683.8301477
-  },
-  {
-   "issuer": "Corem Property Group AB",
-   "person": "Rutger Arnhult",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Corem Property Group AB ser. B",
-   "value_sek": 1147500.0,
-   "t": 1797582683.8301537
-  },
-  {
-   "issuer": "Corem Property Group AB",
-   "person": "Rutger Arnhult",
-   "position": "Chief Executive Officer (CEO)/Managing Directory",
-   "instrument": "Corem Property Group AB ser. B",
-   "value_sek": 249500.0,
-   "t": 1797582687.465375
-  },
-  {
-   "issuer": "Prolight Diagnostics",
-   "person": "Fredrik Alpsten",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Prolight Diagnostics",
-   "value_sek": 118860.0,
-   "t": 1797582687.4653811
-  },
-  {
    "issuer": "Freemelt Holding AB (publ)",
    "person": "Martin Granlund",
    "position": "Chief Financial Officer (CFO)",
@@ -1857,7 +1825,6 @@
   }
  ],
  "clusters": {
-  "Absolent Air Care Group AB": 1797582688.6594625,
   "Sleep Cycle AB (publ)": 1797586118.908503,
   "Nodebis Applications AB (publ)": 1797597944.4983125,
   "Trelleborg AB": 1797607137.964997,
