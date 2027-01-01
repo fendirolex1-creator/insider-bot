@@ -624,30 +624,6 @@
  },
  "buys": [
   {
-   "issuer": "Instalco AB",
-   "person": "Anders Lundin",
-   "position": "Other member of the company's administrative, management or supervisory body",
-   "instrument": "Instalco AB",
-   "value_sek": 123000.0,
-   "t": 1797604200.2938352
-  },
-  {
-   "issuer": "Studentbostäder i Norden AB (publ)",
-   "person": "Bo Netz",
-   "position": "Member of the Board of Directors",
-   "instrument": "Studentbostäder i Norden AB",
-   "value_sek": 117300.0,
-   "t": 1797604202.5445185
-  },
-  {
-   "issuer": "Mendus AB",
-   "person": "Sven Arne Andreasson",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Mendus AB",
-   "value_sek": 132187.89059999998,
-   "t": 1797604202.5445259
-  },
-  {
    "issuer": "Trelleborg AB",
    "person": "Peter Lennart Nilsson",
    "position": "Chief Executive Officer (CEO)/Managing Directory",
