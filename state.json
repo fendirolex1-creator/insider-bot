@@ -624,14 +624,6 @@
  },
  "buys": [
   {
-   "issuer": "Lyckegård Group AB",
-   "person": "Vegard Søraunet",
-   "position": "Member of the Board of Directors",
-   "instrument": "Lyckegård Group AB",
-   "value_sek": 9521479.2,
-   "t": 1797597939.0400424
-  },
-  {
    "issuer": "Instalco AB",
    "person": "Anders Lundin",
    "position": "Other member of the company's administrative, management or supervisory body",
@@ -1801,7 +1793,6 @@
   }
  ],
  "clusters": {
-  "Nodebis Applications AB (publ)": 1797597944.4983125,
   "Trelleborg AB": 1797607137.964997,
   "Moberg Pharma AB (publ)": 1797855565.994524,
   "Lyckegård Group AB": 1797863525.9690897,
