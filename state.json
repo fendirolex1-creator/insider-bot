@@ -624,22 +624,6 @@
  },
  "buys": [
   {
-   "issuer": "Skolon AB",
-   "person": "Per-Anders Johansson",
-   "position": "Member of the Board of Directors",
-   "instrument": "Skolon AB",
-   "value_sek": 9659410.0,
-   "t": 1797610153.4052227
-  },
-  {
-   "issuer": "Nordisk Bergteknik AB (publ)",
-   "person": "Göran Näsholm",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "Nordisk Bergteknik AB ser. B",
-   "value_sek": 78600.0,
-   "t": 1797610156.3600981
-  },
-  {
    "issuer": "Boho Group AB",
    "person": "Jörgen Cederholm",
    "position": "Member of the Board of Directors",
