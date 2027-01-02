@@ -625,14 +625,6 @@
  },
  "buys": [
   {
-   "issuer": "Sleep Cycle AB (publ)",
-   "person": "Anna Bäck",
-   "position": "Member of the Board of Directors",
-   "instrument": "Sleep Cycle AB",
-   "value_sek": 245000.0,
-   "t": 1797677117.8828754
-  },
-  {
    "issuer": "BE Group AB (publ)",
    "person": "Christoffer Franzén",
    "position": "Chief Financial Officer (CFO)",
