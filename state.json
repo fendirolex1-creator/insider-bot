@@ -620,7 +620,8 @@
   "Sdiptech AB|Jan Samuelson|29/12/2026|disposal|5000": 1798721574.2851071,
   "Sdiptech AB|Jan Samuelson|30/12/2026|disposal|5000": 1798721574.2851171,
   "Fasadgruppen Group AB (publ)|Eva Torberger|30/12/2026|acquisition|13500": 1798749236.0935166,
-  "Nodebis Applications AB (publ)|Lars Save|29/12/2026|acquisition|1007": 1798762009.74571
+  "Nodebis Applications AB (publ)|Lars Save|29/12/2026|acquisition|1007": 1798762009.74571,
+  "Skolon AB|Per-Anders Johansson|30/12/2026|acquisition|1133": 1798881637.9588404
  },
  "buys": [
   {
@@ -1710,6 +1711,14 @@
    "instrument": "Nodebis Applications",
    "value_sek": 24520.45,
    "t": 1798762009.745718
+  },
+  {
+   "issuer": "Skolon AB",
+   "person": "Per-Anders Johansson",
+   "position": "Member of the Board of Directors",
+   "instrument": "Skolon AB",
+   "value_sek": 28325.0,
+   "t": 1798881637.9588501
   }
  ],
  "clusters": {
