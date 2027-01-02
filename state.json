@@ -624,14 +624,6 @@
  },
  "buys": [
   {
-   "issuer": "PPI Public Property Invest publ AB",
-   "person": "Lennart Sten",
-   "position": "Chairman of the Board of Directors",
-   "instrument": "PPI Public Property Invest publ AB",
-   "value_sek": 12966846.959999999,
-   "t": 1797639449.8116617
-  },
-  {
    "issuer": "Sleep Cycle AB (publ)",
    "person": "Anna Bäck",
    "position": "Member of the Board of Directors",
